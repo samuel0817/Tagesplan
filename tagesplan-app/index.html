@@ -33,7 +33,7 @@ h1{font-size:30px;font-weight:700;margin:0}
 h2{font-size:13px;font-weight:600;color:#999;text-transform:uppercase;letter-spacing:.05em;margin:22px 0 0}
 .q{color:#aaa;font-size:13px;margin:2px 0 2px}
 .row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;min-height:52px}
-.name{flex:1;min-width:0}
+.name{flex:1;min-width:0;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
 .name small{display:block;color:#999;font-size:13px}
 .off .name{color:#bbb}
 .done .name{color:#bbb;text-decoration:line-through}
@@ -207,6 +207,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
       else{ if(mins(b[0])<mins(s[k][0]))s[k][0]=b[0]; if(mins(b[1])>mins(s[k][1]))s[k][1]=b[1]; }
     });
     Object.keys(learned).forEach(function(k){ if(k==="lernen"&&ov&&ov.study)return; s[k]=learned[k]; });
+    var cs=(SRV.slots||{})[iso(d)]; if(cs)Object.keys(cs).forEach(function(k){s[k]=cs[k];});
     // Gym-Vorschlag auch an Schultagen: erste freie Stunde ab 17 Uhr, am liebsten 18–19 Uhr
     if(!s.gym||!s.gym[0]){
       var c=[["18:00","19:00"],["17:00","18:00"],["19:00","20:00"],["16:30","17:30"]], gym=null;
@@ -240,7 +241,9 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
     return own;
   }
   function saveDay(d,data){var c={slots:data.slots,other:data.other,done:data.done};put("d:"+iso(d),c);}
-  function slotVal(data,k){return data.slots[k]!==undefined?data.slots[k]:data.sug[k];}
+  function chatItems(key){return [].concat(SRV[key]||[],SRV.offen||[]).filter(function(o){return o&&o.n&&!(get("hide")||{})[o.n];});}
+  function slotVal(data,k){if(data.slots[k]!==undefined)return data.slots[k];if(k.indexOf("x:")===0){var n=k.slice(2),o=chatItems(curKey).filter(function(i){return i.n===n;})[0];return o?[o.t||"",o.e||""]:null;}return data.sug[k];}
+  var curKey="";
 
   function renderDays(){
     var box=document.getElementById("days");box.innerHTML="";
@@ -257,11 +260,12 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
 
   function setSlot(d,k,val){
     var dd=dayData(d); dd.slots[k]=val; saveDay(d,dd);
+    if(k.indexOf("x:")===0)return;
     var w=get("w:"+d.getDay())||{}; w[k]=val; put("w:"+d.getDay(),w);
   }
 
   function render(){
-    var d=selDate(), key=iso(d), isToday=key===iso(today);
+    var d=selDate(), key=iso(d), isToday=key===iso(today); curKey=key;
     document.getElementById("title").textContent=isToday?"Heute":(off===1?"Morgen":(off===-1?"Gestern":WDL[d.getDay()]));
     document.getElementById("sub").textContent=WDL[d.getDay()]+", "+d.getDate()+". "+MON[d.getMonth()];
     renderDays(); tick();
@@ -276,7 +280,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
     var g=slotVal(data,"gym"); if(g&&g[0])imp.push(["Gym: ",gymSplit(d)]);
     var f=slotVal(data,"fussball"); if(f&&f[0])imp.push(["Fußball"," "+f[0]]);
     var fs=slotVal(data,"fahr"); if(fs&&fs[0])imp.push(["Fahrschule"," "+fs[0]]);
-    [].concat(SRV[key]||[]).forEach(function(o){imp.push([o[1],o[0]?" "+o[0]:""]);});
+    chatItems(key).forEach(function(o){var v=slotVal(data,"x:"+o.n)||[o.t||"",o.e||""];if(data.done["x:"+o.n])return;imp.push([o.n,v[0]?" "+v[0]+(v[1]?"–"+v[1]:""):(o.hint?" "+o.hint:" – Zeit?")]);});
     if(imp.length){
       var bx=el("div","box");
       imp.forEach(function(x){var r=el("div");r.appendChild(el("b",null,x[0]));r.appendChild(document.createTextNode(x[1]));bx.appendChild(r);});
@@ -298,14 +302,17 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
     // Steht an
     var main=document.getElementById("main");main.innerHTML="";
     var order=SLOTS.filter(function(sl){var v=slotVal(data,sl[0]);return (v&&v[0])||sl[0]==="lernen"||sl[0]==="gym";});
+    var hints={}, fixes={};
+    chatItems(key).forEach(function(o){order.push(["x:"+o.n,o.n]);hints["x:"+o.n]=o.hint||"";fixes["x:"+o.n]=!!o.fix;});
     order.sort(function(a,b){
       var A=slotVal(data,a[0]),B=slotVal(data,b[0]);A=A&&A[0];B=B&&B[0];
       if(A&&!B)return -1;if(B&&!A)return 1;if(!A&&!B)return 0;return mins(A)-mins(B);
     });
     order.forEach(function(sl){
-      var k=sl[0], v=slotVal(data,k), on=!!(v&&v[0]), mine=data.slots[k]!==undefined, done=!!data.done[k];
-      var row=el("div","row"+(on?"":" off")+(done?" done":""));
+      var k=sl[0], v=slotVal(data,k), on=!!(v&&v[0]), chat=k.indexOf("x:")===0, mine=data.slots[k]!==undefined||(chat&&fixes[k]), done=!!data.done[k];
+      var row=el("div","row"+(on||chat?"":" off")+(done?" done":""));
       var nm=el("div","name",sl[1]);
+      if(chat&&hints[k])nm.appendChild(el("small",null,hints[k]));
       if(k==="lernen"){var sub=(ov&&ov.study)?ov.study.join(", "):(ex?"für "+ex.name:"");if(sub)nm.appendChild(el("small",null,sub));}
       if(k==="gym")nm.appendChild(el("small",null,gymSplit(d)));
       row.appendChild(nm);
@@ -326,12 +333,12 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
         ok.addEventListener("click",function(){setSlot(d,k,[v[0],v[1]||""]);render();});
         row.appendChild(ok);
       }
-      if(on){
+      if(on||chat){
         var x=el("button","x","×");x.setAttribute("aria-label",sl[1]+" heute nicht");
-        x.addEventListener("click",function(){setSlot(d,k,["",""]);render();});
+        x.addEventListener("click",function(){if(chat&&!on){var h=get("hide")||{};h[sl[1]]=1;put("hide",h);}else setSlot(d,k,["",""]);render();});
         row.appendChild(x);
       }
-      if(mine&&on){
+      if((mine&&on)||chat){
         var c=el("button","check"+(done?" on":""),done?"✓":"");
         c.setAttribute("aria-label","Erledigt: "+sl[1]);
         c.addEventListener("click",function(){
@@ -351,9 +358,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
     // Heute erledigen
     var other=document.getElementById("other");other.innerHTML="";
     var hidden=get("hide")||{};
-    var srv=[].concat(SRV[key]||[],SRV.offen||[]).filter(function(o){return !hidden[o[1]];});
     var all=[];
-    srv.forEach(function(o){all.push({t:o[0],n:o[1],srv:1,dk:"sd:"+((SRV[key]||[]).indexOf(o)>=0?key:"offen")+":"+o[1]});});
     data.other.forEach(function(o,i){all.push({t:o[0],n:o[1],idx:i,done:!!o[2]});});
     all.sort(function(a,b){return (a.t?mins(a.t):9999)-(b.t?mins(b.t):9999);});
     if(!all.length)other.appendChild(el("div","empty","Nichts eingetragen."));

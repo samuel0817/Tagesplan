@@ -1,3 +1,12 @@
 {
-  "offen": []
+  "offen": [],
+  "slots": {
+    "2026-12-03": {"lernen": ["20:30", "21:30"]}
+  },
+  "2026-12-03": [
+    {"n": "Arzttermin", "t": "09:45", "e": "", "fix": true},
+    {"n": "E-Mails beantworten", "t": "13:00", "e": "14:30"},
+    {"n": "Geschenk besorgen"},
+    {"n": "Weihnachtsmarkt"}
+  ]
 }
