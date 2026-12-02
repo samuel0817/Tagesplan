@@ -39,7 +39,8 @@ input[type=time]{border:0;background:#f5f5f5;border-radius:7px;padding:5px 6px;f
 .check.on{background:#111}
 .off .check{visibility:hidden}
 .say{display:flex;gap:8px;margin-top:12px}
-.say input{flex:1;border:1px solid #ddd;border-radius:10px;padding:11px 12px;font-size:16px}
+.say input{flex:1;min-width:0;border:1px solid #ddd;border-radius:10px;padding:11px 12px;font-size:16px}
+.say button.rec{background:#c00}
 .say button{border:0;background:#111;color:#fff;border-radius:10px;padding:0 16px;font:inherit;font-size:15px;cursor:pointer}
 .tip{color:#aaa;font-size:13px;margin-top:6px}
 .empty{color:#bbb;font-size:15px;padding:10px 0}
@@ -55,13 +56,14 @@ input[type=time]{border:0;background:#f5f5f5;border-radius:7px;padding:5px 6px;f
   <h2>Fest</h2>
   <div id="main"></div>
 
-  <h2>Anderes</h2>
+  <h2>Heute erledigen</h2>
   <div id="other"></div>
   <form class="say" id="say">
     <input id="sayIn" type="text" placeholder="z. B. 17 Uhr Friseur" enterkeyhint="done" autocomplete="off">
+    <button type="button" id="mic" aria-label="Einsprechen">🎤</button>
     <button type="submit">+</button>
   </form>
-  <div class="tip">Tippe ins Feld und dann aufs Mikrofon der Tastatur, um es einzusprechen.</div>
+  <div class="tip" id="tip">🎤 antippen und sprechen, z. B. „17 Uhr Friseur“.</div>
 </div>
 <script>
 (function(){
@@ -265,8 +267,23 @@ input[type=time]{border:0;background:#f5f5f5;border-radius:7px;padding:5px 6px;f
     });
 
     var other=document.getElementById("other");other.innerHTML="";
+    var hidden=get("hide")||{};
+    var srv=[].concat(SRV[key]||[],SRV.offen||[]).filter(function(o){return !hidden[o[1]];});
+    srv.forEach(function(o){
+      var dk="sd:"+(SRV[key]&&SRV[key].indexOf(o)>=0?key:"offen")+":"+o[1], done=get(dk)===1;
+      var row=el("div","row"+(done?" done":""));
+      if(o[0])row.appendChild(el("div","times",o[0]));
+      row.appendChild(el("div","name",o[1]));
+      var x=el("button","x","×");x.setAttribute("aria-label","Ausblenden");
+      x.addEventListener("click",function(){var h=get("hide")||{};h[o[1]]=1;put("hide",h);render();});
+      row.appendChild(x);
+      var c=el("button","check"+(done?" on":""),done?"✓":"");
+      c.addEventListener("click",function(){put(dk,done?null:1);render();});
+      row.appendChild(c);
+      other.appendChild(row);
+    });
     var list=data.other.slice().sort(function(a,b){return (a[0]?mins(a[0]):9999)-(b[0]?mins(b[0]):9999);});
-    if(!list.length)other.appendChild(el("div","empty","Nichts eingetragen."));
+    if(!list.length&&!srv.length)other.appendChild(el("div","empty","Nichts eingetragen."));
     list.forEach(function(o){
       var idx=data.other.indexOf(o), done=!!o[2];
       var row=el("div","row"+(done?" done":""));
@@ -306,7 +323,25 @@ input[type=time]{border:0;background:#f5f5f5;border-radius:7px;padding:5px 6px;f
     for(var k=localStorage.length-1;k>=0;k--){var n=localStorage.key(k);
       if(n&&/^(d|done|tag):/.test(n)&&n.split(":")[1]<ls)localStorage.removeItem(n);}}catch(e){}
 
+  var SRV={};
   render();
+  fetch("aufgaben.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():{};}).then(function(j){SRV=j||{};render();}).catch(function(){});
+
+  var SR=window.SpeechRecognition||window.webkitSpeechRecognition, mic=document.getElementById("mic");
+  if(!SR){mic.hidden=true;document.getElementById("tip").textContent="Ins Feld tippen und das Mikrofon der Tastatur nutzen.";}
+  else{
+    var rec=null;
+    mic.addEventListener("click",function(){
+      if(rec){rec.stop();return;}
+      rec=new SR();rec.lang="de-DE";rec.interimResults=true;rec.continuous=false;
+      var inp=document.getElementById("sayIn"), finalText="";
+      mic.classList.add("rec");
+      rec.onresult=function(e){var s="";for(var i=0;i<e.results.length;i++){s+=e.results[i][0].transcript;}inp.value=s;finalText=s;};
+      rec.onerror=function(e){document.getElementById("tip").textContent="Spracheingabe ging nicht ("+e.error+"). Prüfe: Einstellungen → Safari → Mikrofon erlauben.";};
+      rec.onend=function(){mic.classList.remove("rec");rec=null;if(finalText.trim()){document.getElementById("say").requestSubmit();}};
+      try{rec.start();}catch(err){mic.classList.remove("rec");rec=null;}
+    });
+  }
 })();
 </script>
 </body>
