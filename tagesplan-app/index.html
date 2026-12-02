@@ -160,7 +160,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
     ["2026-12-14","Deutsch"],["2026-12-15","Englisch (prüfen)"],["2026-12-21","Mathe"]
   ];
   var PLAN_END = "2026-12-21";
-  var SLOTS=[["lernen","Lernen"],["gym","Gym"],["fussball","Fußball"],["fahr","Fahrschule"],["lightroom","Lightroom"],["zimmer","Zimmer aufräumen"],["hund","Hund rausgehen"]];
+  var SLOTS=[["lernen","Lernen"],["gym","Gym"],["fussball","Fußball"],["fahr","Fahrschule"],["hund","Hund rausgehen"],["zimmer","Zimmer aufräumen"],["lr","Lightroom – Fotos bearbeiten"]];
   var SPLITS=["Brust","Rücken","Beine","Schultern + Arme"];
   var WD=["So","Mo","Di","Mi","Do","Fr","Sa"];
   var WDL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
@@ -184,7 +184,6 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
     if(c==="schule")return "schule";
     if(c==="lernen")return "lernen";
     if(c==="fahr")return "fahr";
-    if(c==="arbeit")return "lightroom";
     if(/Cookie|Hund/i.test(t))return "hund";
     if(/Gym/i.test(t))return "gym";
     if(/Fußball|Spieltag|Training/i.test(t))return "fussball";
@@ -220,25 +219,15 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
       var lc=[["16:00","17:30"],["14:30","16:00"],["19:00","20:00"]];
       for(var j=0;j<lc.length;j++){if(!overlaps(s,lc[j][0],lc[j][1])){s.lernen=lc[j];break;}}
     }
-    // Termine aus dem Chat blockieren ebenfalls Zeit
-    var cb={};(SRV[iso(d)]||[]).forEach(function(o,i){if(o.t&&o.e)cb["c"+i]=[o.t,o.e];else if(o.t)cb["c"+i]=[o.t,hm(mins(o.t)+60)];});
-    function busyAt(a,b){return overlaps(s,a,b)||overlaps(cb,a,b);}
-    if(s.lightroom&&s.lightroom[0]&&overlaps(cb,s.lightroom[0],s.lightroom[1]))delete s.lightroom;
-    // Wenig los? Dann eigenständig Lightroom vorschlagen (1,5 Std im ersten freien Block)
-    if((!s.lightroom||!s.lightroom[0])&&!(learned.lightroom&&learned.lightroom[0]==="")){
-      var busy=0;Object.keys(s).concat(Object.keys(cb)).forEach(function(k){var v=s[k]||cb[k];if(k!=="hund"&&k!=="schule"&&v&&v[0]&&v[1])busy+=mins(v[1])-mins(v[0]);});
-      if(busy<=180){
-        var start=(s.schule&&s.schule[0])?Math.max(15*60,mins(s.schule[1]||"14:00")+60):10*60;
-        for(var h=start;h+90<=21*60;h+=30){var a=hm(h),b=hm(h+90);if(!busyAt(a,b)){s.lightroom=[a,b];break;}}
-      }
-    }
+    // Zimmer alle 3 Tage
+    var zl=get("zimmerLast"), due=!zl||Math.round((mid(d)-new Date(zl+"T00:00:00"))/86400000)>=3;
+    if(zl&&zl===iso(d))due=true;
+    if(due&&!s.zimmer){var zc=[["17:00","17:30"],["19:30","20:00"],["15:00","15:30"],["21:00","21:30"],["11:00","11:30"]];for(var z=0;z<zc.length;z++){if(!overlaps(s,zc[z][0],zc[z][1])){s.zimmer=zc[z];break;}}}
+    // Weniger los -> Lightroom vorschlagen
+    var busy=0;Object.keys(s).forEach(function(k){if(k!=="schule"&&k!=="hund"&&k!=="zimmer"&&s[k]&&s[k][0])busy++;});
+    busy+=chatItems(iso(d)).length;
+    if(busy<=3&&!s.lr){var lc2=[["16:00","17:30"],["14:30","16:00"],["19:00","20:30"],["10:00","11:30"]];for(var q=0;q<lc2.length;q++){if(!overlaps(s,lc2[q][0],lc2[q][1])){s.lr=lc2[q];break;}}}
     return s;
-  }
-  // Zimmer aufräumen: alle 3 Tage, ab dem letzten Abhaken gezählt
-  function zimmerDue(d){
-    var last=get("zimmerLast")||"2026-11-30";
-    var diff=Math.round((mid(d)-new Date(last+"T00:00:00"))/86400000);
-    return diff>=3||get("zimmerOn:"+iso(d))===1;
   }
   function nextExam(d){
     var k=iso(d), best=null;
@@ -296,10 +285,10 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
     if(ex)imp.push(["Klausur "+ex.name," "+inDays(ex.days)]);
     if(ov&&ov.study)imp.push(["Lernen: ",ov.study.join(", ")]);
     else if(ex&&ex.days>0)imp.push(["Lernen: ",ex.name]);
-    var g=slotVal(data,"gym"); if(g&&g[0])imp.push(["Gym: ",gymSplit(d)]);
-    var lr=slotVal(data,"lightroom"); if(lr&&lr[0]&&!data.done.lightroom)imp.push(["Lightroom"," "+lr[0]]);
-    if(zimmerDue(d)&&!data.done.zimmer)imp.push(["Zimmer aufräumen",""]);
+    var g=slotVal(data,"gym"); if(!data.done.gym&&!(data.slots.gym&&data.slots.gym[0]===""))imp.push(["Gym: ",gymSplit(d)+(g&&g[0]?" "+g[0]:" – Zeit?")]);
     var f=slotVal(data,"fussball"); if(f&&f[0])imp.push(["Fußball"," "+f[0]]);
+    var zz=slotVal(data,"zimmer"); if(zz&&zz[0]&&!data.done.zimmer)imp.push(["Zimmer aufräumen"," "+zz[0]]);
+    var lr=slotVal(data,"lr"); if(lr&&lr[0]&&!data.done.lr)imp.push(["Lightroom"," "+lr[0]]);
     var fs=slotVal(data,"fahr"); if(fs&&fs[0])imp.push(["Fahrschule"," "+fs[0]]);
     chatItems(key).forEach(function(o){var v=slotVal(data,"x:"+o.n)||[o.t||"",o.e||""];if(data.done["x:"+o.n])return;imp.push([o.n,v[0]?" "+v[0]+(v[1]?"–"+v[1]:""):(o.hint?" "+o.hint:" – Zeit?")]);});
     if(imp.length){
@@ -322,7 +311,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
 
     // Steht an
     var main=document.getElementById("main");main.innerHTML="";
-    var order=SLOTS.filter(function(sl){var v=slotVal(data,sl[0]);if(sl[0]==="zimmer")return zimmerDue(d)||data.done.zimmer;return (v&&v[0])||sl[0]==="lernen"||sl[0]==="gym";});
+    var order=SLOTS.filter(function(sl){var v=slotVal(data,sl[0]);return (v&&v[0])||sl[0]==="lernen"||sl[0]==="gym";});
     var hints={}, fixes={};
     chatItems(key).forEach(function(o){order.push(["x:"+o.n,o.n]);hints["x:"+o.n]=o.hint||"";fixes["x:"+o.n]=!!o.fix;});
     order.sort(function(a,b){
@@ -330,7 +319,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
       if(A&&!B)return -1;if(B&&!A)return 1;if(!A&&!B)return 0;return mins(A)-mins(B);
     });
     order.forEach(function(sl){
-      var k=sl[0], v=slotVal(data,k), on=!!(v&&v[0]), chat=k.indexOf("x:")===0||k==="zimmer", mine=data.slots[k]!==undefined||(chat&&fixes[k]), done=!!data.done[k];
+      var k=sl[0], v=slotVal(data,k), on=!!(v&&v[0]), chat=k.indexOf("x:")===0, mine=data.slots[k]!==undefined||(chat&&fixes[k]), done=!!data.done[k];
       var row=el("div","row"+(on||chat?"":" off")+(done?" done":""));
       var nm=el("div","name",sl[1]);
       if(chat&&hints[k])nm.appendChild(el("small",null,hints[k]));
@@ -356,7 +345,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
       }
       if(on||chat){
         var x=el("button","x","×");x.setAttribute("aria-label",sl[1]+" heute nicht");
-        x.addEventListener("click",function(){if(k==="zimmer"){var y=new Date(d);y.setDate(y.getDate()-2);put("zimmerLast",iso(y));put("zimmerOn:"+key,null);render();return;}if(chat&&!on){var h=get("hide")||{};h[sl[1]]=1;put("hide",h);}else setSlot(d,k,["",""]);render();});
+        x.addEventListener("click",function(){if(chat&&!on){var h=get("hide")||{};h[sl[1]]=1;put("hide",h);}else setSlot(d,k,["",""]);render();});
         row.appendChild(x);
       }
       if((mine&&on)||chat){
@@ -364,7 +353,7 @@ input.sugg{color:#aaa;background:#fff;border:1px dashed #ccc}
         c.setAttribute("aria-label","Erledigt: "+sl[1]);
         c.addEventListener("click",function(){
           var dd=dayData(d);dd.done[k]=done?0:1;saveDay(d,dd);
-          if(k==="zimmer"){if(!done){put("zimmerLast",key);put("zimmerOn:"+key,1);}else{put("zimmerLast",null);put("zimmerOn:"+key,null);}}
+          if(k==="zimmer"){if(!done)put("zimmerLast",key);else put("zimmerLast",null);}
           if(k==="gym"){
             var n=get("gymN")||0;
             if(!done){put("gs:"+key,gymSplit(d));put("gymN",n+1);}
