@@ -1,366 +1,308 @@
 {
  "kind": "tag",
- "dateLabel": "Mittwoch, 2. Dezember 2026",
- "updatedAt": "2026-12-02T05:53:30Z",
+ "dateLabel": "Donnerstag, 3. Dezember 2026",
+ "updatedAt": "2026-12-03T05:54:12Z",
  "top": [
   {
-   "head": "Ölpreis springt wegen Hormus:",
-   "text": "Brent stieg am Dienstag um 4,8 Prozent auf 94,79 Dollar, nachdem Irans Revolutionsgarden meldeten, drei Tanker seien beim Verlassen der Straße von Hormus auf Minen gelaufen. Ein US-Vertreter nannte die Angaben falsch, Trump sagte am selben Tag, die USA suchten keine Einigung mit Iran. Am Mittwochmorgen notiert Brent um 95 Dollar; Energie- und Inflationsrisiken steigen wieder."
+   "head": "Nvidia-Affäre weitet sich aus:",
+   "text": "Chefjurist Tim Teter widersprach am Mittwoch in einer nichtöffentlichen Anhörung laut Abgeordneten in mehreren Punkten den Aussagen von Konzernchef Jensen Huang vom Dienstag, etwa zu einer Jobanfrage der mutmaßlichen chinesischen Spionin Alice Huang. Die Aktie fiel am Mittwoch um 3 Prozent und nachbörslich weiter, heute muss Huang öffentlich vor dem Bankenausschuss des Senats aussagen. Für die ganze KI-Branche wächst damit das Risiko schärferer Exportkontrollen."
   },
   {
-   "head": "US-Rendite über 5 Prozent, Fed vor Zinserhöhung:",
-   "text": "Starke Daten vom Dienstag, ISM-Industrieindex 55,4 statt erwarteter 55,0 und mehr offene Stellen als prognostiziert, trieben die zehnjährige US-Rendite auf rund 5,06 Prozent. Der Markt rechnet fest damit, dass die Fed am 9. Dezember die Zinsen wieder anhebt. Das verteuert Kredite weltweit und stützt den Dollar."
+   "head": "Hormus treibt den Ölpreis weiter:",
+   "text": "In der Nacht zum Mittwoch liefen laut Irans Revolutionsgarden zwei weitere Tanker auf Seeminen, Irans Generalstabschef drohte am Mittwoch mit Angriffen auf Ölterminals in der ganzen Region. Brent stieg am Mittwoch um 0,6 Prozent auf 95,33 Dollar, nach einem Sprung um mehr als 4 Dollar am Dienstag. Noch fließen über 80 Prozent der Golf-Exporte von vor dem Krieg, die Risikoprämie bleibt aber hoch."
   },
   {
-   "head": "Euro-Inflation sinkt auf 3,7 Prozent:",
-   "text": "Die Teuerung im Euroraum fiel laut Eurostat-Schätzung vom Dienstag im November von 4,0 auf 3,7 Prozent, etwas stärker als erwartet. Eine weitere Zinserhöhung der EZB am 17. Dezember gilt trotzdem als wahrscheinlich. Zugleich stieg der Einkaufsmanagerindex der Industrie auf 53,0, den höchsten Stand seit viereinhalb Jahren."
+   "head": "Fed steuert auf Zinserhöhung zu:",
+   "text": "Die US-Privatwirtschaft schuf laut ADP im November 76.000 Stellen, etwas weniger als erwartet, der Oktober wurde auf 67.000 gesenkt. Die zehnjährige US-Rendite blieb am Mittwoch über 5 Prozent, der Markt rechnet mit einer Zinserhöhung der Fed am 9. Dezember. Entscheidend wird der offizielle Arbeitsmarktbericht am Freitag."
   },
   {
-   "head": "Trump bringt Staatsbeteiligung an Nvidia ins Spiel:",
-   "text": "Laut einem Semafor-Bericht vom Dienstag hat Trump eine Beteiligung des Staates am Chipkonzern angeregt; Nvidia stieg um 2,8 Prozent. Gleichzeitig musste Chef Jensen Huang am Dienstag stundenlang vor Abgeordneten zu mutmaßlich nach China umgeleiteten KI-Chips aussagen, Republikaner warfen ihm vorsätzliches Wegsehen vor. Am Donnerstag folgt eine öffentliche Anhörung im Senat; das Risiko schärferer Exportauflagen bleibt."
+   "head": "Kabinett beschließt Spritpreisdeckel:",
+   "text": "Ab Januar 2027 legt die Markttransparenzstelle werktäglich bundesweite Höchstpreise für Benzin und Diesel fest, das beschloss das Kabinett am Mittwoch. Gleichzeitig läuft die Energiesteuersenkung aus, laut Regierung wird das an der Zapfsäule spürbar sein, der Deckel soll nur Preisspitzen kappen. Bundestag und Bundesrat müssen noch zustimmen, Ökonomen bezweifeln die Wirkung."
   },
   {
-   "head": "Ford beendet Autobau in Köln:",
-   "text": "Ford stellt die Fahrzeugproduktion im Werk Niehl im Juni 2028 ein, das gab der Konzern am Dienstag bekannt; rund 2.300 Stellen fallen weg. Ford nennt hohe Kosten, schwache E-Auto-Nachfrage, billigere chinesische Konkurrenz und die EU-CO2-Vorgaben. Für den Autostandort Deutschland ist es ein weiterer harter Schlag."
+   "head": "Salesforce schockt mit Ausblick:",
+   "text": "Der SAP-Konkurrent steigerte den Umsatz im Quartal um 13 Prozent, erwartet für das vierte Quartal aber nur 12,14 bis 12,29 Milliarden Dollar und damit weniger als Analysten. Die Aktie fiel am Mittwochabend nachbörslich um rund 11 Prozent. Das belastet die Stimmung für europäische Softwarewerte wie SAP, die ohnehin unter KI-Sorgen leiden."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.558,80",
-    "change": "+0,73 %",
-    "note": "01.12., Xetra-Schluss",
-    "srcName": "finanzen.net (dpa-AFX)",
-    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096487",
+    "value": "25.801,24",
+    "change": "+0,95 %",
+    "note": "02.12., Xetra-Schluss",
+    "srcName": "finanzen.at, 02.12. 17:58 Uhr",
+    "url": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-frankfurt-anleger-lassen-dax-schlussendlich-steigen-1036817945",
     "movers": {
-     "note": "Xetra-Schluss 01.12.2026",
-     "srcName": "finanzen.ch",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/starker-wochentag-in-frankfurt-dax-verbucht-schlussendlich-gewinne-1036813855",
+     "note": "Xetra-Schluss 02.12.",
+     "srcName": "finanzen.at, 02.12. 17:58 Uhr",
+     "url": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-frankfurt-anleger-lassen-dax-schlussendlich-steigen-1036817945",
      "up": [
       {
+       "name": "Airbus",
+       "change": "+6,41 %",
+       "why": "Laut Pressebericht rund 90 Auslieferungen im November, mehr als erwartet."
+      },
+      {
+       "name": "Daimler Truck",
+       "change": "+3,18 %"
+      },
+      {
+       "name": "RWE",
+       "change": "+2,37 %"
+      },
+      {
        "name": "Siemens Energy",
-       "change": "+3,89 %",
-       "why": "Bank of America sieht für Windkraft in den USA deutlich bessere Aussichten."
+       "change": "+2,00 %"
       },
       {
-       "name": "Bayer",
-       "change": "+3,31 %",
-       "why": "Bank of America mit positivem Ausblick für die Pharmasparte 2027."
-      },
-      {
-       "name": "Commerzbank",
-       "change": "+2,93 %"
-      },
-      {
-       "name": "Merck",
-       "change": "+2,43 %"
-      },
-      {
-       "name": "Siemens",
-       "change": "+2,23 %"
+       "name": "Scout24",
+       "change": "+1,94 %"
       }
      ],
      "down": [
       {
-       "name": "Airbus",
-       "change": "−1,59 %"
+       "name": "Volkswagen Vz.",
+       "change": "−2,85 %"
       },
       {
-       "name": "SAP",
-       "change": "−1,34 %"
+       "name": "Commerzbank",
+       "change": "−1,51 %"
       },
       {
-       "name": "Fresenius Medical Care",
-       "change": "−1,20 %"
+       "name": "Mercedes-Benz",
+       "change": "−0,87 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.137,36",
-    "change": "+0,74 %",
-    "note": "01.12., Schluss",
-    "srcName": "finanzen.net (dpa-AFX)",
-    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096487",
+    "value": "6.212,75",
+    "change": "+1,23 %",
+    "note": "02.12., Schluss",
+    "srcName": "finanzen.at, 02.12. 17:58 Uhr",
+    "url": "https://www.finanzen.at/nachrichten/aktien/euro-stoxx-50-aktuell-euro-stoxx-50-zum-ende-des-mittwochshandels-mit-gewinnen-1036817937",
     "movers": {
-     "note": "Schluss 01.12.2026",
-     "srcName": "finanzen.ch",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/dienstagshandel-in-europa-euro-stoxx-50-letztendlich-mit-kursplus-1036813847",
+     "note": "Schluss 02.12.",
+     "srcName": "finanzen.at, 02.12. 17:58 Uhr",
+     "url": "https://www.finanzen.at/nachrichten/aktien/euro-stoxx-50-aktuell-euro-stoxx-50-zum-ende-des-mittwochshandels-mit-gewinnen-1036817937",
      "up": [
       {
+       "name": "Airbus",
+       "change": "+6,41 %",
+       "why": "Laut Pressebericht rund 90 Auslieferungen im November, mehr als erwartet."
+      },
+      {
+       "name": "UniCredit",
+       "change": "+2,55 %"
+      },
+      {
        "name": "Siemens Energy",
-       "change": "+3,89 %",
-       "why": "Bank of America sieht für Windkraft in den USA deutlich bessere Aussichten."
+       "change": "+2,00 %"
       },
       {
-       "name": "Bayer",
-       "change": "+3,31 %",
-       "why": "Bank of America mit positivem Ausblick für die Pharmasparte 2027."
+       "name": "Eni",
+       "change": "+1,24 %"
       },
       {
-       "name": "Siemens",
-       "change": "+2,23 %"
-      },
-      {
-       "name": "Infineon",
-       "change": "+2,15 %"
-      },
-      {
-       "name": "Deutsche Bank",
-       "change": "+2,03 %"
+       "name": "Intesa Sanpaolo",
+       "change": "+1,10 %"
       }
      ],
      "down": [
       {
-       "name": "Airbus",
-       "change": "−1,59 %"
+       "name": "Mercedes-Benz",
+       "change": "−0,87 %"
       },
       {
-       "name": "SAP",
-       "change": "−1,34 %"
+       "name": "Munich Re",
+       "change": "−0,81 %"
       },
       {
-       "name": "Rheinmetall",
-       "change": "−1,06 %"
+       "name": "BMW",
+       "change": "−0,65 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "27.523,77",
-    "change": "+1,69 %",
-    "note": "01.12., Schluss New York",
-    "srcName": "finanzen.net (dpa-AFX)",
-    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-tech-aktien-setzen-erholungsrally-fort-16096853",
+    "value": "27.367,56",
+    "change": "−0,57 %",
+    "note": "02.12., Schluss New York",
+    "srcName": "finanzen.net, 02.12. 22:32 Uhr",
+    "url": "https://www.finanzen.net/nachricht/aktien/nasdaq-100-aktuell-nasdaq-100-zum-ende-des-mittwochshandels-im-minus-16099059",
     "movers": {
-     "note": "Schluss 01.12.2026 (Seite ohne Zeitstempel, Werte decken sich mit Berichten zum 01.12.)",
-     "srcName": "stockanalysis.com",
-     "url": "https://stockanalysis.com/list/nasdaq-100-stocks/",
+     "note": "Schluss New York 02.12.",
+     "srcName": "finanzen.net, 02.12. 22:32 Uhr",
+     "url": "https://www.finanzen.net/nachricht/aktien/nasdaq-100-aktuell-nasdaq-100-zum-ende-des-mittwochshandels-im-minus-16099059",
      "up": [
       {
-       "name": "Nebius Group",
-       "change": "+8,72 %",
-       "why": "Erholung der KI-Infrastrukturwerte nach dem schwachen November."
+       "name": "Moderna",
+       "change": "+5,93 %"
       },
       {
-       "name": "AMD",
-       "change": "+8,40 %",
-       "why": "Breite Erholung der Chipwerte, Halbleiterindex plus 4,7 Prozent."
+       "name": "Thomson Reuters",
+       "change": "+4,04 %"
       },
       {
-       "name": "Monolithic Power Systems",
-       "change": "+8,35 %"
+       "name": "Vertex Pharmaceuticals",
+       "change": "+3,88 %"
       },
       {
-       "name": "Datadog",
-       "change": "+8,20 %"
+       "name": "DoorDash",
+       "change": "+3,86 %"
       },
       {
-       "name": "Strategy",
-       "change": "+7,34 %",
-       "why": "Bitcoin stieg wieder über 60.000 Dollar."
+       "name": "Amgen",
+       "change": "+3,38 %"
       }
      ],
      "down": [
       {
-       "name": "Copart",
-       "change": "−5,38 %",
-       "why": "Quartalsgewinn und Umsatz unter den Erwartungen."
+       "name": "Astera Labs",
+       "change": "−8,30 %"
       },
       {
-       "name": "Axon Enterprise",
-       "change": "−4,10 %"
+       "name": "Analog Devices",
+       "change": "−4,72 %"
       },
       {
-       "name": "Intuitive Surgical",
-       "change": "−2,88 %"
+       "name": "Western Digital",
+       "change": "−4,16 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.740,97",
-    "change": "+0,77 %",
-    "note": "01.12., Schluss",
-    "srcName": "Investing.com",
-    "url": "https://www.investing.com/indices/msci-world-historical-data"
+    "value": "4.754,02",
+    "change": "+0,34 %",
+    "note": "02.12., 22:10 Uhr, Indikation, kein offizieller Schluss",
+    "srcName": "boerse.de, 02.12. 22:10 Uhr",
+    "url": "https://www.boerse.de/indizes/MSCI-World/XC0009692739"
    },
    {
     "name": "Shanghai",
-    "value": "3.653,22",
-    "change": "−0,58 %",
-    "note": "01.12., Schluss",
-    "srcName": "Investing.com",
-    "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
+    "value": "3.667,76",
+    "change": "+0,40 %",
+    "note": "02.12., Schluss",
+    "srcName": "Armenpress, 02.12.",
+    "url": "https://armenpress.am/en/article/1267205"
    },
    {
-    "name": "Stärkste Bewegung: Kospi",
-    "value": "5.284,58",
-    "change": "+1,21 %",
-    "note": "01.12., Schluss Seoul",
-    "srcName": "Investing.com",
-    "url": "https://www.investing.com/indices/kospi-historical-data"
+    "name": "Stärkste Bewegung: CAC 40",
+    "value": "8.359,09",
+    "change": "+1,72 %",
+    "note": "02.12., Schluss Paris",
+    "srcName": "finanzen.at, 02.12. 17:58 Uhr",
+    "url": "https://www.finanzen.at/nachrichten/aktien/zuversicht-in-paris-cac-40-schlussendlich-mit-zuschlagen-1036817940"
    }
   ],
-  "comment": "Nach dem schwachen November setzten Chip- und KI-Werte am Dienstag ihre Erholung fort, Europa zog mit, gestützt von besserer Industriestimmung und sinkender Euro-Inflation. Gegenwind kommt von US-Renditen über 5 Prozent und dem Ölpreissprung nach den Meldungen aus der Straße von Hormus."
+  "comment": "Europa legte am Mittwoch kräftig zu, angeführt von Airbus, der CAC 40 stieg um 1,7 Prozent und der FTSE 100 schloss auf Rekordhoch. In New York drückten die Nvidia-Affäre und schwache Chipwerte den Nasdaq 100, der Dow stieg dagegen zum siebten Mal in Folge."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "USA",
-     "topic": "Unternehmen",
-     "head": "Warren Buffett ist tot",
-     "text": "Berkshire Hathaway teilte am Dienstagabend mit, dass Warren Buffett mit 96 Jahren gestorben ist. Die Führung hatte er bereits abgegeben, Greg Abel ist seit Jahresbeginn Vorstandschef; Berkshire war zum Handelsschluss am Dienstag rund 1,2 Billionen Dollar wert. Kurzfristige Folgen für den Konzern sind daher begrenzt, offen ist, wie Anleger auf den Wegfall der Symbolfigur reagieren.",
+     "region": "EU",
+     "topic": "Energie",
+     "head": "EU will feste Füllziele für Gasspeicher abschaffen",
+     "text": "Die EU-Kommission schlug am Mittwoch vor, das Ziel von 90 Prozent Füllstand nach dem Auslaufen Ende 2027 nicht zu verlängern, stattdessen sollen nationale Risikobewertungen zählen. Energiekommissar Jørgensen begründet das mit fast 20 Prozent weniger Gasverbrauch und flexiblerem LNG-Angebot. Weniger Pflichtkäufe im Sommer können Preisspitzen dämpfen, verschieben aber das Versorgungsrisiko auf die einzelnen Staaten. Parlament und Mitgliedstaaten müssen noch zustimmen.",
      "sources": [
       {
-       "name": "CNBC, 02.12. 00:01 Uhr",
-       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+       "name": "dpa-AFX via finanzen.net, 02.12.",
+       "url": "https://www.finanzen.net/nachricht/aktien/eu-kommission-will-weg-von-festen-fuellzielen-fuer-gasspeicher-16098084"
       },
       {
-       "name": "ZDFheute, 02.12. 04:39 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html"
+       "name": "dpa-AFX Konjunktur-Überblick via finanzen.at, 02.12. 17:00 Uhr",
+       "url": "https://www.finanzen.at/nachrichten/aktien/dpa-afx-ueberblick-konjunktur-vom-02-12-2026-17-00-uhr-1036817725"
       }
      ]
     },
     {
-     "head": "Kabinett soll heute Spritpreisdeckel beschließen",
      "region": "DE",
+     "topic": "Regulierung",
+     "head": "Offshore-Wind: Betreiber dürfen ersteigerte Flächen zurückgeben",
+     "text": "Das Kabinett beschloss am Mittwoch, dass Entwickler Flächen aus den Ausschreibungen 2023 und 2024 mit zusammen 9,5 Gigawatt einmalig gegen Pauschale zurückgeben können. Die Flächen sollen in Sonderauktionen mit höchstens 4 Gigawatt pro Jahr neu vergeben werden, zudem soll die Betriebsdauer von 25 auf 35 Jahre steigen. Hintergrund: Die teuren Zuschläge drohten unrentabel zu werden, der Ausbau auf See droht zu stocken.",
      "sources": [
       {
-       "name": "WirtschaftsWoche, 30.11.",
-       "url": "https://www.wiwo.de/politik/deutschland/mobilitaetskosten-spritpreisdeckel-soll-ab-4-januar-greifen/100273437.html"
-      },
-      {
-       "name": "Euronews, 30.11.",
-       "url": "https://de.euronews.com/2026/11/30/tankrabatt-geht-spritpreisdeckel-kommt-auch-auf-der-autobahn"
+       "name": "onvista, 02.12.",
+       "url": "https://www.onvista.de/news/2026/12-02-bundesregierung-erleichtert-rueckgabe-von-offshore-windprojekten-0-20-26584833"
       }
-     ],
-     "text": "Älter, Montag 30.11.: Die Bundesregierung will heute Gesetzentwurf und Verordnung für einen Spritpreisdeckel beschließen, der den Tankrabatt zum 1. Januar 2027 ablöst. Es gibt keinen festen Höchstpreis, sondern eine variable Obergrenze, die sich an Kosten und Großhandelspreisen orientiert; Autobahntankstellen sind ausgenommen. Gelten soll er zunächst bis Ende März, verlängerbar bis Ende 2027. Für Mineralölkonzerne und Tankstellen bedeutet das gedeckelte Margen, ob Verbraucher spürbar entlastet werden, ist offen.",
-     "topic": "Regulierung"
-    },
-    {
-     "head": "Koalition einigt sich auf EEG-Reform und Netzpaket",
-     "region": "DE",
-     "sources": [
-      {
-       "name": "Tagesspiegel, 01.12.",
-       "url": "https://www.tagesspiegel.de/politik/gerade-noch-rechtzeitig-einigung-der-koalition-bei-eeg-novelle-und-netzpaket-16349387.html"
-      },
-      {
-       "name": "t-online, 01.12.",
-       "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101553574/netzpaket-und-eeg-novelle-einspeiseverguetung-bleibt-doch-mit-einem-haken.html"
-      }
-     ],
-     "text": "Älter, Montag 30.11.: Union und SPD haben sich auf die EEG-Novelle und das Netzpaket verständigt. Die Einspeisevergütung für kleine Solaranlagen bleibt entgegen den Plänen von Ministerin Reiche vorerst erhalten, in überlasteten Netzregionen wird die Einspeisung von Wind- und Solarstrom begrenzt, eine Südquote soll mehr Windräder in Süddeutschland bringen. Die Zeit drängt, weil die EU-Genehmigung des alten EEG zum Jahreswechsel ausläuft. Für Projektierer und Anlagenbauer bringt das Planungssicherheit, ein abgestimmter Gesetzestext fehlt aber noch.",
-     "topic": "Energie"
+     ]
     },
     {
      "region": "EU",
-     "topic": "Regulierung",
-     "head": "EU weitet CO2-Grenzzoll auf Metallwaren aus",
-     "text": "Unterhändler von Rat und Europaparlament einigten sich am Dienstag, den CO2-Grenzausgleich ab 2028 auf 417 weiterverarbeitete Produkte auszudehnen, etwa Heizkörper, Schrauben, Rohre und Metallmöbel. Damit sollen Hersteller daran gehindert werden, die Abgabe auf Stahl und Aluminium durch Import fertiger Teile zu umgehen. Für Importeure steigen Kosten und Bürokratie, heimische Stahl- und Metallverarbeiter werden geschützt; die formale Bestätigung steht noch aus.",
+     "topic": "Konjunktur",
+     "head": "Euro-Arbeitslosigkeit steigt überraschend",
+     "text": "Die Arbeitslosenquote im Euroraum stieg im Oktober auf 6,6 Prozent von 6,5 Prozent, gemeldet am Mittwoch, erwartet war keine Veränderung. Zusammen mit einer Inflation von 3,7 Prozent bringt das die EZB in eine Zwickmühle zwischen schwächerer Konjunktur und hoher Teuerung.",
      "sources": [
       {
-       "name": "finanzen.at (dpa-AFX), 01.12.",
-       "url": "https://www.finanzen.at/nachrichten/aktien/eu-weitet-co2-zoll-auf-heizkoerper-und-metallwaren-aus-1036812232"
-      },
-      {
-       "name": "finanzen.net (dpa-AFX), 01.12. 17:04 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/dpa-afx-ueberblick-konjunktur-vom-01-12-2026-17-00-uhr-16096277"
+       "name": "dpa-AFX Konjunktur-Überblick via finanzen.at, 02.12. 17:00 Uhr",
+       "url": "https://www.finanzen.at/nachrichten/aktien/dpa-afx-ueberblick-konjunktur-vom-02-12-2026-17-00-uhr-1036817725"
       }
      ]
     },
     {
-     "region": "China",
-     "topic": "Handel",
-     "head": "Peking weist US-Warnung an Firmen zurück",
-     "text": "Chinas Handelsministerium wies am Dienstag eine Warnung mehrerer US-Behörden vom Montag zurück, die US-Firmen vor rechtlichen und finanziellen Risiken durch sechs neue chinesische Erlasse warnt, auch mit Verweis auf Chinas Kontrolle über Seltene Erden. Peking macht im Gegenzug US-Exportkontrollen für Chips und Sanktionen für die Unsicherheit verantwortlich. Der Ton zwischen beiden Ländern verschärft sich, während in Washington neue Zölle von bis zu 40 Prozent auf chinesische Waren geplant sind.",
+     "region": "DE",
+     "topic": "Konjunktur",
+     "head": "Autoindustrie verliert 4.000 Jobs im Monat, Elektrobranche fehlen Chips",
+     "text": "Laut IAB-Forscher Enzo Weber verliert die Autoindustrie samt Zulieferern derzeit rund 4.000 Stellen pro Monat, vor allem weil frei werdende Stellen nicht neu besetzt werden. Zugleich meldeten laut Ifo im November 49,5 Prozent der Hersteller von Elektronik und Datenverarbeitungsgeräten Materialengpässe, nach 41,5 Prozent im Oktober. Beide Meldungen kamen am Mittwoch und zeigen, dass die Industrie trotz besserer Stimmung nicht aus der Krise kommt.",
      "sources": [
       {
-       "name": "Investing.com, 01.12.",
-       "url": "https://www.investing.com/news/economy-news/china-rejects-us-business-risk-warning-accuses-washington-of-creating-uncertainty-5058367"
+       "name": "dpa-AFX Konjunktur-Überblick via finanzen.at, 02.12. 17:00 Uhr",
+       "url": "https://www.finanzen.at/nachrichten/aktien/dpa-afx-ueberblick-konjunktur-vom-02-12-2026-17-00-uhr-1036817725"
       }
      ]
     },
     {
-     "region": "Welt",
-     "topic": "Handel",
-     "head": "Südkorea mit Rekordexporten dank Chips",
-     "text": "Südkoreas Exporte erreichten im November laut am Dienstag veröffentlichten Daten einen Rekord von 121,64 Milliarden Dollar, mehr als doppelt so viel wie ein Jahr zuvor. Getrieben wird das fast vollständig von der Nachfrage nach Speicherchips für KI-Rechenzentren. Der Kospi stieg am Dienstag um 1,2 Prozent und legt am Mittwoch weiter zu.",
+     "region": "Europa",
+     "topic": "Unternehmen",
+     "head": "Airbus springt nach starkem November",
+     "text": "Airbus hat laut einem Bericht der Zeitung La Tribune im November rund 90 Flugzeuge ausgeliefert, mehr als Analysten erwartet hatten. Um das Jahresziel von 870 Jets zu schaffen, wären im Dezember aber fast 160 Auslieferungen nötig. Die Aktie stieg am Mittwoch um 6,4 Prozent und zog DAX, Euro Stoxx 50 und CAC 40 mit.",
      "sources": [
       {
-       "name": "AP, 01.12.",
-       "url": "https://ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"
+       "name": "dpa-AFX Unternehmens-Überblick via onvista, 02.12. 15:15 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-02-dpa-afx-ueberblick-unternehmen-vom-02-12-2026-15-15-uhr-0-10-26584970"
       },
       {
-       "name": "Investing.com, 02.12.",
-       "url": "https://www.investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310"
+       "name": "finanzen.at, 02.12. 17:58 Uhr",
+       "url": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-frankfurt-anleger-lassen-dax-schlussendlich-steigen-1036817945"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Unternehmen",
-     "head": "Nvidia-Händler Megaspeed: neue Vorwürfe",
-     "text": "Laut einer am Dienstag veröffentlichten Recherche der New York Times hatte Nvidia den Kunden Megaspeed schon im Juni 2025 wegen möglicher Umleitung von Chips markiert; ein malaysischer Ableger erhielt danach dennoch KI-Ausrüstung für über 800 Millionen Dollar. Megaspeed steht seit dem 23. November auf der US-Sperrliste. Am Mittwoch drückte das die KI-Werte in Asien, der regionale MSCI-Index gab fast seinen ganzen Frühgewinn ab.",
+     "head": "Ford: Rückruf und Absatzminus, Aktie bricht ein",
+     "text": "Ford ruft 704.000 SUVs der Modelle Bronco Sport und Escape zurück, weil Kohlenmonoxid in den Innenraum gelangen kann, zwei Todesfälle werden damit in Verbindung gebracht. Der US-Absatz fiel im November um 8,9 Prozent. Die Aktie verlor am Mittwoch 6,9 Prozent, belastet auch durch die am Dienstag angekündigte Schließung der Kölner Fahrzeugproduktion.",
      "sources": [
+      {
+       "name": "Yahoo Finance, Datum unklar",
+       "url": "https://finance.yahoo.com/markets/stocks/article/ford-stock-drops-after-700k-cars-recalled-for-possible-carbon-monoxide-leaks-165225483.html"
+      },
       {
        "name": "Investing.com, 02.12.",
-       "url": "https://www.investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310"
-      },
-      {
-       "name": "NPR, 01.12.",
-       "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+       "url": "https://uk.investing.com/news/stock-market-news/us-shares-mixed-at-close-of-trade-dow-jones-industrial-average-up-063-5014757"
       }
      ]
     },
     {
-     "region": "USA",
-     "topic": "Energie",
-     "head": "SpaceX-Auftrag lässt Bloom Energy um 18 Prozent steigen",
-     "text": "Laut Bloomberg will SpaceX Brennstoffzellen von Bloom Energy für ein milliardenschweres Rechenzentrum in Texas einsetzen, die Aktie sprang am Dienstag um 18 Prozent. Der Fall zeigt, wie stark der Strombedarf von KI-Rechenzentren inzwischen Energieanbieter abseits des Netzes antreibt.",
+     "region": "Japan",
+     "topic": "Zinsen",
+     "head": "Yen fällt über 160 je Dollar",
+     "text": "Der Dollar stieg am Donnerstagmorgen auf 160,94 Yen und damit auf das Niveau, bei dem Japan und die USA im Juli gemeinsam am Devisenmarkt eingegriffen hatten. Treiber ist der Zinsabstand zu den USA, wo die Fed eher erhöht. Ein neuer Eingriff Tokios wird damit wahrscheinlicher und könnte die Märkte durchschütteln.",
      "sources": [
       {
-       "name": "CNBC, 01.12. 23:23 Uhr",
-       "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+       "name": "AP, 03.12. 06:25 Uhr",
+       "url": "https://www.wsls.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
       },
       {
-       "name": "finanzen.net (dpa-AFX), 01.12.",
-       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-tech-aktien-setzen-erholungsrally-fort-16096853"
-      }
-     ]
-    },
-    {
-     "head": "Aixtron kauft südkoreanischen ALD-Spezialisten",
-     "region": "DE",
-     "sources": [
-      {
-       "name": "finanzen.net (EQS-Adhoc), 02.12. 04:07 Uhr",
-       "url": "https://finanzen.net/nachricht/aktien/eqs-adhoc-aixtron-unterzeichnet-vereinbarung-zum-erwerb-des-ald-unternehmens-isac-research-16097054"
-      }
-     ],
-     "text": "Heute früh: Der Halbleiterausrüster Aixtron hat um 04:07 Uhr per Ad-hoc-Mitteilung den Kauf von 100 % an ISAC Research gemeldet, einem südkoreanischen Hersteller von Anlagen für die Atomlagenabscheidung. Aixtron erweitert damit sein Angebot in einem wachsenden Feld der Chipfertigung und stärkt seine Präsenz in Korea. Einen Kaufpreis nennen die vorliegenden Meldungen nicht.",
-     "topic": "Unternehmen"
-    },
-    {
-     "region": "DE",
-     "topic": "Unternehmen",
-     "head": "Gerresheimer verkauft Kunststoffsparte früher",
-     "text": "Der kriselnde Verpackungshersteller schloss den Verkauf seines Geschäfts mit Kunststoff-Primärverpackungen am Montagabend früher als geplant ab, der Erlös fließt noch ins Geschäftsjahr 2026 und soll die Bilanz sanieren. Die Aktie stieg am Dienstag um 11,6 Prozent.",
-     "sources": [
-      {
-       "name": "finanzen.net (dpa-AFX), 01.12. 15:19 Uhr",
-       "url": "https://finanzen.net/nachricht/aktien/dpa-afx-ueberblick-unternehmen-vom-01-12-2026-15-15-uhr-16095877"
-      },
-      {
-       "name": "finanzen.net (dpa-AFX), 01.12. 18:07 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096487"
+       "name": "Japan Times, 02.12.",
+       "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
       }
      ]
     }
@@ -370,16 +312,40 @@
    "name": "Veröffentlichte Zahlen",
    "items": [
     {
-     "head": "Marvell: Rekordumsatz, Aktie fällt trotzdem",
-     "text": "Der Chipentwickler meldete am Dienstagabend für das dritte Geschäftsquartal einen Umsatz von 3,16 Milliarden Dollar, 52 Prozent mehr als im Vorjahr und knapp über den Erwartungen; der bereinigte Gewinn je Aktie lag mit 1,11 Dollar einen Cent über der Prognose, nach GAAP 0,75 Dollar. Für das vierte Quartal erwartet Marvell 3,9 Milliarden Dollar Umsatz, über der Marktschätzung von 3,73 Milliarden. Nach einem Plus von 6 Prozent im regulären Handel fiel die Aktie nachbörslich um rund 6 Prozent; belastet haben Gewinnmitnahmen und Sorgen über die Verwässerung durch die geplante Lumentum-Übernahme.",
+     "head": "Salesforce: Rekordquartal, aber schwacher Ausblick",
+     "text": "Der Umsatz stieg im dritten Geschäftsquartal bis Ende Oktober um 13 Prozent auf 11,6 Milliarden Dollar, darin 470 Millionen von der übernommenen Informatica, über den Erwartungen von rund 11,5 Milliarden. Der bereinigte Gewinn je Aktie stieg um 27 Prozent auf 4,14 Dollar, der freie Cashflow fiel aber um 33 Prozent. Für das vierte Quartal erwartet Salesforce nur 8 bis 10 Prozent Wachstum und 12,14 bis 12,29 Milliarden Dollar Umsatz, weniger als erwartet. Die Aktie fiel am Mittwochabend nachbörslich um rund 11 Prozent.",
      "sources": [
       {
-       "name": "Investing.com, 01.12.",
-       "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-marvell-beats-q3-2026-estimates-but-shares-fall-after-hours-93CH-5059943"
+       "name": "Salesforce, 02.12.",
+       "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
       },
       {
-       "name": "CNBC, 01.12. 23:23 Uhr",
-       "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+       "name": "Investing.com, 02.12.",
+       "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-salesforce-beats-q3-2026-estimates-shares-tumble-after-hours-93CH-5062889"
+      }
+     ]
+    },
+    {
+     "head": "Inditex: Zara-Mutter wächst weiter",
+     "text": "Der Umsatz stieg in den ersten neun Geschäftsmonaten um 8,4 Prozent auf 30,5 Milliarden Euro, der Nettogewinn um 7,8 Prozent auf 5,0 Milliarden Euro. Im dritten Quartal legte der Umsatz um 9,7 Prozent auf 10,8 Milliarden Euro zu, der Gewinn um 9,3 Prozent auf 2,0 Milliarden, leicht über den Erwartungen. Vom 1. bis 28. November wuchs der Umsatz währungsbereinigt um 8 Prozent, die Prognose einer stabilen Bruttomarge bleibt. Die Aktie stieg am Mittwoch.",
+     "sources": [
+      {
+       "name": "FashionUnited, 02.12.",
+       "url": "https://fashionunited.de/nachrichten/business/inditex-kann-auch-im-dritten-quartal-kraftig-wachsen/2026120269637"
+      },
+      {
+       "name": "finanzen.net, 02.12.",
+       "url": "https://www.finanzen.net/nachricht/aktien/keine-flaute-inditex-aktie-im-fokus-zara-mutter-trotzt-der-konsumflaute-16097387"
+      }
+     ]
+    },
+    {
+     "head": "Snowflake: Wachstum beschleunigt, Prognose erhöht",
+     "text": "Der Produktumsatz stieg im dritten Geschäftsquartal um 45 Prozent auf 1,68 Milliarden Dollar, der Gesamtumsatz um 43 Prozent auf 1,74 Milliarden, über den Erwartungen von rund 1,65 Milliarden. Der Nettoverlust sank auf 229 Millionen Dollar von 292 Millionen im Vorjahr. Für das Gesamtjahr erhöht Snowflake die Prognose für den Produktumsatz auf 6,23 Milliarden Dollar von 6,07 Milliarden. Die Aktie legte nachbörslich zu, die genaue Höhe ist nicht sicher belegt.",
+     "sources": [
+      {
+       "name": "Snowflake, SEC-Mitteilung, 02.12.",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
       }
      ]
     }
@@ -387,15 +353,14 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 02.12.2026, 06:53 Uhr. Kurse: Schluss vom 01.12.2026.",
-  "Top-Quellen: Hormus (CNBC 02.12. 05:38 Uhr, ABC News 01.12.), US-Zinsen (AP 01.12., Investing.com 02.12.), Euro-Inflation (finanzen.net/dpa-AFX 01.12. 17:04 Uhr, finanzen.ch/AWP 01.12.), Nvidia (CNBC 01.12., NPR 01.12.), Ford (ZDFheute 01.12. 14:16 Uhr).",
-  "Hormus: Die Minentreffer sind nur von Irans Revolutionsgarden behauptet und nicht unabhängig bestätigt; ein US-Vertreter bestreitet sie.",
-  "Nvidia-Staatsbeteiligung: beruht auf einem Semafor-Bericht, es gibt keine offizielle Bestätigung oder Details.",
-  "Sechster Kasten: Der Nasdaq Composite (+1,31 %) bewegte sich etwas stärker als der Kospi, wurde aber wegen der Überschneidung mit dem Nasdaq 100 nicht genommen. Für den Sensex war kein belastbarer Schluss zu finden.",
-  "Nasdaq-100-Gewinner und -Verlierer: Die Liste von stockanalysis.com trägt kein Datum; die Werte (z. B. AMD +8,40 %, Palantir +7,22 %) stimmen mit Berichten zum 01.12. überein. Für Monolithic Power, Datadog, Axon und Intuitive Surgical wurde kein Grund gefunden.",
-  "Shanghai, MSCI World, Kospi: Schlusswerte nur aus einer Quelle (Investing.com); Shanghai läuft am Mittwoch noch.",
-  "Zahlen: Inditex, Aurubis und Salesforce berichten erst am heutigen Mittwoch, Werte lagen bei Redaktionsschluss noch nicht vor. MongoDB und Okta meldeten am Dienstag ebenfalls, belastbare Zahlen fehlten, die Aktien fielen nachbörslich jeweils rund 8 Prozent (CNBC).",
-  "Nicht aufgenommen: Rentenkompromiss zur Frührente, weil von der Regierung noch nicht bestätigt; Houthi-Angriffe auf saudische Energieanlagen vom Montag, weil älter als 24 Stunden.",
-  "Spritpreisdeckel, EEG-Reform und Aixtron stammen aus der früheren Fassung dieser Ausgabe von heute 07:00 Uhr und wurden übernommen."
+  "Stand der Ausgabe: Donnerstag, 3. Dezember 2026, 06:55 Uhr. Kurse: Schluss vom 02.12.2026.",
+  "MSCI World: kein offizieller Schlusskurs gefunden, angegeben ist die Ariva-Indikation von 22:10 Uhr über boerse.de.",
+  "Shanghai: Schlusskurs nur über die Nachrichtenagentur Armenpress belegt, passt rechnerisch zum Vortagesschluss von 3.653,22.",
+  "Gewinner und Verlierer: für MSCI World, Shanghai und CAC 40 keine belastbare Liste gefunden. Gründe für Kursbewegungen nur bei Airbus belegt.",
+  "Euro-Arbeitslosenquote nur über dpa-AFX belegt, die Eurostat-Mitteilung selbst wurde nicht gefunden.",
+  "Snowflake: Höhe der nachbörslichen Kursreaktion nicht aus seriöser Quelle belegt.",
+  "Bei mehreren Quellen war keine Uhrzeit zu finden, beim Ford-Bericht auch kein Datum.",
+  "Warren Buffetts Tod stand bereits in der gestrigen Ausgabe, die Berkshire-Aktie schloss am Mittwoch laut AP 0,4 Prozent höher.",
+  "Heute im Blick: Huangs öffentliche Anhörung im US-Senat, Tesla-Hauptversammlung um 22 Uhr, Überprüfung der DAX-Zusammensetzung um 22:05 Uhr."
  ]
 }
