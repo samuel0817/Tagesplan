@@ -1,270 +1,214 @@
 {
  "kind": "tag",
- "dateLabel": "Freitag, 4. Dezember 2026",
- "updatedAt": "2026-12-04T05:55:08Z",
+ "dateLabel": "Samstag, 5. Dezember 2026",
+ "updatedAt": "2026-12-05T05:54:32Z",
  "top": [
   {
-   "head": "KI-Angst um Verschlüsselung erschüttert Krypto und Banken:",
-   "text": "Nach der Warnung der NSA vom Mittwoch, KI-Fortschritte könnten zusammen mit Quantenrechnern gängige Verschlüsselung bedrohen, fiel Bitcoin am Donnerstag um rund 12 Prozent und zeitweise unter 52.000 Dollar, am Freitagmorgen bis auf 50.780 Dollar. Strategy verlor 15,5 Prozent, Coinbase 9,9 Prozent, in Frankfurt fielen Deutsche Bank um 2,5 und Commerzbank um 1,5 Prozent. Gewinner sind Sicherheitsfirmen: Palo Alto Networks stieg um 14 Prozent, CrowdStrike um 13,5 Prozent. Ausgelöst hatte die Debatte eine Anthropic-Studie von Ende November zu theoretischen Schwächen gitterbasierter Kryptografie; dass aktuelle Verschlüsselung gebrochen ist, belegt bisher niemand.",
-   "sources": [
-    {
-     "name": "AP via ClickOnDetroit, 03.12.",
-     "url": "https://clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us"
-    },
-    {
-     "name": "CNBC, 02.12. 20:24 Uhr, aktualisiert 03.12. 15:13 Uhr",
-     "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
-    },
-    {
-     "name": "dpa-AFX via finanzen.net, 03.12. 18:02 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-16101045"
-    },
-    {
-     "name": "AFP via France 24, 04.12.",
-     "url": "https://www.france24.com/en/live-news/20261204-most-asian-stocks-build-on-gains-bitcoin-extends-losses-after-rout"
-    }
-   ]
+   "head": "US-Arbeitsmarkt schrumpft überraschend:",
+   "text": "Die US-Wirtschaft hat im November 6.000 Stellen abgebaut, erwartet war ein Plus von 90.000, meldete das Arbeitsministerium am Freitag. Es ist der erste Rückgang seit Juli, die beiden Vormonate wurden um zusammen 78.000 Stellen nach unten korrigiert. Die Zinserhöhung der Fed am Mittwoch gilt weiter als sicher, Wetten auf einen großen Schritt gingen aber zurück, die zehnjährige Rendite fiel von 5,07 auf 5,01 Prozent."
   },
   {
-   "head": "Huang räumt im Senat Chip-Abfluss nach China ein:",
-   "text": "Nvidia-Chef Jensen Huang bestätigte am Donnerstag vor dem Bankenausschuss des US-Senats mindestens einen Fall, in dem Nvidia-Chips über einen Systemhersteller nach China gelangten, und sagte, Nvidia könne Endkunden nicht verlässlich nachverfolgen. Senatorin Warren will ihn wegen mutmaßlicher Falschaussage an das Justizministerium verweisen und brachte eine Zerschlagung ins Spiel, der Ausschuss droht Handelsminister Lutnick mit einer Vorladung. Für Nvidia wächst damit das Risiko schärferer Exportauflagen; die Aktie schloss nur 0,8 Prozent tiefer.",
-   "sources": [
-    {
-     "name": "CNBC, 03.12.",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
-    },
-    {
-     "name": "CBS News, 03.12.",
-     "url": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/"
-    }
-   ]
+   "head": "Nvidia verpasst Frist für Quartalsbericht:",
+   "text": "Nvidia hat am Freitag erklärt, seinen 10-Q-Bericht nicht fristgerecht einreichen zu können, und räumt wesentliche Schwächen der internen Finanzkontrollen ein. Grund sind Untersuchungen zu Beziehungen von Chef Jensen Huang zu einer früheren Megaspeed-Managerin und zu Mitarbeitern sowie mögliche Verstöße gegen Exportregeln. Die Aktie fiel um 7,8 Prozent, der Bericht soll bis Mittwoch, 9. Dezember, folgen."
   },
   {
-   "head": "Starke US-Daten zementieren Zinserhöhung der Fed:",
-   "text": "Die Erstanträge auf Arbeitslosenhilfe fielen am Donnerstag auf 181.000, erwartet waren 192.000, der ISM-Index der Dienstleister stieg auf 55,8 Punkte. Die zehnjährige US-Rendite kletterte auf 5,08 Prozent, der Markt erwartet am 9. Dezember eine Zinserhöhung. Heute um 14:30 Uhr kommt der offizielle Arbeitsmarktbericht für November, ein starker Wert würde weitere Erhöhungen 2027 wahrscheinlicher machen.",
-   "sources": [
-    {
-     "name": "dpa-AFX via ariva, 03.12. 17:00 Uhr",
-     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-03-12-2026-17-00-uhr-12229752"
-    },
-    {
-     "name": "AP via ClickOnDetroit, 03.12.",
-     "url": "https://clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us"
-    }
-   ]
+   "head": "OpenAI-Bericht löst weltweiten KI-Ausverkauf aus:",
+   "text": "Laut Wall Street Journal liegt OpenAIs hochgerechneter Jahresumsatz Ende November bei rund 50 Milliarden Dollar und damit etwa 20 Prozent unter dem internen Ziel. Am Freitag fielen der Kospi um 5 Prozent, Softbank um 7 Prozent, der Nasdaq 100 um 2,6 Prozent, CoreWeave sogar um 12 Prozent. Die Frage, ob sich die Milliarden für Chips und Rechenzentren rechnen, belastet damit erneut den gesamten Tech-Sektor."
   },
   {
-   "head": "Erzeugerpreise im Euroraum steigen um 13,1 Prozent:",
-   "text": "Die Preise der Hersteller lagen im Oktober 13,1 Prozent über dem Vorjahr, so stark wie seit Anfang 2023 nicht mehr, erwartet waren 12,6 Prozent, gemeldet am Donnerstag. Treiber sind die hohen Energiekosten, die mit Verzögerung bei den Verbrauchern ankommen. Das erhöht den Druck auf die EZB, die in zwei Wochen über die Zinsen entscheidet.",
-   "sources": [
-    {
-     "name": "dpa-AFX via ariva, 03.12. 17:00 Uhr",
-     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-03-12-2026-17-00-uhr-12229752"
-    },
-    {
-     "name": "dpa-AFX via ariva, 03.12. 18:30 Uhr",
-     "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-eurostoxx-etwas-hoeher-in-12229878"
-    }
-   ]
+   "head": "OECD warnt vor dünnen Puffern:",
+   "text": "Die OECD hob am Freitag ihre Prognose für das Weltwachstum 2026 auf 3,2 Prozent an, erwartet aber in den G20 eine Inflation von 3,9 Prozent und weitere Zinserhöhungen. Für Deutschland sieht sie 2027 nur 1,0 Prozent Wachstum, 0,1 Punkte weniger als im September. Als Risiko nennt sie die EU-Gasspeicher, die so leer sind wie seit über 15 Jahren nicht zu dieser Jahreszeit."
   },
   {
-   "head": "Ölpreis fällt trotz neuer Minentreffer:",
-   "text": "Brent verlor am Donnerstag 2,5 Prozent auf 92,94 Dollar, obwohl die Angriffe auf Schiffe rund um die Straße von Hormus anhalten. Gegen den Preis wirkten steigende US-Rohöllager und ein dünner Jahresendhandel, das offene Interesse bei Brent ist so niedrig wie seit September 2024 nicht. Am Freitagmorgen notierte Brent bei rund 92,40 Dollar, steuert aber weiter auf ein Wochenplus zu.",
-   "sources": [
-    {
-     "name": "AP via ClickOnDetroit, 03.12.",
-     "url": "https://clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us"
-    },
-    {
-     "name": "Investing.com, 04.12. 03:55 Uhr",
-     "url": "https://www.investing.com/news/commodities-news/oil-set-for-strongest-weekly-gain-since-october-as-hormuz-tensions-persist-5066012"
-    }
-   ]
+   "head": "Ölpreis fällt trotz Minen in der Straße von Hormus:",
+   "text": "Brent verlor am Freitag 1,4 Prozent auf 91,63 Dollar, obwohl Irans Revolutionsgarden behaupten, seit Donnerstagabend seien drei Tanker auf Minen gelaufen; unabhängig bestätigt ist das nicht. Das US-Militär zerstörte nach eigenen Angaben am Donnerstag eine iranische Minenleger-Drohne. Die US-Blockade würgt Irans Ölexporte weiter ab, der Markt setzt aber auf ein wachsendes Angebot."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.812,68",
-    "change": "+0,04 %",
-    "note": "03.12., Xetra-Schluss",
-    "srcName": "finanzen.at, 03.12.",
-    "url": "https://www.finanzen.at/index/dax",
+    "value": "25.917,05",
+    "change": "+0,40 %",
+    "note": "04.12., Xetra-Schluss",
+    "srcName": "finanzen.at, 04.12. 17:58 Uhr",
+    "url": "https://www.finanzen.at/nachrichten/aktien/freitagshandel-in-frankfurt-dax-schliesst-in-der-gewinnzone-1036825575",
     "movers": {
-     "note": "Xetra-Schluss 03.12., Stand 17:57 Uhr",
-     "srcName": "finanzen.net, 03.12. 17:57 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/boerse-frankfurt-dax-zum-ende-des-donnerstagshandels-mit-zuschlaegen-16101019",
+     "note": "Xetra-Schluss 04.12.",
+     "srcName": "finanzen.at, 04.12. 17:58 Uhr",
+     "url": "https://www.finanzen.at/nachrichten/aktien/freitagshandel-in-frankfurt-dax-schliesst-in-der-gewinnzone-1036825575",
      "up": [
       {
-       "name": "Infineon",
-       "change": "+4,66 %",
-       "why": "Chipwerte waren europaweit gefragt."
+       "name": "Rheinmetall",
+       "change": "+4,55 %",
+       "why": "Bundeswehr-Auftrag für Übungsmunition im zweistelligen Millionenbereich."
       },
       {
-       "name": "Siemens Energy",
-       "change": "+3,70 %"
+       "name": "Scout24",
+       "change": "+2,86 %"
       },
       {
-       "name": "Daimler Truck",
-       "change": "+3,53 %",
-       "why": "Lkw-Aufträge in Nordamerika lagen im November fast beim Dreifachen des Vorjahres."
+       "name": "SAP",
+       "change": "+2,71 %"
       },
       {
-       "name": "Siemens",
-       "change": "+3,18 %"
+       "name": "Deutsche Börse",
+       "change": "+2,55 %"
       },
       {
-       "name": "Continental",
-       "change": "+2,82 %"
+       "name": "Siemens Healthineers",
+       "change": "+2,18 %"
       }
      ],
      "down": [
       {
-       "name": "Deutsche Börse",
-       "change": "−3,51 %"
+       "name": "Hochtief",
+       "change": "−3,31 %",
+       "why": "Gewinnmitnahmen bei KI-Profiteuren nach den Verlusten der US-Techwerte."
       },
       {
-       "name": "Münchener Rück",
-       "change": "−2,53 %"
+       "name": "Siemens Energy",
+       "change": "−2,50 %",
+       "why": "Gewinnmitnahmen bei KI-Profiteuren."
       },
       {
-       "name": "Mercedes-Benz",
-       "change": "−2,51 %"
+       "name": "Commerzbank",
+       "change": "−1,96 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.221,01",
-    "change": "+0,17 %",
-    "note": "03.12., Schluss",
-    "srcName": "finanzen.at, 03.12.",
-    "url": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-europa-euro-stoxx-50-verbucht-schlussendlich-gewinne-1036821968",
+    "value": "6.201,04",
+    "change": "−0,32 %",
+    "note": "04.12., Schluss",
+    "srcName": "finanzen.ch, 04.12. 17:58 Uhr",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/minuszeichen-in-europa-euro-stoxx-50-notiert-zum-ende-des-freitagshandels-im-minus-1036825553",
     "movers": {
-     "note": "Schluss 03.12., Stand 17:58 Uhr",
-     "srcName": "finanzen.at, 03.12. 17:58 Uhr",
-     "url": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-europa-euro-stoxx-50-verbucht-schlussendlich-gewinne-1036821968",
+     "note": "Schluss 04.12.",
+     "srcName": "finanzen.ch, 04.12. 17:58 Uhr",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/minuszeichen-in-europa-euro-stoxx-50-notiert-zum-ende-des-freitagshandels-im-minus-1036825553",
      "up": [
       {
-       "name": "Infineon",
-       "change": "+4,66 %",
-       "why": "Chipwerte waren europaweit gefragt."
+       "name": "Rheinmetall",
+       "change": "+4,55 %",
+       "why": "Bundeswehr-Auftrag für Übungsmunition."
       },
       {
-       "name": "Siemens Energy",
-       "change": "+3,70 %"
+       "name": "SAP",
+       "change": "+2,71 %"
       },
       {
-       "name": "Siemens",
-       "change": "+3,18 %"
+       "name": "Deutsche Börse",
+       "change": "+2,55 %"
+      },
+      {
+       "name": "BMW",
+       "change": "+1,56 %"
       },
       {
        "name": "Enel",
-       "change": "+0,15 %"
-      },
-      {
-       "name": "Airbus",
-       "change": "+0,15 %"
+       "change": "+1,41 %"
       }
      ],
      "down": [
       {
-       "name": "Deutsche Börse",
-       "change": "−3,51 %"
+       "name": "Siemens Energy",
+       "change": "−2,50 %",
+       "why": "Gewinnmitnahmen bei KI-Profiteuren."
       },
       {
-       "name": "Münchener Rück",
-       "change": "−2,53 %"
+       "name": "Infineon",
+       "change": "−1,73 %",
+       "why": "Schwäche der Chipwerte nach neuen KI-Zweifeln."
       },
       {
-       "name": "Mercedes-Benz",
-       "change": "−2,51 %"
+       "name": "Deutsche Bank",
+       "change": "−1,73 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "27.610,99",
-    "change": "+0,89 %",
-    "note": "03.12., Schluss",
-    "srcName": "finanzen.at, 03.12.",
-    "url": "https://www.finanzen.at/index/nasdaq_100",
+    "value": "26.895,39",
+    "change": "−2,59 %",
+    "note": "04.12., Schluss",
+    "srcName": "investing.com, Schluss 04.12.",
+    "url": "https://www.investing.com/indices/nq-100-historical-data",
     "movers": {
-     "note": "Schluss 03.12.",
-     "srcName": "stockanalysis.com, abgerufen 04.12.",
+     "note": "Schluss 04.12.",
+     "srcName": "stockanalysis.com, Datum unklar",
      "url": "https://stockanalysis.com/list/nasdaq-100-stocks/",
      "up": [
       {
-       "name": "Palo Alto Networks",
-       "change": "+14,17 %",
-       "why": "Cybersecurity-Werte nach der NSA-Warnung zur Verschlüsselung gefragt."
-      },
-      {
-       "name": "CrowdStrike",
-       "change": "+13,53 %",
-       "why": "Cybersecurity-Werte nach der NSA-Warnung gefragt."
-      },
-      {
-       "name": "Sandisk",
-       "change": "+12,27 %"
-      },
-      {
-       "name": "Nebius",
-       "change": "+12,25 %"
-      },
-      {
        "name": "Fortinet",
-       "change": "+11,32 %",
-       "why": "Cybersecurity-Werte nach der NSA-Warnung gefragt."
+       "change": "+8,31 %"
+      },
+      {
+       "name": "Monster Beverage",
+       "change": "+3,18 %",
+       "why": "Deutsche Bank stufte auf Kaufen hoch, Kursziel 50 Dollar."
+      },
+      {
+       "name": "Moderna",
+       "change": "+3,00 %"
+      },
+      {
+       "name": "Vertex Pharmaceuticals",
+       "change": "+2,74 %"
+      },
+      {
+       "name": "Thomson Reuters",
+       "change": "+2,61 %"
       }
      ],
      "down": [
       {
-       "name": "DexCom",
-       "change": "−15,92 %",
-       "why": "Medicare will die Erstattung von Glukosesensoren enger fassen als erwartet."
+       "name": "CoreWeave",
+       "change": "−12,23 %",
+       "why": "WSJ-Bericht, dass OpenAI seine internen Umsatzziele verfehlt."
       },
       {
-       "name": "Strategy",
-       "change": "−15,49 %",
-       "why": "Bitcoin-Absturz trifft den größten Bitcoin-Halter unter den Firmen."
+       "name": "Nebius",
+       "change": "−11,49 %",
+       "why": "WSJ-Bericht, dass OpenAI seine internen Umsatzziele verfehlt."
       },
       {
-       "name": "Copart",
-       "change": "−6,37 %"
+       "name": "Arm",
+       "change": "−10,15 %",
+       "why": "WSJ-Bericht, dass OpenAI seine internen Umsatzziele verfehlt."
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.757,94",
-    "change": "+0,18 %",
-    "note": "Tageswert 03.12. (MSCI Daily, USD)",
-    "srcName": "onvista, 03.12.",
-    "url": "https://www.onvista.de/index/MSCI-WORLD-Index-3193857"
+    "value": "4.704,09",
+    "change": "−1,13 %",
+    "note": "04.12., Schluss",
+    "srcName": "investing.com, Schluss 04.12.",
+    "url": "https://www.investing.com/indices/msci-world-historical-data"
    },
    {
     "name": "Shanghai",
-    "value": "3.664,02",
-    "change": "−0,10 %",
-    "note": "03.12., Schluss",
-    "srcName": "finanzen.at, 03.12.",
-    "url": "https://www.finanzen.at/index/shanghai_composite"
+    "value": "3.618,69",
+    "change": "−1,24 %",
+    "note": "04.12., Schluss",
+    "srcName": "investing.com, Schluss 04.12.",
+    "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
    },
    {
     "name": "Stärkste Bewegung: Kospi",
-    "value": "5.518,27",
-    "change": "+3,17 %",
-    "note": "03.12., Schluss",
-    "srcName": "finanzen.at, 03.12.",
-    "url": "https://www.finanzen.at/index/kospi"
+    "value": "5.241,55",
+    "change": "−5,01 %",
+    "note": "04.12., Schluss",
+    "srcName": "investing.com, Schluss 04.12.",
+    "url": "https://www.investing.com/indices/kospi-historical-data"
    }
   ],
-  "comment": "Die NSA-Warnung zur Verschlüsselung trieb am Donnerstag Cybersecurity- und Chipwerte und drückte Bitcoin, Börsenbetreiber und Banken. Asiens Chipbörsen in Seoul und Tokio legten kräftig zu, Europa und der Dow traten vor dem US-Arbeitsmarktbericht auf der Stelle."
+  "comment": "Der WSJ-Bericht über OpenAIs verfehlte Umsatzziele und Nvidias verspäteter Quartalsbericht lösten am Freitag einen weltweiten Ausverkauf bei KI- und Chipwerten aus, Asien traf es mit minus 5 Prozent im Kospi am härtesten. Der DAX hielt sich dank Rheinmetall, SAP und sinkender Zinssorgen nach dem schwachen US-Arbeitsmarkt im Plus und schaffte fast 2 Prozent Wochengewinn."
  },
  "sections": [
   {
@@ -273,143 +217,80 @@
     {
      "region": "USA",
      "topic": "Regulierung",
-     "head": "Medicare will Glukosesensoren enger erstatten",
-     "text": "Regionale Medicare-Abrechnungsstellen legten am Donnerstag einen Entwurf vor, wonach Typ-2-Diabetiker ohne Insulin Glukosesensoren nur erstattet bekommen, wenn andere Medikamente nach mindestens drei Monaten nicht reichen. Die Branche hatte mit einem deutlich größeren Markt gerechnet. DexCom stürzte um fast 16 Prozent, auch Abbott gab nach; der Entwurf kann bis Mitte Januar kommentiert werden, die Entscheidung soll Mitte 2027 fallen.",
+     "head": "Huang-Protokoll erhöht Druck für strengere Exportgesetze",
+     "text": "Am Freitagabend wurde das Protokoll der nichtöffentlichen Befragung von Nvidia-Chef Huang durch zwei Ausschüsse des Repräsentantenhauses vom Dienstag veröffentlicht; Huang antwortete darin 138-mal mit Ich erinnere mich nicht und 122-mal mit Ich weiß nicht. Die Ausschussvorsitzenden werfen ihm vorsätzliche Blindheit vor und fordern noch vor Jahresende ein Gesetz zu Exportkontrollen. Trump sagte am Freitag dagegen, die Aussagen enthielten nichts Strafbares, der Kongress solle die Anhörungen beenden. Für Nvidia steht damit das Geschäft mit Rechenzentren in Asien unter verschärfter politischer Beobachtung, Handelsminister Lutnick muss am 17. Dezember unter Eid aussagen.",
      "sources": [
       {
-       "name": "Bloomberg, 03.12.",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-03/dexcom-abbott-fall-on-medicare-proposal-for-diabetes-devices"
+       "name": "AP, 04.12.",
+       "url": "https://www.click2houston.com/business/2026/12/05/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview/"
       },
       {
-       "name": "Yahoo Finance, 03.12.",
-       "url": "https://finance.yahoo.com/healthcare/articles/dexcom-sinks-15-medicare-proposes-155337019.html"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Unternehmen",
-     "head": "Safran will Rüstungsoptik-Hersteller Theon übernehmen",
-     "text": "Der französische Triebwerks- und Rüstungskonzern Safran will den griechischen Nachtsichtgeräte-Hersteller Theon für einen Milliardenbetrag kaufen, zunächst 70 Prozent von Gründer Christian Hadjiminas, teilten beide am Donnerstag mit. Ziel ist ein europäischer Marktführer für KI-gestützte Optik im Rüstungsbereich. Die Safran-Aktie stieg um rund 2 Prozent.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 03.12. 15:15 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-03-12-2026-15-15-uhr-12229507"
-      },
-      {
-       "name": "dpa-AFX via ariva, 03.12. 18:30 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-eurostoxx-etwas-hoeher-in-12229878"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Regulierung",
-     "head": "EU droht Meta mit Strafe wegen Betrugsanzeigen",
-     "text": "Nach vorläufigen Ergebnissen der EU-Kommission vom Donnerstag schützt Meta die Nutzer von Facebook und Instagram nicht ausreichend vor betrügerischer Werbung. Bestätigt sich der Verstoß, drohen nach dem Digital Services Act Strafen von bis zu 6 Prozent des weltweiten Umsatzes.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 03.12. 15:15 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-03-12-2026-15-15-uhr-12229507"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Autoindustrie: Stimmung bricht ein, E-Autos boomen",
-     "text": "Der Ifo-Geschäftsklimaindex der Autobranche fiel im November von minus 4,1 auf minus 12,0 Punkte, Lage und Erwartungen wurden schlechter bewertet, gemeldet am Donnerstag. Zugleich wurden laut Kraftfahrt-Bundesamt im November rund 99.400 reine E-Autos neu zugelassen, 78 Prozent mehr als vor einem Jahr, vor allem wegen der staatlichen Prämie. Die Förderung verschiebt also den Absatz, löst aber die Ertragsprobleme der Hersteller nicht.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 03.12. 17:00 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-03-12-2026-17-00-uhr-12229752"
-      },
-      {
-       "name": "dpa-AFX via ariva, 03.12. 15:15 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-03-12-2026-15-15-uhr-12229507"
+       "name": "CNBC, 04.12.",
+       "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Unternehmen",
-     "head": "Daimler Truck profitiert von US-Lkw-Boom",
-     "text": "Die Bestellungen für schwere Lkw in Nordamerika lagen im November Berichten zufolge fast beim Dreifachen des Vorjahres. Daimler Truck stieg am Donnerstag um 3,5 Prozent, Traton um 0,5 Prozent.",
+     "head": "Oracle fällt unter 100 Dollar, Kreditabsicherung so teuer wie nie",
+     "text": "Die Oracle-Aktie verlor am Freitag rund 8 Prozent und fiel unter 100 Dollar, so tief wie seit Mai 2023 nicht mehr. Die Prämien für Kreditausfallversicherungen auf Oracle-Anleihen erreichten ein Rekordhoch. Der Markt zweifelt damit zunehmend, ob der schuldenfinanzierte Ausbau von KI-Rechenzentren für Kunden wie OpenAI aufgeht.",
      "sources": [
       {
-       "name": "dpa-AFX via finanzen.net, 03.12. 18:02 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-16101045"
+       "name": "CNBC, 04.12. 18:29 Uhr",
+       "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
       }
      ]
     },
     {
-     "region": "Japan",
-     "topic": "Zinsen",
-     "head": "Yen schwächer als 161 je Dollar",
-     "text": "Der Yen fiel in dieser Woche über die Marke von 161 je Dollar, am Freitagmorgen stand der Dollar bei 160,98 Yen. Japans Finanzminister und US-Finanzminister vereinbarten, sich bei Währungsfragen weiter abzustimmen, Händler achten auf ein mögliches Eingreifen Tokios. Ein schwacher Yen verbilligt japanische Exporte und verteuert Energieimporte.",
+     "region": "USA",
+     "topic": "Konjunktur",
+     "head": "US-Verbraucher erwarten weniger Inflation",
+     "text": "Das Konsumklima der Universität Michigan stieg im Dezember nach erster Schätzung vom Freitag um 4,2 auf 55,7 Punkte, erwartet waren 53,2. Die Inflationserwartung für die kommenden zwölf Monate sank von 3,7 auf 3,5 Prozent. Das stützt den Konsum und nimmt der Fed etwas Druck für einen großen Zinsschritt am Mittwoch.",
      "sources": [
       {
-       "name": "AFP via France 24, 04.12.",
-       "url": "https://www.france24.com/en/live-news/20261204-most-asian-stocks-build-on-gains-bitcoin-extends-losses-after-rout"
+       "name": "AP, 04.12. 22:23 Uhr",
+       "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"
+      },
+      {
+       "name": "dpa-AFX, 04.12. 17:00 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-04-12-2026-17-00-uhr-12231129"
       }
      ]
     },
     {
-     "region": "DE",
+     "region": "Welt",
+     "topic": "Energie",
+     "head": "Westen will Russlands Schattenflotte härter treffen",
+     "text": "Bei einem Treffen in Paris haben westliche Verbündete am Freitag schärfere Maßnahmen gegen Russlands Schattenflotte angekündigt. Künftig sollen auch maritime Dienstleister, Kapitäne und das Netzwerk dahinter sanktioniert werden. Über die Flotte laufen rund 80 Prozent der russischen Ölexporte, schärfere Kontrollen würden Moskaus Einnahmen und das Ölangebot außerhalb der Sanktionen treffen.",
+     "sources": [
+      {
+       "name": "dpa-AFX, 04.12. 17:00 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-04-12-2026-17-00-uhr-12231129"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Konjunktur",
+     "head": "Einzelhandel im Euroraum wächst wieder",
+     "text": "Die Umsätze im Einzelhandel der Eurozone stiegen im Oktober um 0,4 Prozent zum Vormonat, erwartet waren 0,3 Prozent, meldete Eurostat am Freitag. Im September hatte es noch ein Minus von 0,7 Prozent gegeben. Trotz hoher Energiepreise hält der Konsum damit vorerst.",
+     "sources": [
+      {
+       "name": "dpa-AFX, 04.12. 17:00 Uhr",
+       "url": "https://www.boerse.de/nachrichten/dpa-AFX-Ueberblick-KONJUNKTUR-vom-04122026-1700-Uhr/38754420"
+      }
+     ]
+    },
+    {
+     "region": "USA",
      "topic": "Unternehmen",
-     "head": "Keine DAX-Änderung, Befesa steigt in den MDax auf",
-     "text": "Bei der Indexüberprüfung am Donnerstagabend blieb der DAX unverändert, die Lufthansa verpasste den Aufstieg erneut. Im MDax ersetzt Befesa den Chipzulieferer Suss Microtec, der in den SDax wechselt. Die Änderungen gelten ab dem 21. Dezember.",
+     "head": "SEC wirft Broker Freedom Holding Betrug vor",
+     "text": "Die US-Börsenaufsicht SEC hat am Freitag Betrugsvorwürfe gegen den an der Nasdaq notierten Broker Freedom Holding und dessen Chef Timur Turlov erhoben. Die Aktie brach daraufhin um mehr als 25 Prozent ein.",
      "sources": [
       {
-       "name": "Handelsblatt, 03.12.",
-       "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-befesa-verdraengt-suss-aus-dem-mdax-keine-aenderungen-im-dax/100274933.html"
-      },
-      {
-       "name": "STOXX, 03.12.",
-       "url": "https://stoxx.com/stoxx-announces-scheduled-adjustments-to-dax-blue-chip-indices-dec-3-2026/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Veröffentlichte Zahlen",
-   "items": [
-    {
-     "head": "Kroger: Gewinnprognose erhöht, Umsatz stagniert",
-     "text": "Der größte US-Supermarktbetreiber setzte im dritten Quartal bis 7. November 34,9 Milliarden Dollar um nach 33,9 Milliarden im Vorjahr, flächenbereinigt ohne Sprit aber nur 0,1 Prozent mehr. Der bereinigte Gewinn je Aktie stieg auf 1,23 Dollar von 1,05 Dollar, nach einem Verlust im Vorjahr steht nun ein operativer Gewinn von 996 Millionen Dollar. Die Prognose für den bereinigten Gewinn je Aktie hob Kroger auf 5,20 bis 5,35 Dollar an, Umsatz und operativer Gewinn sollen aber nur am unteren Ende der Spanne landen. Die Zahlen kamen am Donnerstag vor Handelsbeginn.",
-     "sources": [
-      {
-       "name": "Kroger, Pressemitteilung (SEC), 03.12.",
-       "url": "https://www.sec.gov/Archives/edgar/data/0000056873/000110465926134087/tm2630942d1_ex99-1.htm"
-      }
-     ]
-    },
-    {
-     "head": "Dollar General: Gewinn steigt kräftiger als erwartet",
-     "text": "Der Umsatz stieg im dritten Quartal auf rund 11,1 Milliarden Dollar von 10,6 Milliarden, flächenbereinigt um 3,1 Prozent bei mehr Kunden. Der Gewinn je Aktie legte um 16,4 Prozent auf 1,49 Dollar zu und lag über den Erwartungen von 1,41 Dollar, der Umsatz traf sie etwa. Für das Gesamtjahr erwartet der Discounter nun 7,90 bis 8,00 Dollar Gewinn je Aktie; die Aktie gab am Donnerstag trotzdem nach.",
-     "sources": [
-      {
-       "name": "Dollar General, Pressemitteilung (SEC), 03.12.",
-       "url": "https://www.sec.gov/Archives/edgar/data/0000029534/000110465926134075/tm2630604d1_ex99.htm"
-      },
-      {
-       "name": "Investing.com, 03.12.",
-       "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-dollar-general-posts-q3-2026-profit-beat-stock-slips-93CH-5738364"
-      }
-     ]
-    },
-    {
-     "head": "Ulta Beauty: Starkes Quartal, Prognose angehoben",
-     "text": "Der Kosmetikhändler steigerte den Umsatz im dritten Quartal um 7,8 Prozent auf 3,08 Milliarden Dollar, flächenbereinigt um 5,8 Prozent. Der Gewinn je Aktie stieg um 14,8 Prozent auf 5,90 Dollar und übertraf die Erwartungen von 5,63 Dollar. Für das Jahr erwartet Ulta nun 29,05 bis 29,25 Dollar Gewinn je Aktie statt 28,70 bis 29,00; nachbörslich reagierte die Aktie am Donnerstagabend kaum.",
-     "sources": [
-      {
-       "name": "Ulta Beauty, Pressemitteilung (SEC), 03.12.",
-       "url": "https://www.sec.gov/Archives/edgar/data/0001403568/000110465926134325/ulta-ex99d1.htm"
-      },
-      {
-       "name": "Investing.com, 03.12.",
-       "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5065558"
+       "name": "CNBC, 04.12. 18:29 Uhr",
+       "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
       }
      ]
     }
@@ -417,12 +298,13 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: Freitag, 4. Dezember 2026, 07:00 Uhr. Kurse: Schluss vom 03.12.2026.",
-  "Euro Stoxx 50: Gewinner- und Verliererliste nur von finanzen.at; sie wirkt auf deutsche Handelsplätze gestützt, dpa-AFX nennt zusätzlich ASML und STMicro als Spitzenwerte, ohne Prozentzahlen. finanzen.at nennt im Text 6.224,34 Punkte (+0,22 %), angegeben ist der offizielle Schluss 6.221,01.",
-  "MSCI World: nur der MSCI-Tageswert über onvista gefunden, Bezugszeitpunkt nicht eindeutig. Shanghai und Kospi nur über finanzen.at belegt.",
-  "Nasdaq-100-Liste von stockanalysis.com ohne Zeitstempel, Werte stimmen aber mit AP und CNBC überein. Für Sandisk, Nebius, Copart, Siemens Energy, Siemens, Continental, Deutsche Börse, Münchener Rück und Mercedes wurde kein Grund gefunden.",
-  "EU-Vorwurf an Meta, Safran-Theon, Daimler-Truck-Aufträge und die Euro-Erzeugerpreise nur über dpa-AFX belegt, die Eurostat-Mitteilung selbst wurde nicht gefunden. Dollar General: Höhe des Kursrückgangs nicht gefunden.",
-  "Nicht aufgenommen: Hormel (minus 11,6 Prozent laut AP, Zahlen nicht aus Primärquelle geprüft), C3.ai und DocuSign (keine erlaubte Quelle bzw. keine Indexrelevanz), Tesla-Hauptversammlung (keine erlaubte Quelle).",
-  "Heute im Blick: US-Arbeitsmarktbericht 14:30 Uhr; Fed-Entscheid am 9. Dezember, EZB in zwei Wochen."
+  "Stand der Ausgabe: Samstag, 5. Dezember 2026, 07:00 Uhr. Kurse: Schluss vom 04.12.2026.",
+  "Quellen der Top-Meldungen: US-Arbeitsmarkt AP und dpa-AFX; Nvidia CNBC (04.12. 22:50 Uhr) und AP; OpenAI-Bericht dpa-AFX, AP und CNBC; OECD Pressemitteilung der OECD und dpa (04.12. 15:48 Uhr); Öl und Hormus AP, 04.12.",
+  "Keine Section Veröffentlichte Zahlen: Ulta und Kroger standen schon in der gestrigen Ausgabe, seit Freitagmorgen gab es keine Zahlen großer Index-Konzerne. DocuSign, Guidewire und SentinelOne nicht aufgenommen.",
+  "Euro Stoxx 50: finanzen.ch nennt 6.201,04 Punkte (−0,32 %), dpa-AFX 6.201,54 (−0,31 %). Nasdaq 100, MSCI World, Shanghai und Kospi nur aus den historischen Daten von investing.com belegt; für den Kospi keine Gewinner- und Verliererliste gefunden.",
+  "Nasdaq-100-Liste von stockanalysis.com ohne Zeitstempel, die Werte stimmen aber mit AP und CNBC zum Freitag überein (Nvidia −7,81 %, CoreWeave −12,23 %). Für Fortinet, Moderna, Vertex, Thomson Reuters, Scout24, SAP, Deutsche Börse, Healthineers, BMW, Enel, Commerzbank und Deutsche Bank wurde kein Grund gefunden.",
+  "Unbestätigt: Irans Angaben zu drei Minentreffern; Trumps Aussage vom Samstag, Irans Ölexporte seien auf null gefallen (keine erlaubte Quelle). Die US-Arbeitslosenquote von 4,0 Prozent nur indirekt über einen AP-Text belegt, deshalb nicht genannt.",
+  "Weggelassen: Swiss Re senkt Gewinnziel 2027 auf 15 Dollar je Aktie (nur dpa-AFX), Bitcoin unter 50.000 Dollar (keine erlaubte Quelle), EU-Mercosur-Handel plus 18 Prozent (nur dpa-AFX).",
+  "Nächste Woche: Fed-Entscheid am Mittwoch, 9.12., Nvidias 10-Q bis 9.12., EZB am 17.12."
  ]
 }
