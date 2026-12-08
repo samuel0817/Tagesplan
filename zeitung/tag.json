@@ -1,345 +1,387 @@
 {
  "kind": "tag",
- "dateLabel": "Montag, 7. Dezember 2026",
- "updatedAt": "2026-12-07T05:53:36Z",
+ "dateLabel": "Dienstag, 8. Dezember 2026",
+ "updatedAt": "2026-12-08T05:51:22Z",
  "top": [
   {
-   "head": "Fed-Woche beginnt mit Verlusten:",
-   "text": "Die US-Notenbank entscheidet am Mittwoch, eine Zinserhöhung um 0,25 Punkte gilt trotz des Stellenabbaus im November als so gut wie sicher. Am Montagmorgen lagen die Futures auf Nasdaq 100 und Euro Stoxx 50 rund 0,6 bis 0,7 Prozent im Minus, die zehnjährige US-Rendite stieg wieder auf gut 5,03 Prozent. Die US-Inflationsdaten für November kommen erst am Donnerstag, die EZB entscheidet acht Tage nach der Fed."
+   "head": "Nvidia-Skandal drückt die Tech-Börsen:",
+   "text": "Die Nvidia-Aktie fiel am Montag um 5,7 Prozent, nachdem der Konzern am Freitagabend seinen Quartalsbericht wegen wesentlicher Schwächen in den internen Kontrollen verschoben hatte. Der US-Halbleiterindex verlor knapp 4 Prozent, Infineon im DAX 3,5 Prozent; Nvidia will die Nachfrist bis Mittwoch einhalten, Chef Huang muss am Donnerstag erneut vor den Geheimdienstausschuss."
   },
   {
-   "head": "NSA will KI-Kryptoforschung an die Leine legen:",
-   "text": "Laut einem Reuters-Bericht vom Samstag erwägt der US-Geheimdienst NSA Sicherheitsfreigaben für Forscher, Grenzen für kommerzielle Nutzer und ein Vorab-Zugriffsrecht auf Funde, wenn KI Schwächen in Verschlüsselung entdeckt. Google, OpenAI und Anthropic haben solche Arbeiten auf Bitten der NSA bereits pausiert. Es wären die schärfsten Eingriffe in diesem Feld seit den 1990er-Jahren und ein direkter Eingriff in das Geschäft der KI-Labore."
+   "head": "Tesla-SpaceX-Fusion geplatzt:",
+   "text": "Die Sonderausschüsse beider Musk-Konzerne konnten sich am Montag vor allem bei der Bewertung nicht einigen. Tesla stürzte um 10,4 Prozent ab und riss den Nasdaq 100 mit auf minus 1,6 Prozent; der Zusammenschluss hätte einen Konzern im Wert von rund 3,5 Billionen Dollar geschaffen."
   },
   {
-   "head": "Nvidia bekommt Entlastung vom Justizminister, aber keine Entwarnung:",
-   "text": "US-Justizminister Todd Blanche sagte am Sonntag, es gebe keine Beweise für Straftaten von Nvidia oder Chef Jensen Huang, die Ermittlungen zu Exportverstößen laufen aber weiter. Nvidia prüft laut eigener SEC-Mitteilung bestimmte Lieferungen kontrollierter Produkte in Taiwan auf Regelkonformität. Im neuen Nachthandel fiel die Aktie bis zu 2,7 Prozent, der verschobene Quartalsbericht soll am Mittwoch kommen."
+   "head": "Fed vor nächster Zinserhöhung:",
+   "text": "Die US-Notenbank unter Kevin Warsh entscheidet am Mittwochabend, erwartet wird eine Anhebung um 0,25 Punkte auf 4,00 bis 4,25 Prozent. Der schwache Arbeitsmarktbericht vom Freitag mit 6.000 verlorenen Stellen hat einen halben Punkt vom Tisch genommen, an der Erhöhung selbst zweifelt bei einer Inflation nahe 3,8 Prozent kaum jemand."
   },
   {
-   "head": "Tankerangriffe vor Fujairah treiben Öl:",
-   "text": "Seit Freitag wurden vor den Häfen Fujairah und Khor Fakkan in den Emiraten mindestens drei Tanker von Geschossen getroffen, darunter ein Supertanker, während die Huthis weiter Saudi-Arabien angreifen. Brent stieg am Montagmorgen um rund 1,5 Prozent auf knapp 93 Dollar, nachdem es in den zwei Handelstagen davor fast 4 Prozent verloren hatte. Fujairah ist der wichtigste Ausweichhafen für Öl, das die Straße von Hormus umgeht."
+   "head": "Audi will bis zu 12.500 weitere Stellen streichen:",
+   "text": "Der Aufsichtsrat hat am Montag ein neues US-Werk beschlossen und Neckarsulm eine Perspektive gegeben, verlangt dafür aber laut IG Metall massiven Stellenabbau, Einkommenskürzungen und einen Einstellungsstopp bis 2031. Betriebsrat und Gewerkschaft kündigen Widerstand an, die Verhandlungen beginnen in den kommenden Wochen."
   },
   {
-   "head": "Cyberangriff legt LG Energy Solution weltweit lahm:",
-   "text": "Der südkoreanische Batteriehersteller, Zulieferer von Tesla, GM und Hyundai, hat nach einem am Sonntag entdeckten Angriff die Produktion in allen Werken gestoppt. Die betroffenen Standorte stehen für fast ein Drittel des Umsatzes von zuletzt 17,9 Milliarden Dollar, einen Termin für den Neustart gibt es nicht. Die Aktie fiel am Montag in Seoul um bis zu 5,5 Prozent, Autobauern drohen Lieferengpässe bei Batterien."
+   "head": "Deutsche Industrie mit Auftragseinbruch:",
+   "text": "Die Bestellungen fielen im Oktober um 3,1 Prozent zum Vormonat, erwartet war ein Plus von 1,0 Prozent; Auto und Maschinenbau stehen erneut massiv unter Druck. BDI-Präsident Leibinger sagte am Montag, der Industrie gingen derzeit 15.000 Jobs pro Monat verloren."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.917,05",
-    "change": "+0,40 %",
-    "note": "04.12., Xetra-Schluss",
-    "srcName": "finanzen.at, 04.12. 17:58 Uhr",
-    "url": "https://www.finanzen.at/nachrichten/aktien/freitagshandel-in-frankfurt-dax-schliesst-in-der-gewinnzone-1036825575",
+    "value": "25.799,36",
+    "change": "−0,45 %",
+    "note": "07.12., Xetra-Schluss",
+    "srcName": "ariva.de (dpa-AFX), 07.12.",
+    "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-12233301",
     "movers": {
-     "note": "Xetra-Schluss 04.12.",
-     "srcName": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/freitagshandel-in-frankfurt-dax-schliesst-in-der-gewinnzone-1036825575",
+     "note": "Schluss 07.12.",
+     "srcName": "finanzen.net",
+     "url": "https://www.finanzen.net/index/dax",
      "up": [
       {
-       "name": "Rheinmetall",
-       "change": "+4,55 %",
-       "why": "Bundeswehrauftrag für Übungsmunition im zweistelligen Millionenbereich."
+       "name": "Münchener Rück",
+       "change": "+1,96 %"
       },
       {
-       "name": "Scout24",
-       "change": "+2,86 %"
+       "name": "Hannover Rück",
+       "change": "+1,70 %"
       },
       {
-       "name": "SAP",
-       "change": "+2,71 %"
+       "name": "E.ON",
+       "change": "+1,22 %"
       },
       {
-       "name": "Deutsche Börse",
-       "change": "+2,55 %"
+       "name": "BASF",
+       "change": "+0,94 %"
       },
       {
-       "name": "Siemens Healthineers",
-       "change": "+2,18 %"
+       "name": "Vonovia",
+       "change": "+0,88 %"
       }
      ],
      "down": [
       {
-       "name": "Hochtief",
-       "change": "−3,31 %",
-       "why": "Verkäufe bei KI-nahen Werten nach der Nasdaq-Schwäche."
+       "name": "Infineon",
+       "change": "−3,48 %",
+       "why": "Im Sog von Nvidia und des Rückschlags bei US-Halbleiterwerten."
+      },
+      {
+       "name": "Rheinmetall",
+       "change": "−2,76 %",
+       "why": "Gewinnmitnahmen bei Rüstungswerten nach der jüngsten Erholung."
       },
       {
        "name": "Siemens Energy",
-       "change": "−2,50 %"
-      },
-      {
-       "name": "Commerzbank",
-       "change": "−1,96 %"
+       "change": "−2,65 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.201,54",
-    "change": "−0,31 %",
-    "note": "04.12., Schluss",
-    "srcName": "dpa-AFX über ariva, 04.12. 18:07 Uhr",
-    "url": "https://www.ariva.de/news/aktien-europa-schluss-eurostoxx-unterbricht-sechstaegige-12231190",
+    "value": "6.187,23",
+    "change": "−0,23 %",
+    "note": "07.12., Schluss",
+    "srcName": "finanzen.at, 07.12.",
+    "url": "https://www.finanzen.at/nachrichten/aktien/angespannte-stimmung-in-europa-euro-stoxx-50-fallt-letztendlich-zurueck-1036829551",
     "movers": {
-     "note": "Schluss 04.12.",
+     "note": "Schluss 07.12.",
      "srcName": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/euro-stoxx-50-handel-aktuell-euro-stoxx-50-beendet-die-sitzung-weit-in-der-verlustzone-1036825567",
+     "url": "https://www.finanzen.at/nachrichten/aktien/angespannte-stimmung-in-europa-euro-stoxx-50-fallt-letztendlich-zurueck-1036829551",
      "up": [
       {
-       "name": "Rheinmetall",
-       "change": "+4,55 %",
-       "why": "Bundeswehrauftrag für Übungsmunition."
+       "name": "Münchener Rück",
+       "change": "+1,96 %"
       },
       {
-       "name": "SAP",
-       "change": "+2,71 %"
+       "name": "BASF",
+       "change": "+0,94 %"
       },
       {
-       "name": "Deutsche Börse",
-       "change": "+2,55 %"
-      },
-      {
-       "name": "BMW",
-       "change": "+1,56 %"
+       "name": "Allianz",
+       "change": "+0,88 %"
       },
       {
        "name": "Enel",
-       "change": "+1,41 %"
+       "change": "+0,71 %"
+      },
+      {
+       "name": "Deutsche Bank",
+       "change": "+0,61 %"
       }
      ],
      "down": [
       {
-       "name": "Siemens Energy",
-       "change": "−2,50 %"
-      },
-      {
        "name": "Infineon",
-       "change": "−1,73 %"
+       "change": "−3,48 %",
+       "why": "Chipwerte unter Druck wegen der Nvidia-Affäre."
       },
       {
-       "name": "Deutsche Bank",
-       "change": "−1,73 %"
+       "name": "Rheinmetall",
+       "change": "−2,76 %",
+       "why": "Anleger machten bei Rüstungswerten Kasse."
+      },
+      {
+       "name": "Siemens Energy",
+       "change": "−2,65 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "26.895,39",
-    "change": "−2,59 %",
-    "note": "04.12., Schluss",
-    "srcName": "dpa-AFX über ariva, 04.12. 22:36 Uhr",
-    "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-sorgen-zurueck-jobdaten-12231358",
+    "value": "26.454,18",
+    "change": "−1,64 %",
+    "note": "07.12., Schluss",
+    "srcName": "finanzen.ch, 07.12.",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/anleger-in-new-york-halten-sich-zurueck-nasdaq-100-letztendlich-im-minus-1036830527",
     "movers": {
-     "note": "Schluss 04.12.",
-     "srcName": "finanzen.net",
-     "url": "https://www.finanzen.net/nachricht/aktien/schwacher-wochentag-in-new-york-nasdaq-100-zum-handelsende-im-minus-16103684",
+     "note": "Schluss 07.12.",
+     "srcName": "finanzen.ch",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/anleger-in-new-york-halten-sich-zurueck-nasdaq-100-letztendlich-im-minus-1036830527",
      "up": [
       {
-       "name": "Fortinet",
-       "change": "+8,31 %"
+       "name": "DoorDash",
+       "change": "+5,37 %"
       },
       {
-       "name": "Monster Beverage",
-       "change": "+3,18 %",
-       "why": "Deutsche Bank hob die Aktie auf Kaufen."
+       "name": "DexCom",
+       "change": "+5,12 %"
       },
       {
-       "name": "Moderna",
-       "change": "+3,00 %"
+       "name": "Meta Platforms",
+       "change": "+3,98 %",
+       "why": "Start des KI-Assistenten Muse in Europa."
       },
       {
-       "name": "Vertex Pharmaceuticals",
-       "change": "+2,74 %"
+       "name": "Shopify",
+       "change": "+3,78 %"
       },
       {
-       "name": "Thomson Reuters",
-       "change": "+2,61 %"
+       "name": "Axon Enterprise",
+       "change": "+3,63 %"
       }
      ],
      "down": [
       {
-       "name": "CoreWeave",
-       "change": "−12,23 %",
-       "why": "WSJ-Bericht über verfehlte Umsatzziele von OpenAI."
+       "name": "Sandisk",
+       "change": "−11,35 %"
       },
       {
-       "name": "Nebius",
-       "change": "−11,49 %",
-       "why": "Ebenfalls belastet vom OpenAI-Bericht."
+       "name": "Tesla",
+       "change": "−10,36 %",
+       "why": "Fusionsgespräche mit SpaceX gescheitert."
       },
       {
-       "name": "Arm",
-       "change": "−10,15 %",
-       "why": "Chipwerte nach dem OpenAI-Bericht verkauft."
+       "name": "CrowdStrike",
+       "change": "−8,17 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.704,09",
-    "change": "−1,13 %",
-    "note": "04.12., Schluss",
-    "srcName": "finanzen.net, 04.12.",
+    "value": "4.663,87",
+    "change": "−0,86 %",
+    "note": "07.12., Schluss (Vortag 4.704,09)",
+    "srcName": "finanzen.net, 07.12.",
     "url": "https://www.finanzen.net/index/msci-world"
    },
    {
     "name": "Shanghai",
-    "value": "3.618,69",
-    "change": "−1,24 %",
-    "note": "04.12., Schluss",
-    "srcName": "finanzen.net, 04.12.",
+    "value": "3.600,62",
+    "change": "−0,50 %",
+    "note": "07.12., Schluss",
+    "srcName": "finanzen.net, 07.12.",
     "url": "https://www.finanzen.net/index/shanghai_composite"
    },
    {
-    "name": "Stärkste Bewegung: Kospi",
-    "value": "5.241,55",
-    "change": "−5,01 %",
-    "note": "04.12., Schluss",
-    "srcName": "Korea Times, 04.12. 08:30 Uhr",
-    "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-7-day-rally-derailed-by-openai-revenue-concerns"
+    "name": "Stärkste Bewegung: S&P 500",
+    "value": "7.222,54",
+    "change": "−1,02 %",
+    "note": "07.12., Schluss",
+    "srcName": "ariva.de (dpa-AFX), 07.12.",
+    "url": "https://www.ariva.de/news/aktien-new-york-schluss-nasdaq-mit-weiterem-rueckschlag-12233511"
    }
   ],
-  "comment": "Am Freitag drückten der WSJ-Bericht über OpenAIs verfehlte Umsatzziele und Nvidias verpasste Berichtsfrist Tech-Werte weltweit, der Kospi löste sogar eine Handelsbremse aus. Der DAX hielt sich dank Rüstungs- und Softwarewerten und weniger Zinsangst nach den schwachen US-Jobdaten im Plus, für Montag zeigen die Futures nach unten."
+  "comment": "Die Nvidia-Affäre und die geplatzte Tesla-SpaceX-Fusion haben am Montag Chip- und Tech-Werte weltweit belastet, Versicherer und Versorger hielten dagegen. Vor der Fed-Entscheidung am Mittwoch fielen die US-Indizes auf den tiefsten Stand seit Ende November."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "DE",
+     "region": "USA",
      "topic": "Unternehmen",
-     "head": "Mercedes kippt 35-Stunden-Woche, Werke bleiben",
-     "text": "Mercedes, Betriebsrat und IG Metall haben sich auf ein Sparpaket geeinigt, das am Wochenende bekannt wurde. Die Beschäftigten arbeiten 37,5 statt 35 Stunden ohne Lohnausgleich, das tarifliche Zusatzgeld sinkt ab 2027, im Gegenzug sind Werksschließungen vom Tisch und Mercedes sagt über 7 Milliarden Euro Investitionen in deutsche Werke zu. Die Regelung gilt höchstens bis Ende 2031 und muss noch von den Gremien abgesegnet werden. Sie dürfte zur Blaupause für andere Autobauer und Zulieferer unter Kostendruck werden.",
+     "head": "Nvidia-Affäre: Neue Details, mehr Druck",
+     "text": "Nvidia begründete die Verschiebung des 10-Q am Freitagabend mit Kontrollschwächen im Zusammenhang mit Huangs Affäre und überprüft zudem bestimmte Lieferungen exportkontrollierter Produkte in Taiwan. Am Montag wurde bekannt, dass auch die Beziehung des früheren Vertriebschefs zu einer Ex-Managerin des Kunden Supermicro untersucht wird. Laut Bloomberg-Berechnungen werden Neoclouds bis 2030 rund 40 Prozent weniger für KI-Rechenzentren ausgeben als bisher prognostiziert, was die Zweifel an der Kreislauffinanzierung der Branche verstärkt.",
      "sources": [
       {
-       "name": "Handelsblatt (dpa), 06.12. 10:11 Uhr",
-       "url": "https://www.handelsblatt.com/politik/deutschland/frieden-auf-zeit-mercedes-werke-gesichert-was-das-fuer-beschaeftigte-bedeutet/100275421.html"
+       "name": "BBC, 07.12. 22:16 Uhr",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
       },
       {
-       "name": "dpa-AFX über ariva, 06.12. 20:36 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12232055"
+       "name": "tagesschau.de, 07.12. 18:19 Uhr",
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
+      },
+      {
+       "name": "ariva.de (dpa-AFX), 07.12.",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-12233301"
+      }
+     ]
+    },
+    {
+     "region": "China",
+     "topic": "Handel",
+     "head": "China mit Rekord-Handelsüberschuss",
+     "text": "Chinas Exporte stiegen im November um 30,2 Prozent zum Vorjahr, die Importe um 41,8 Prozent, wie der Zoll am Dienstag mitteilte. Der Überschuss erreichte in elf Monaten 1,16 Billionen Dollar, ein Rekord; der Jahresrekord von 2025 dürfte im Dezember fallen. Getrieben vom KI-Boom wächst damit auch das Risiko neuer Handelskonflikte, vor allem mit der EU.",
+     "sources": [
+      {
+       "name": "Reuters, 08.12.",
+       "url": "https://kelo.com/2026/12/07/chinas-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion/"
+      },
+      {
+       "name": "FAZ, 08.12. 05:38 Uhr",
+       "url": "https://www.faz.net/aktuell/wirtschaft/chinas-handelsueberschuss-steuert-auf-rekord-zu-accg-201754219.html"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Regulierung",
+     "head": "EU lockert Regeln für Fusionen",
+     "text": "Die EU-Kommission hat am Montag neue Fusionsleitlinien vorgelegt, die die Regeln von 2004 ersetzen. Unternehmen können künftig Nachhaltigkeit, Krisenfestigkeit, Investitionen und Innovation als Argument für einen Zusammenschluss anführen; kleinere Deals mit Startups sollen weitgehend unbehelligt bleiben, außer bei Marktführern und großen Tech-Konzernen. Wettbewerbskommissarin Ribera warnte vor einem Blankoscheck, profitieren dürften vor allem Telekomkonzerne, die seit Jahren auf Konsolidierung drängen.",
+     "sources": [
+      {
+       "name": "n-tv, 07.12. 15:39 Uhr",
+       "url": "https://www.n-tv.de/wirtschaft/EU-erleichtert-Unternehmen-Uebernahmen-id31619224.html"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Energie",
+     "head": "Ölpreis fällt trotz Minen in der Straße von Hormus",
+     "text": "Brent fiel am Dienstagmorgen den vierten Tag in Folge auf 89,34 Dollar, den tiefsten Stand seit dem 24. November. Laut Irans Revolutionsgarden explodierten am Montag drei Tanker nach Kontakt mit Seeminen in der Meerenge, zudem wurde ein LNG-Tanker getroffen. Der Markt gewichtet aber das Überangebot stärker: Die Golf-Verladungen lagen im November bei über 80 Prozent des Vorkriegsniveaus, die Opec+ hält ihre Quoten bis 2027.",
+     "sources": [
+      {
+       "name": "Reuters, 08.12.",
+       "url": "https://kfgo.com/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
       }
      ]
     },
     {
      "region": "Welt",
      "topic": "Unternehmen",
-     "head": "Bitcoin fällt auf Zweijahrestief und erholt sich leicht",
-     "text": "Bitcoin rutschte am Samstag auf Bitstamp zeitweise auf rund 40.800 Dollar, den tiefsten Stand seit Januar 2024, am Sonntag stoppte der Fall. Auslöser sind Warnungen von NSA und US-Behörden zur Sicherheit heutiger Verschlüsselung, nachdem OpenAI und Anthropic Schwachstellen gefunden hatten, dazu ETF-Abflüsse. Am Montagmorgen stand der Kurs bei rund 47.000 Dollar, belastet bleiben Krypto-Aktien wie Coinbase und Strategy.",
+     "head": "Welle von Cyberangriffen trifft Munich Re und LG",
+     "text": "Munich Re hat nach einem Hackerangriff alle aus dem Internet erreichbaren Systeme samt Ergo und MEAG vom Netz genommen, wie in der Nacht zu Dienstag bekannt wurde. Batteriehersteller LG Energy Solution hatte schon am Sonntag die Produktion an allen Standorten weltweit gestoppt, die Aktie fiel am Montag zeitweise um 5,5 Prozent. Auch Nestlé prüft Hinweise auf einen Angriff; Folgen für Autobauer wie Tesla, GM und Hyundai sind noch offen.",
      "sources": [
       {
-       "name": "dpa-AFX über ariva, 07.12. 05:50 Uhr",
-       "url": "https://www.ariva.de/news/wochenausblick-dax-trotz-tech-schwaeche-auf-erholungskurs-12232155"
+       "name": "tagesschau.de, 08.12. 01:48 Uhr",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"
       },
       {
-       "name": "Bloomberg über swissinfo, 07.12.",
-       "url": "https://swissinfo.ch/eng/stocks-drop-as-ai-trade-faces-scrutiny,-bonds-fall:-markets-wrap/92497430"
+       "name": "tagesschau.de, 07.12. 09:08 Uhr",
+       "url": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html"
       }
      ]
     },
     {
-     "region": "USA",
-     "topic": "Regulierung",
-     "head": "OpenAI und Anthropic stellen bis Mitte 2027 auf neue Verschlüsselung um",
-     "text": "Beide Labore bestätigten am Samstag, dass ihre unveröffentlichten Modelle Schwächen in Teilen der Verschlüsselung gefunden haben, die das Internet schützt; die Details gingen an die US-Regierung. Sie wollen ihre eigenen Systeme bis Ende Juni 2027 auf Post-Quanten-Verfahren umstellen, kritische Systeme früher. Für Banken, Zahlungsdienste und Cloud-Anbieter steigt damit der Druck, ihre Umstellung ebenfalls zu beschleunigen.",
+     "region": "EU",
+     "topic": "Zinsen",
+     "head": "Hernández de Cos nimmt Hürde zur EZB-Spitze",
+     "text": "Der Wirtschaftsausschuss des EU-Parlaments hat am Montag die Nominierung des Spaniers als EZB-Präsident ab Februar gebilligt, ebenso Markus Brunnermeier als Chefökonom und Laurence Boone fürs Direktorium. Hernández de Cos kündigte an, Inflationsbekämpfung und Bankenstabilität ins Zentrum zu stellen. Die endgültige Ernennung liegt bei den Staats- und Regierungschefs.",
      "sources": [
       {
-       "name": "Bloomberg, 05.12.",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027"
+       "name": "n-tv, 07.12. 20:59 Uhr",
+       "url": "https://www.n-tv.de/wirtschaft/Hernandez-de-Cos-kommt-EZB-Praesidentenamt-einen-Schritt-naeher-id31620289.html"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Unternehmen",
+     "head": "Lufthansa bietet für ganz TAP",
+     "text": "Lufthansa hat am Montag bestätigt, ein Angebot für die vollständige Übernahme der portugiesischen Airline abgegeben zu haben; Lissabon beziffert es auf 2,552 Milliarden Euro. Laut Lufthansa ist das Angebot noch nicht verbindlich. Vereinbart ist bisher nur eine Minderheitsbeteiligung, die noch die EU genehmigen muss; in Portugal ist der Komplettverkauf politisch umstritten.",
+     "sources": [
+      {
+       "name": "finanzen.net (dpa-AFX), 07.12.",
+       "url": "https://www.finanzen.net/nachricht/aktien/roundup-lufthansa-bietet-fuer-vollstaendige-uebernahme-der-tap-00-16105757"
       },
       {
-       "name": "dpa-AFX über ariva, 06.12. 20:36 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12232055"
-      }
-     ]
-    },
-    {
-     "region": "Asien",
-     "topic": "Regulierung",
-     "head": "Banken drehen Asiens KI-Rechenzentren den Kredithahn zu",
-     "text": "Wegen der seit 19. November geltenden US-Exportregeln für KI-Chips prüfen Kreditgeber wie Citigroup, ING, Natixis und UOB Rechenzentrumsprojekte in Südostasien deutlich strenger, berichtete Reuters am Sonntag. Ein bis zu 3,1 Milliarden Dollar schwerer Kredit für das indonesische Projekt Zankore liegt auf Eis, Banken verlangen teils US-Lizenzen vor Auszahlung. Seit 2023 flossen 48 Milliarden Dollar Konsortialkredite in südostasiatische Rechenzentren, Nvidia bietet inzwischen Garantien an.",
-     "sources": [
-      {
-       "name": "Reuters über investing.com, 06.12.",
-       "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Handel",
-     "head": "Exportrekord trotz Einbruch im China-Geschäft",
-     "text": "Die deutschen Exporte steuern 2026 laut einer am Sonntag veröffentlichten Hochrechnung der bundeseigenen GTAI auf ein Rekordplus von 4,6 Prozent auf rund 1,645 Billionen Euro zu, getragen von Frankreich, den Niederlanden und den USA. Die Ausfuhren nach China brechen dagegen um fast 13 Prozent auf 70,8 Milliarden Euro ein, das Defizit mit China steigt auf den Rekord von 121,8 Milliarden Euro. Autoexporte sanken in den ersten neun Monaten um gut 6 Prozent.",
-     "sources": [
-      {
-       "name": "Handelsblatt (dpa), 06.12. 05:00 Uhr",
-       "url": "https://www.handelsblatt.com/politik/deutschland/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275385.html"
-      }
-     ]
-    },
-    {
-     "region": "USA",
-     "topic": "Handel",
-     "head": "Bayer rechnet mit Befreiung von US-Zöllen",
-     "text": "Bayer-Cheflobbyist Matthias Berninger sagte der Welt am Sonntag, die Gespräche mit der US-Regierung seien gut verlaufen und Exporte in die USA dürften künftig zollfrei bleiben. Eine offizielle Bestätigung aus Washington gibt es nicht. Für den Pharma- und Agrarkonzern mit großem US-Geschäft wäre das eine spürbare Entlastung.",
-     "sources": [
-      {
-       "name": "dpa-AFX über ariva, 06.12. 20:36 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12232055"
-      }
-     ]
-    },
-    {
-     "region": "USA",
-     "topic": "Regulierung",
-     "head": "US-Börsen handeln jetzt 23 Stunden am Tag",
-     "text": "Seit Sonntagabend 21 Uhr New Yorker Zeit laufen Nasdaq, NYSE Arca und weitere Handelsplätze im 23/5-Modus bis Freitagabend, mit einer Stunde Pause täglich. Gleich in der ersten Nacht konzentrierte sich der Handel auf Tech-Werte, Nvidia fiel zeitweise um 2,7 Prozent. Für Anleger in Europa werden US-Aktien damit auch während des hiesigen Vormittags handelbar, Kursreaktionen auf Nachrichten kommen schneller.",
-     "sources": [
-      {
-       "name": "Bloomberg über swissinfo, 07.12.",
-       "url": "https://swissinfo.ch/eng/stocks-drop-as-ai-trade-faces-scrutiny,-bonds-fall:-markets-wrap/92497430"
-      },
-      {
-       "name": "Axios, 04.12.",
-       "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+       "name": "marketscreener (Reuters), 07.12.",
+       "url": "https://ch.marketscreener.com/boerse-nachrichten/lufthansa-zufolge-liegt-noch-kein-verbindliches-angebot-fuer-die-vollstaendige-uebernahme-von-tap-vor-ce7851d3da81ff25"
       }
      ]
     },
     {
      "region": "Welt",
-     "topic": "Regulierung",
-     "head": "Keine globale CO2-Abgabe für die Schifffahrt",
-     "text": "Über hundert Staaten konnten sich bei der UN-Schifffahrtsorganisation IMO am Freitagabend erneut nicht auf das Netto-Null-Regelwerk einigen, die USA und Saudi-Arabien blockierten. Größere Schiffe ohne saubere Treibstoffe hätten eine Abgabe zahlen sollen, die Gespräche gehen 2027 weiter. Der Verband Deutscher Reeder warnt vor Wettbewerbsnachteilen, weil für europäische Reeder die strengeren EU-Regeln weiter gelten.",
+     "topic": "Unternehmen",
+     "head": "Bitcoin nahe Dreijahrestief",
+     "text": "Der Bitcoin rutschte am Wochenende bis auf 40.952 Dollar, den tiefsten Stand seit Januar 2024, und lag am Montag bei rund 47.400 Dollar. Seit Jahresbeginn beträgt das Minus rund 45 Prozent. Hinter dem Ausverkauf steht die Furcht, KI könne gängige Verschlüsselung knacken.",
      "sources": [
       {
-       "name": "AWP über cash.ch, 04.12. 19:26 Uhr",
-       "url": "https://www.cash.ch/news/kein-verscharftes-klimaschutz-regelwerk-fur-die-schifffahrt-990609"
+       "name": "tagesschau.de, 07.12. 18:19 Uhr",
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
       },
       {
-       "name": "dpa-AFX über ariva, 06.12. 20:36 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12232055"
+       "name": "n-tv, 07.12. 07:56 Uhr",
+       "url": "https://www.n-tv.de/wirtschaft/Bitcoin-Kurs-schmiert-ab-Angst-in-der-Kryptobranche-id31616831.html"
       }
      ]
     },
     {
-     "region": "Asien",
-     "topic": "Konjunktur",
-     "head": "Asiens Börsen bleiben nervös",
-     "text": "Am Montag gaben der Nikkei um 0,5 Prozent und Shanghai um 0,5 Prozent nach, der Kospi stagnierte nach dem Fünf-Prozent-Absturz vom Freitag. TSMC verlor 4,2 Prozent, der Yen notiert bei rund 160,9 je Dollar. Gold fiel um 0,7 Prozent auf gut 3.770 Dollar.",
+     "region": "USA",
+     "topic": "Regulierung",
+     "head": "US-Aktien jetzt 23 Stunden am Tag handelbar",
+     "text": "An fünf US-Börsen, darunter die Nasdaq, startete am Montag der Handel rund um die Uhr an fünf Tagen pro Woche. Investoren in Asien und Europa können US-Aktien damit zu ihren eigenen Geschäftszeiten handeln. Kritiker warnen vor stärkeren Schwankungen bei dünnem Handel in den Nachtstunden.",
      "sources": [
       {
-       "name": "AP über WSLS, 07.12.",
-       "url": "https://www.wsls.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/"
+       "name": "BBC, 07.12. 12:56 Uhr",
+       "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Unternehmen",
+     "head": "Vestas bricht nach Rotorblatt-Schaden ein",
+     "text": "Die Vestas-Aktie stürzte am Montag um 18,5 Prozent ab, nachdem im niederländischen Windpark Hollandse Kust West ein Rotorblatt im Betrieb abgebrochen war. Es ist bereits der zweite solche Vorfall, Analysten sehen Zweifel an der Fertigungsqualität. Der Kopenhagener Leitindex verlor 2,4 Prozent.",
+     "sources": [
+      {
+       "name": "ariva.de (dpa-AFX), 07.12.",
+       "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-weiter-schwache-nasdaq-drueckt-12233383"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Energie",
+     "head": "TotalEnergies droht Berlin mit Klage",
+     "text": "Total-Chef Patrick Pouyanné droht der Bundesregierung im Streit um Offshore-Windlizenzen mit einer Klage, wie die FAZ am Dienstag berichtet. Er habe Wirtschaftsministerin Reiche gesagt, das Vorgehen sei nicht fair. Der Streit belastet den ohnehin stockenden Ausbau der Windkraft auf See.",
+     "sources": [
+      {
+       "name": "FAZ, 08.12. 06:26 Uhr",
+       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/totalenergies-chef-pouyanne-droht-deutschland-mit-klage-im-offshore-streit-accg-201751642.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Veröffentlichte Zahlen",
+   "items": [
+    {
+     "head": "TKMS: Rekordauftragsbestand, aber verhaltener Ausblick",
+     "text": "Die Thyssenkrupp-Marinetochter steigerte im Geschäftsjahr 2025/26 bis Ende September den Umsatz um 24 Prozent auf 2,7 Milliarden Euro, die bereinigte Ebit-Marge stieg auf 6,5 von 6,0 Prozent. Der Auftragsbestand erreichte den Rekord von 24,6 Milliarden Euro, die Dividende soll 70 Cent betragen. Für 2026/27 erwartet TKMS nur 2 bis 5 Prozent Umsatzwachstum und eine Marge über 7 Prozent; das blieb hinter den Erwartungen, die Aktie fiel am Montag im MDax um 5,2 Prozent.",
+     "sources": [
+      {
+       "name": "n-tv, 07.12. 09:30 Uhr",
+       "url": "https://www.n-tv.de/wirtschaft/Ruestungskonzern-TKMS-freut-sich-ueber-volle-Auftragsbuecher-id31616999.html"
       },
       {
-       "name": "Bloomberg über swissinfo, 07.12.",
-       "url": "https://swissinfo.ch/eng/stocks-drop-as-ai-trade-faces-scrutiny,-bonds-fall:-markets-wrap/92497430"
+       "name": "ariva.de (dpa-AFX), 07.12.",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-12233301"
       }
      ]
     }
@@ -347,15 +389,14 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 07.12.2026, 07:00 Uhr. Kurse: Schluss vom 04.12.2026.",
-  "Keine Section 'Veröffentlichte Zahlen': Seit der Samstagsausgabe haben keine großen Konzerne Quartals- oder Jahreszahlen vorgelegt; TKMS und Stabilus (07:00 Uhr) waren bei Redaktionsschluss noch nicht abrufbar. Thyssenkrupp folgt im Wochenverlauf.",
-  "Die Auftragseingänge der deutschen Industrie für Oktober erscheinen erst um 08:00 Uhr und fehlen daher.",
-  "Ölpreis: AP und Bloomberg melden für Montagmorgen ein Plus von rund 1,5 Prozent, eine Reuters-Meldung über Gulf News spricht von einem dritten Verlusttag bei 91,60 Dollar. Die Angaben widersprechen sich zeitlich.",
-  "Bitcoin-Tiefstand schwankt je nach Quelle und Börse zwischen rund 40.800 und 41.600 Dollar.",
-  "Mercedes: Der genaue Tag der Einigung ist in den Quellen nicht genannt, die Meldungen erschienen am Sonntag.",
-  "MSCI World: Schlusswerte schwanken je nach Anbieter zwischen 4.695 und 4.704 Punkten. Kospi: keine belastbare Gewinner-/Verliererliste gefunden, daher ohne Aufklappliste.",
-  "Nasdaq 100: Für Fortinet, Moderna, Vertex und Thomson Reuters nennt keine geprüfte Quelle einen Grund. DAX: Gründe nur für Rheinmetall und Hochtief belegt.",
-  "IMO-Meldung nur über AWP/cash.ch im Detail belegt, dpa-AFX bestätigt die Schlagzeile. Bayer-Meldung nur aus einer Quelle (dpa-AFX nach Welt am Sonntag).",
-  "Weggelassen: EU-Rahmen für Russland-Gespräche mit stufenweiser Sanktionslockerung (Politico, 06.12.), weil keine erlaubte Quelle abrufbar war."
+  "Stand der Ausgabe: 08.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 07.12.2026.",
+  "MSCI World: Veränderung aus den finanzen.net-Schlusswerten 4.663,87 und 4.704,09 berechnet; Deutsche Börse zeigte am Abend −0,69 % bei 4.662,11. Nur eine Quelle für den Schlusswert.",
+  "Sechster Kasten: S&P 500 mit −1,02 % war die größte gefundene Bewegung unter Nikkei (−0,5 %), Hang Seng (+0,4 %), Kospi (−0,3 %) und FTSE 100 (±0 %); Schlusswerte für CAC 40, Taiex und Sensex vom 07.12. nicht gefunden.",
+  "Gewinner/Verlierer für MSCI World, Shanghai und S&P 500 nicht gefunden. Gründe nur, wo dpa-AFX oder n-tv einen nennen.",
+  "TotalEnergies-Meldung nur aus dem frei sichtbaren FAZ-Vorspann (Artikel hinter Bezahlschranke), nur eine Quelle.",
+  "Lufthansa/TAP: Kaufpreis stammt von der portugiesischen Regierung, nicht von Lufthansa.",
+  "Nvidia: 10-Q-Verschiebung stammt vom Freitag (04.12.), der Kursrutsch und die neuen Details vom Montag. Fed-Arbeitsmarktbericht stammt vom Freitag (04.12.).",
+  "Keine Quartalszahlen von DAX-, Euro-Stoxx-50- oder Nasdaq-100-Konzernen seit der letzten Ausgabe gefunden; TKMS (MDax) als einziger relevanter Bericht.",
+  "zeit.de blockiert automatisierte Abrufe; Zeit-Meldungen (u. a. Euro-Zonen-BIP, Wadephul in China) deshalb nicht verwendet."
  ]
 }
