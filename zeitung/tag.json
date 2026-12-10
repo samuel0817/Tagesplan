@@ -1,258 +1,301 @@
 {
  "kind": "tag",
- "dateLabel": "Mittwoch, 9. Dezember 2026",
- "updatedAt": "2026-12-09T05:51:14Z",
+ "dateLabel": "Donnerstag, 10. Dezember 2026",
+ "updatedAt": "2026-12-10T05:51:11Z",
  "top": [
   {
-   "head": "Fed entscheidet heute Abend über die nächste Zinserhöhung:",
-   "text": "Die US-Notenbank verkündet am Mittwoch um 20 Uhr deutscher Zeit ihren letzten Beschluss des Jahres; die Terminmärkte sehen laut CNBC zu rund 95 Prozent eine Anhebung um 0,25 Punkte auf 4,00 bis 4,25 Prozent. Gleichzeitig wächst der politische Druck: Eine Trump-Mitarbeiterin soll den Fed-Gouverneuren am Wochenende per Mail Zinssenkungen abverlangt haben, Trump selbst forderte die niedrigsten Zinsen. Entscheidend für Anleihen und Aktien wird, wie viele weitere Erhöhungen die Fed für 2027 signalisiert."
+   "head": "Fed erhöht erneut und kündigt mehr an:",
+   "text": "Die US-Notenbank hat am Mittwochabend den Leitzins einstimmig um 0,25 Punkte auf 4,00 bis 4,25 Prozent angehoben, die zweite Erhöhung seit September. Die Projektionen sehen den Zins Ende 2027 bei 4,6 Prozent, also mindestens zwei weitere Schritte. Fed-Chef Warsh nennt die Inflation die größte Sorge und weist Trumps Forderung nach Senkungen zurück. Für Kredite, Dollar und hoch bewertete Tech-Aktien heißt das: Geld bleibt länger teuer."
   },
   {
-   "head": "Deutsche Industrie mit Produktionseinbruch:",
-   "text": "Die Produktion im Produzierenden Gewerbe sank im Oktober um 2,8 Prozent zum Vormonat, meldete Destatis am Dienstag; zum Vorjahr liegt sie 2,4 Prozent tiefer. Haupttreiber ist die Autoindustrie mit minus 12,3 Prozent. Zusammen mit dem Auftragsminus vom Montag deutet das auf ein schwaches Schlussquartal hin."
+   "head": "Broadcom liefert, KI-Chips laufen:",
+   "text": "Der Chipkonzern meldete am Mittwochabend 35,4 Milliarden Dollar Quartalsumsatz, ein Plus von 97 Prozent, der KI-Chipumsatz stieg um 245 Prozent auf 22,3 Milliarden. Für das nächste Quartal erwartet Broadcom 38,7 Milliarden Dollar. Die Aktie legte nachbörslich rund 4 Prozent zu, in Asien zogen Chipwerte am Donnerstagmorgen mit."
   },
   {
-   "head": "US-Anklage im Nvidia-Umfeld, Chipwerte in Asien rutschen:",
-   "text": "Das US-Justizministerium hat am Dienstag einen chinesischen Manager angeklagt, der für Megaspeed Nvidia-Chips über Super-Micro-Server nach China geschleust haben soll; das Verfahren schließt an einen Fall über rund 2,5 Milliarden Dollar an. Nvidia schloss am Dienstag 0,8 Prozent tiefer, die Frist für den verschobenen Quartalsbericht läuft am Mittwoch ab. In Asien fielen am Mittwochmorgen Tokyo Electron um 8 und Advantest um mehr als 5 Prozent."
+   "head": "Nvidia legt verspäteten Quartalsbericht vor, mit Ermittlungen:",
+   "text": "Nvidia hat am Mittwoch, dem letzten Tag der Frist, seinen Quartalsbericht eingereicht. Darin bestätigt der Konzern Ermittlungen von SEC, Justizministerium und Handelsministerium, unter anderem zu Exportkontrollen und zu Vorstandschef Huang, sowie wesentliche Schwächen in den internen Kontrollen; mögliche Exportstrafen wären laut Nvidia wesentlich. Die Aktie hat seit dem Rekord im Oktober 44 Prozent verloren."
   },
   {
-   "head": "Microsoft fordert Stopp-Befugnis für gefährliche KI-Modelle:",
-   "text": "Konzernpräsident Brad Smith verlangte am Dienstag, dass der Kongress 2027 ein Gesetz beschließt, mit dem der Staat die Veröffentlichung besonders mächtiger KI-Modelle verbieten oder verzögern kann. Dazu kommen Pflichtprüfungen vor dem Start und Kundenkontrollen für Cloud-Anbieter nach dem Vorbild der Geldwäscheregeln. Für die großen KI-Labore wären das harte neue Auflagen; die Microsoft-Aktie stieg am Dienstag um rund 4 Prozent."
+   "head": "EU rüstet handelspolitisch auf:",
+   "text": "Die EU-Kommission hat am Mittwoch Pläne gegen einseitige Abhängigkeiten vorgelegt, zuerst bei Permanentmagneten und Solar-Wechselrichtern, danach etwa bei Lithiumbatterien, Chips und Chemikalien. Vorgesehen sind Zölle, Quoten, gemeinsamer Einkauf, Ausschluss von öffentlichen Aufträgen und schnellere Antidumpingverfahren. China wird nicht genannt, ist aber in mehr als der Hälfte der 204 betroffenen Produkte der Hauptlieferant; Peking kündigte an, seine Interessen zu verteidigen."
   },
   {
-   "head": "US-Handelsdefizit auf 19-Monats-Hoch:",
-   "text": "Das Defizit im Waren- und Dienstleistungshandel stieg im Oktober auf 120,3 Milliarden Dollar, teilte das Handelsministerium am Dienstag mit, nach 104,5 Milliarden im September. Grund sind Rekordimporte von Ausrüstung für KI-Rechenzentren, mit Rekorddefiziten gegenüber Vietnam, Taiwan, Mexiko und Südkorea. Das belastet das US-Wachstum im vierten Quartal und hält den Zollstreit mit Asien am Kochen."
+   "head": "VW senkt Umsatzziel, Börse honoriert Cash:",
+   "text": "Volkswagen hat am Dienstagabend die Jahresprognose gekappt: rund 310 statt 315 Milliarden Euro Umsatz und eine bereinigte operative Marge von etwa 3,5 Prozent. Den Netto-Cashflow im Autogeschäft hebt der Konzern dagegen auf 10 bis 12 Milliarden Euro an. Die Aktie stieg am Mittwoch um 1,6 Prozent, obwohl Händler die schwächere Marge kritisierten."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.758,99",
-    "change": "−0,16 %",
-    "note": "08.12., Xetra-Schluss",
-    "srcName": "ariva.de (dpa-AFX), 08.12. 17:54 Uhr",
-    "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-schwaechelt-vor-12234772",
+    "value": "25.975,26",
+    "change": "+0,84 %",
+    "note": "09.12., Xetra-Schluss",
+    "srcName": "finanzen.net, 09.12. 17:57 Uhr",
+    "url": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-zeigt-sich-schlussendlich-fester-16110518",
     "movers": {
-     "note": "Xetra-Schluss 08.12.",
-     "srcName": "finanzen.ch, 08.12. 17:58 Uhr",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/dienstagshandel-in-frankfurt-dax-beendet-den-handel-mit-verlusten-1036833509",
+     "note": "Xetra-Schluss 09.12.",
+     "srcName": "finanzen.net",
+     "url": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-zeigt-sich-schlussendlich-fester-16110518",
      "up": [
       {
-       "name": "Scout24",
-       "change": "+1,30 %"
+       "name": "MTU Aero Engines",
+       "change": "+4,29 %"
+      },
+      {
+       "name": "Airbus",
+       "change": "+2,52 %"
+      },
+      {
+       "name": "Rheinmetall",
+       "change": "+2,41 %"
+      },
+      {
+       "name": "Siemens Energy",
+       "change": "+1,76 %"
       },
       {
        "name": "Continental",
-       "change": "+1,08 %"
-      },
-      {
-       "name": "SAP",
-       "change": "+0,91 %"
-      },
-      {
-       "name": "Infineon",
-       "change": "+0,82 %"
-      },
-      {
-       "name": "Hochtief",
-       "change": "+0,41 %"
+       "change": "+1,74 %"
       }
      ],
      "down": [
       {
+       "name": "Symrise",
+       "change": "−1,83 %"
+      },
+      {
        "name": "Beiersdorf",
-       "change": "−1,71 %"
+       "change": "−1,25 %"
       },
       {
-       "name": "MTU Aero Engines",
-       "change": "−1,69 %"
-      },
-      {
-       "name": "Mercedes-Benz",
-       "change": "−1,52 %"
+       "name": "Fresenius Medical Care",
+       "change": "−0,84 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.176,30",
-    "change": "−0,20 %",
-    "note": "08.12., Schluss",
-    "srcName": "finanzen.at, 08.12. 17:58 Uhr",
-    "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-europa-euro-stoxx-50-schlussendlich-im-minus-1036833515",
+    "value": "6.210,30",
+    "change": "+0,59 %",
+    "note": "09.12., Schluss",
+    "srcName": "dpa-AFX über ariva.de, 09.12. 18:46 Uhr",
+    "url": "https://ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-vor-12236263",
     "movers": {
-     "note": "Schluss 08.12.",
-     "srcName": "finanzen.at, 08.12. 17:58 Uhr",
-     "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-europa-euro-stoxx-50-schlussendlich-im-minus-1036833515",
+     "note": "Schlusskurse 09.12.",
+     "srcName": "ariva.de",
+     "url": "https://www.ariva.de/eurostoxx-50",
      "up": [
       {
-       "name": "UniCredit",
-       "change": "+1,36 %"
+       "name": "Airbus",
+       "change": "+2,52 %"
       },
       {
-       "name": "SAP",
-       "change": "+0,91 %"
+       "name": "Rheinmetall",
+       "change": "+2,41 %"
       },
       {
-       "name": "Infineon",
-       "change": "+0,82 %"
+       "name": "Safran",
+       "change": "+2,24 %"
       },
       {
-       "name": "Eni",
-       "change": "+0,45 %"
+       "name": "Siemens Energy",
+       "change": "+1,76 %"
       },
       {
-       "name": "DHL Group",
-       "change": "+0,37 %"
+       "name": "Deutsche Bank",
+       "change": "+1,55 %"
       }
      ],
      "down": [
       {
-       "name": "Mercedes-Benz",
-       "change": "−1,52 %"
+       "name": "Iberdrola",
+       "change": "−2,10 %"
       },
       {
-       "name": "BMW",
-       "change": "−1,39 %"
+       "name": "BNP Paribas",
+       "change": "−1,89 %"
       },
       {
-       "name": "Enel",
-       "change": "−1,28 %"
+       "name": "Ahold Delhaize",
+       "change": "−1,83 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "26.691,38",
-    "change": "+0,90 %",
-    "note": "08.12., Schluss",
-    "srcName": "finanzen.at, 08.12. 22:34 Uhr",
-    "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-new-york-nasdaq-100-beendet-den-handel-in-der-gewinnzone-1036833682",
+    "value": "26.852,44",
+    "change": "+0,60 %",
+    "note": "09.12., Schluss",
+    "srcName": "Nasdaq.com, 09.12. 23:16 Uhr",
+    "url": "https://www.nasdaq.com/market-activity",
     "movers": {
-     "note": "Schluss 08.12.",
-     "srcName": "finanzen.at, 08.12. 22:34 Uhr",
-     "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-new-york-nasdaq-100-beendet-den-handel-in-der-gewinnzone-1036833682",
+     "note": "Schluss 09.12.",
+     "srcName": "stockanalysis.com, Gründe: CNBC",
+     "url": "https://stockanalysis.com/list/nasdaq-100-stocks/",
      "up": [
       {
-       "name": "AppLovin",
-       "change": "+11,40 %",
-       "why": "Stifel startete die Bewertung mit Kaufempfehlung."
+       "name": "Micron",
+       "change": "+11,11 %",
+       "why": "Spekulation auf Aktienrückkäufe, weil eine an CHIPS-Act-Subventionen geknüpfte Rückkaufsperre auslief."
       },
       {
-       "name": "Fortinet",
-       "change": "+9,60 %",
-       "why": "Erholung der Cybersecurity- und Softwarewerte."
+       "name": "Synopsys",
+       "change": "+8,94 %",
+       "why": "Viertes Quartal über den Erwartungen."
       },
       {
-       "name": "Comcast",
-       "change": "+8,55 %",
-       "why": "Hochstufung durch Wolfe Research."
+       "name": "Strategy",
+       "change": "+8,85 %",
+       "why": "Bitcoin-Erholung nach einem Google-Quantenbericht, der Sorgen um die Bitcoin-Sicherheit dämpfte."
       },
       {
-       "name": "Datadog",
-       "change": "+8,15 %",
-       "why": "Erholung der Softwarewerte."
+       "name": "Nebius",
+       "change": "+8,19 %"
       },
       {
-       "name": "Cadence Design Systems",
-       "change": "+5,81 %"
+       "name": "Astera Labs",
+       "change": "+6,06 %"
       }
      ],
      "down": [
       {
-       "name": "DoorDash",
-       "change": "−3,63 %"
+       "name": "Adobe",
+       "change": "−5,66 %"
       },
       {
-       "name": "Microchip Technology",
-       "change": "−3,24 %"
+       "name": "Fortinet",
+       "change": "−4,74 %"
       },
       {
-       "name": "Astera Labs",
-       "change": "−2,90 %"
+       "name": "Tesla",
+       "change": "−4,30 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.680,40",
-    "change": "+0,35 %",
-    "note": "08.12., Schluss (Vortag 4.663,87)",
-    "srcName": "finanzen.net, 08.12.",
-    "url": "https://www.finanzen.net/index/msci-world"
+    "value": "nicht gefunden",
+    "change": "nicht gefunden",
+    "note": "kein datierter Schlussstand vom 09.12. gefunden",
+    "srcName": "–",
+    "url": "https://www.msci.com/indexes/index/990100"
    },
    {
     "name": "Shanghai",
-    "value": "3.639,59",
-    "change": "+1,08 %",
-    "note": "08.12., Schluss",
-    "srcName": "Xinhua, 08.12.",
-    "url": "https://english.news.cn/20261208/3aacf01436a6484196b21c170e92b7fc/c.html"
+    "value": "3.673,08",
+    "change": "+1,1 %",
+    "note": "10.12., Zwischenstand Vormittag, Handel lief noch",
+    "srcName": "AP, 10.12. 05:29 Uhr",
+    "url": "https://www.actionnewsjax.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
    },
    {
-    "name": "Stärkste Bewegung: Kospi",
-    "value": "5.328,41",
-    "change": "+2,00 %",
-    "note": "08.12., Schluss",
-    "srcName": "Korea Times, 08.12.",
-    "url": "https://www.koreatimes.co.kr/economy/20261208/kospi-rebounds-to-close-2-higher-on-institutional-corporate-buying"
+    "name": "Stärkste Bewegung: Nikkei 225",
+    "value": "nicht gefunden",
+    "change": "−1,07 %",
+    "note": "09.12., Schluss Tokio",
+    "srcName": "Investing.com, 09.12.",
+    "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498"
    }
   ],
-  "comment": "Software- und Cybersecurity-Aktien trugen die Wall Street am Dienstag ins Plus, während Nvidia, AMD und Micron weiter verloren. Europa trat vor dem Fed-Entscheid auf der Stelle; am Mittwochmorgen fallen Asiens Chipwerte erneut deutlich."
+  "comment": "Europa stieg am Mittwoch vor dem Fed-Entscheid, Rüstung und Luftfahrt vorn. Wall Street fiel nach der Zinserhöhung und dem Ausblick auf zwei weitere Schritte zeitweise um 1,4 Prozent und schloss praktisch unverändert; am Donnerstagmorgen ziehen Asiens Chipwerte nach den Broadcom-Zahlen an, heute um 14:30 Uhr kommen die US-Verbraucherpreise für November."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "USA",
-     "topic": "Konflikt",
-     "head": "USA verschärfen Ölsanktionen gegen Iran",
-     "text": "Das US-Finanzministerium hat am Dienstag ein weiteres Netzwerk sanktioniert, das iranisches Öl an der US-Seeblockade vorbeischleusen soll, und zwei Tanker blockiert. Finanzminister Bessent sagte, Iran werde bis Ende Dezember sämtliche Öleinnahmen verlieren und seine Wirtschaft um 25 Prozent schrumpfen. Der Ölpreis fiel am Dienstag dennoch zum vierten Mal in Folge, Brent lag knapp unter 90 Dollar; Händler setzen auf ein Überangebot 2027 trotz der Angriffe auf Schiffe in der Straße von Hormus.",
+     "region": "China",
+     "topic": "Konjunktur",
+     "head": "Chinas Inflation kühlt ab, Industrie unter Kostendruck",
+     "text": "Die Verbraucherpreise stiegen im November nur um 0,6 Prozent zum Vorjahr, veröffentlicht am Mittwoch; im Oktober waren es 0,7 Prozent. Die Erzeugerpreise lagen 5,3 Prozent über Vorjahr, die Einkaufspreise der Industrie aber 8,4 Prozent. Die Lücke drückt auf die Margen chinesischer Hersteller, die Binnennachfrage bleibt schwach.",
      "sources": [
       {
-       "name": "gCaptain (Reuters), 08.12.",
-       "url": "https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/"
+       "name": "CNBC, 09.12.",
+       "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Unternehmen",
+     "head": "Samsung kauft Kühltechnik-Spezialisten Modexus für 14,5 Milliarden Dollar",
+     "text": "Samsung übernimmt den US-Hersteller von Rechenzentrums-Kühlung Modexus, früher Modine, für 267,35 Dollar je Aktie in bar; das teilten beide am Dienstag mit. Es wäre die größte Auslandsübernahme eines südkoreanischen Konzerns. Die Modexus-Aktie stieg am Mittwoch um 23 Prozent; Abschluss ist für Mitte 2027 geplant.",
+     "sources": [
+      {
+       "name": "SEC/Modexus 8-K, 08.12.",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
       },
       {
-       "name": "The National, 08.12.",
-       "url": "https://www.thenationalnews.com/news/us/2026/12/08/us-vows-iran-wont-sell-a-single-drop-of-oil-as-it-announces-new-sanctions/"
+       "name": "CNBC, 09.12.",
+       "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Regulierung",
+     "head": "Kabinett: Anträge gelten nach drei Monaten als genehmigt",
+     "text": "Das Bundeskabinett hat am Mittwoch eine Reform des Verwaltungsverfahrensgesetzes beschlossen. Reagiert eine Behörde in der Regel drei Monate lang nicht auf einen vollständigen Antrag, gilt er als genehmigt; Unterlagen gelten nach einem Monat als vollständig, wenn nichts nachgefordert wird. Zudem soll der automatische Erlass von Bescheiden, auch per KI, erlaubt werden. Für Unternehmen könnte das Genehmigungen deutlich beschleunigen; der Bundestag muss noch zustimmen.",
+     "sources": [
+      {
+       "name": "dpa über onvista, 09.12.",
+       "url": "https://www.onvista.de/news/2026/12-09-kabinett-beschliesst-regel-gegen-buerokratische-langsamkeit-0-10-26589438"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Unternehmen",
+     "head": "Micron springt um 11 Prozent",
+     "text": "Der Speicherchip-Hersteller gewann am Mittwoch 11,1 Prozent, weil eine Sperre für Aktienrückkäufe auslief, die an die Subventionen aus dem CHIPS Act geknüpft war. Anleger setzen auf ein großes Rückkaufprogramm. Micron legt am 17. Dezember Quartalszahlen vor.",
+     "sources": [
+      {
+       "name": "CNBC, 09.12. 22:33 Uhr",
+       "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Unternehmen",
-     "head": "Dürr kappt Ziele, Aktie auf 14-Jahres-Tief",
-     "text": "Der Maschinen- und Anlagenbauer senkte am Dienstag seine Prognose für Marge und Auftragseingang 2026 und strich das Umsatzziel für 2030 von rund 6 auf 4,5 bis 5 Milliarden Euro zusammen. Als Gründe nennt Dürr Zusatzkosten bei der Tochter BBS Automation und mögliche Auftragsverschiebungen im Autogeschäft. Die Aktie brach um gut 16 Prozent ein; die Schwäche der Autoindustrie schlägt damit voll auf die Zulieferer durch.",
+     "head": "Finanzinvestoren bieten für Ströer",
+     "text": "Zwei Finanzinvestoren haben am Mittwoch ein Übernahmeangebot für den Außenwerber vorgelegt, das Ströer mit knapp 2,5 Milliarden Euro bewertet, 44,75 Euro je Aktie. Die Aktie stieg um 7 Prozent auf 43,90 Euro. Entscheidend sind die Gründer Dirk Ströer und Udo Müller, die zusammen 44 Prozent halten.",
      "sources": [
       {
-       "name": "investing.com (dpa-AFX), 08.12.",
-       "url": "https://de.investing.com/news/economy-news/wdhroundupauftragsverzogerung-durr-rudert-bei-zielen-zuruck--aktie-fallt-3802397"
+       "name": "dpa-AFX über ariva.de, 09.12. 18:46 Uhr",
+       "url": "https://ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-vor-12236263"
       },
       {
-       "name": "ariva.de (dpa-AFX), 08.12. 17:54 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-schwaechelt-vor-12234772"
+       "name": "Börsen-Zeitung, Datum unklar",
+       "url": "https://www.boersen-zeitung.de/unternehmen-branchen/finanzinvestoren-werben-um-stroeer"
       }
      ]
     },
     {
-     "region": "China",
-     "topic": "Konjunktur",
-     "head": "Pekings Führung verspricht Stütze für 2027, Börse zieht an",
-     "text": "Das Politbüro sagte bereits am Montag eine aktivere Fiskalpolitik und eine moderat lockere Geldpolitik zu, um Binnennachfrage und Investitionen 2027 zu stützen; außerdem soll der Immobilienmarkt stabilisiert werden. Ein großes Konjunkturpaket blieb aus. Am Dienstag stieg der Shanghai Composite um 1,08 Prozent, getragen von Luftfahrt-, Edelmetall- und Elektrotechnikwerten.",
+     "region": "DE",
+     "topic": "Unternehmen",
+     "head": "Tui überrascht mit Dividende, Douglas enttäuscht",
+     "text": "Tui legte am Mittwoch leicht enttäuschende Jahreszahlen und einen mäßigen Ausblick vor, der unerwartet hohe Dividendenvorschlag trieb die Aktie aber um 9,3 Prozent nach oben. Douglas fiel um 8,9 Prozent, weil der Ausblick für das neue Geschäftsjahr wegen schwacher Konsumstimmung und hartem Preiskampf in Europa enttäuschte. Beide Fälle zeigen den gespaltenen Konsum: Reisen läuft, Einzelhandel leidet.",
      "sources": [
       {
-       "name": "Morningstar (Dow Jones), 07.12.",
-       "url": "https://www.morningstar.com/news/dow-jones/20261207563/china-vows-to-maintain-policy-support-in-2027"
-      },
+       "name": "dpa-AFX über ariva.de, 09.12. 18:46 Uhr",
+       "url": "https://ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-vor-12236263"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Energie",
+     "head": "Ölpreis ruhig trotz Spannungen am Golf",
+     "text": "Brent lag am Donnerstagmorgen fast unverändert bei 89,73 Dollar je Barrel, US-Öl bei 81,91 Dollar. Das ist deutlich unter dem Jahreshoch, aber weiter klar über den rund 72 Dollar vor Beginn des Iran-Kriegs Ende Februar. Öl fließt weiter aus dem Persischen Golf, die Lage bleibt angespannt.",
+     "sources": [
       {
-       "name": "Xinhua, 08.12.",
-       "url": "https://english.news.cn/20261208/3aacf01436a6484196b21c170e92b7fc/c.html"
+       "name": "AP, 10.12. 05:29 Uhr",
+       "url": "https://www.actionnewsjax.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
       }
      ]
     }
@@ -262,44 +305,16 @@
    "name": "Veröffentlichte Zahlen",
    "items": [
     {
-     "head": "Thyssenkrupp: Operativ besser, Ausblick enttäuscht",
-     "text": "Für das am 30. September beendete Geschäftsjahr meldete der Konzern am Dienstag einen Umsatz von 32,8 Milliarden Euro auf Vorjahresniveau, das bereinigte Ebit stieg um 26 Prozent auf 804 Millionen Euro. Unter dem Strich blieb wegen rund 400 Millionen Euro Restrukturierungskosten nahezu eine Null. Für 2026/27 peilt Thyssenkrupp nur 600 Millionen bis 1 Milliarde Euro bereinigtes Ebit an, Analysten hatten rund 1,1 Milliarden erwartet; der freie Mittelabfluss soll 400 bis 700 Millionen Euro betragen. Die Aktie fiel um 10,9 Prozent auf 9,95 Euro.",
+     "head": "Broadcom: Umsatz verdoppelt, Ausblick über Erwartungen",
+     "text": "Im vierten Geschäftsquartal stieg der Umsatz um 97 Prozent auf 35,4 Milliarden Dollar, über der eigenen Prognose von 34,8 Milliarden; der bereinigte Gewinn je Aktie lag mit 3,91 Dollar über den erwarteten 3,81 Dollar. Der KI-Halbleiterumsatz wuchs um 245 Prozent auf 22,3 Milliarden. Für das erste Quartal 2027 erwartet Broadcom rund 38,7 Milliarden Dollar Umsatz, davon 26 Milliarden mit KI-Chips. Dividende plus 11 Prozent, neues Rückkaufprogramm über 20 Milliarden Dollar; die Aktie stieg nachbörslich um rund 4 Prozent.",
      "sources": [
       {
-       "name": "investing.com, 08.12.",
-       "url": "https://de.investing.com/news/stock-market-news/thyssenkruppaktie-gewinn-rauf-ausblick-enttauscht--ist-der-ruckschlag-eine-kaufchance-3802210"
+       "name": "Broadcom Investor Relations, 09.12.",
+       "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
       },
       {
-       "name": "finanzen.ch, 08.12. 17:58 Uhr",
-       "url": "https://www.finanzen.ch/nachrichten/aktien/dienstagshandel-in-frankfurt-dax-beendet-den-handel-mit-verlusten-1036833509"
-      }
-     ]
-    },
-    {
-     "head": "Synopsys: Rekordquartal und starker Ausblick",
-     "text": "Der Chipdesign-Softwareanbieter steigerte den Umsatz im vierten Geschäftsquartal auf 2,61 Milliarden Dollar nach 2,26 Milliarden im Vorjahr, der bereinigte Gewinn je Aktie lag bei 4,42 Dollar; beides übertraf die Erwartungen. Für 2027 stellt Synopsys rund 11,15 Milliarden Dollar Umsatz in Aussicht nach 9,77 Milliarden im abgelaufenen Jahr, der Auftragsbestand liegt bei rund 14 Milliarden. Die Aktie stieg nachbörslich am Dienstag um etwa 6 Prozent.",
-     "sources": [
-      {
-       "name": "PR Newswire (Synopsys), 08.12.",
-       "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html"
-      },
-      {
-       "name": "CNBC, 09.12. 06:41 Uhr",
-       "url": "https://cnbc.com/2026/12/08/stock-market-today-live-updates.html"
-      }
-     ]
-    },
-    {
-     "head": "Lululemon: Umsatz schrumpft, Prognose erneut gesenkt",
-     "text": "Der Sportmodekonzern meldete am Dienstagabend einen Quartalsumsatz von 2,34 Milliarden Dollar, 9 Prozent weniger als im Vorjahr, aber leicht über den Erwartungen; der Gewinn je Aktie fiel von 2,59 auf 1,74 Dollar und profitierte von Zollrückerstattungen. Die Jahresprognose wurde zum dritten Mal gekappt, auf 10,26 bis 10,36 Milliarden Dollar und damit unter die Analystenschätzung. Zudem steigt Lululemon aus dem Schuhgeschäft aus. Die Aktie verlor nachbörslich rund 6 Prozent.",
-     "sources": [
-      {
-       "name": "Lululemon, 08.12.",
-       "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350"
-      },
-      {
-       "name": "CNBC, 08.12. 22:36 Uhr",
-       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
+       "name": "CNBC, 09.12.",
+       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
       }
      ]
     }
@@ -307,14 +322,14 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 09.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 08.12.2026.",
-  "MSCI World: Veränderung aus den finanzen.net-Schlusswerten 4.680,40 (08.12.) und 4.663,87 (07.12.) berechnet. Nur eine Quelle.",
-  "Sechster Kasten: Kospi mit +2,00 % war die größte gefundene Bewegung unter Nikkei (+0,65 %), Hang Seng (rund +0,9 %), S&P 500 (rund +0,5 %), FTSE 100 und CAC 40; Schlusswerte für Sensex und Taiex vom 08.12. nicht geprüft.",
-  "Gewinner/Verlierer für MSCI World, Shanghai und Kospi nicht gefunden. Gründe nur, wo eine Quelle einen nennt; für AppLovin und Comcast stammen die Gründe aus US-Marktberichten.",
-  "Fed: Die Mail einer Trump-Mitarbeiterin an die Fed-Gouverneure ist nur von CNBC unter Berufung auf zwei Insider belegt.",
-  "Thyssenkrupp: Die Angaben zum Nettoergebnis weichen zwischen den Quellen ab (kleiner Verlust von 26 Mio. Euro oder kleiner Gewinn von 28 Mio. Euro); Pressemitteilung des Konzerns nicht gefunden.",
-  "Ölpreis: Kein offizieller Settlement-Kurs vom Dienstag gefunden, Brent-Angaben schwanken zwischen 89 und 91 Dollar.",
-  "Nicht aufgenommen, weil nur eine Quelle außerhalb der Liste: Chinas Erzeugerpreise November (+5,3 %) und Zinserhöhung Neuseelands auf 3,0 % am Mittwoch.",
-  "Bereits gestern berichtet und ohne neuen Stand: Tesla-SpaceX, Audi-Stellenabbau, Auftragseingang Industrie, China-Handelsbilanz."
+  "Stand der Ausgabe: 10.12.2026, 07:00 Uhr deutscher Zeit. Kurse: Schluss vom 09.12.2026.",
+  "MSCI World: kein datierter Schlussstand gefunden.",
+  "Nikkei 225: Veränderung (−1,07 %) nur von Investing.com belegt, AP nennt −1,1 %; Indexstand in den Quellen widersprüchlich, daher nicht angegeben. Gewählt als stärkste Bewegung, weil für Kospi, FTSE, CAC und Sensex keine belastbaren Schlusswerte vom 09.12. gefunden wurden.",
+  "Shanghai: Schluss vom 09.12. nur aus einer schwachen Quelle verfügbar (3.635,07, −0,12 %); deshalb AP-Zwischenstand vom Donnerstagvormittag angegeben.",
+  "Euro Stoxx 50: Quellen nennen 6.210,30 (+0,59 %) bzw. 6.212,96 (+0,63 %). Die Gewinner-/Verliererlisten weichen je nach Handelsplatz ab (z. B. Intesa Sanpaolo zwischen +0,6 und +3,8 %); verwendet wurde die ariva-Liste.",
+  "Nasdaq 100: Schlussstand nur über Nasdaq.com belegt, Seite war beim Abruf nicht erreichbar. Gründe für die Bewegungen bei Nebius, Astera Labs, Adobe, Fortinet und Tesla nicht gefunden.",
+  "Nicht aufgenommen, weil älter als 48 Stunden: Audi plant laut Betriebsrat weitere 12.500 Stellenstreichungen (Sonntag, 07.12.), Ende der Fusionsgespräche Tesla/SpaceX (Montag, 07.12.).",
+  "Tui und Douglas: konkrete Jahreszahlen nicht gefunden, daher nur als Meldung mit Kursreaktion.",
+  "Synopsys-Zahlen standen bereits in der gestrigen Ausgabe und werden hier nicht wiederholt."
  ]
 }
