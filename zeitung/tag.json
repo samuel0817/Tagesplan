@@ -1,207 +1,264 @@
 {
  "kind": "tag",
- "dateLabel": "Freitag, 11. Dezember 2026",
- "updatedAt": "2026-12-11T05:52:08Z",
+ "dateLabel": "Samstag, 12. Dezember 2026",
+ "updatedAt": "2026-12-12T05:54:44Z",
  "top": [
   {
-   "head": "Wall Street bricht ein:",
-   "text": "Am Donnerstag fielen S&P 500 und Nasdaq Composite um je rund 3 Prozent, der Nasdaq 100 sogar um 3,25 Prozent; fast 95 Prozent der S&P-Werte gaben nach. Auslöser war die US-Kerninflation, die im November auf 2,9 Prozent stieg, den höchsten Stand seit Mai, einen Tag nachdem die Fed erhöht und zwei weitere Schritte für 2027 angedeutet hatte. Der S&P 500 liegt jetzt 9,9 Prozent unter seinem Rekord."
+   "head": "KI-Finanzierungsangst trifft Asien und Europa hart:",
+   "text": "Am Freitag fiel der Kospi um 5,36 Prozent, der Taiex um gut 5 Prozent, der Nikkei um rund 3,8 Prozent, der DAX schloss 1,13 Prozent tiefer bei 25.315,60 Punkten und verlor in der Woche gut 2 Prozent. Auslöser ist der bereits am Mittwoch bekannt gewordene Baustopp des Nvidia-gestützten Betreibers Nscale an einem Rechenzentrum für Anthropic, dem die Finanzierung fehlt; seitdem zweifeln Anleger, ob die schuldenfinanzierten KI-Projekte bei steigenden Zinsen tragen. Samsung verlor 5,9 und SK Hynix 8,1 Prozent, ausländische Investoren zogen in Seoul netto rund 2,7 Billionen Won ab.",
+   "sources": [
+    {
+     "name": "Korea JoongAng Daily, 11.12. 10:52 Uhr",
+     "url": "https://www.koreajoongangdaily.com/business/black-friday-hits-kospi-as-ai-funding-fears-deepen-rate-worries-mount/13019248"
+    },
+    {
+     "name": "dpa-AFX via ariva, 11.12. 18:06 Uhr",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
+    },
+    {
+     "name": "Reuters via Business Standard, 10.12.",
+     "url": "https://www.business-standard.com/amp/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html"
+    }
+   ]
   },
   {
-   "head": "Asien folgt am Freitagmorgen:",
-   "text": "Taiwans Taiex fiel zum Handelsstart um 5,1 Prozent, der Kospi um 4,3 Prozent, der Nikkei um 3 Prozent. Chipwerte wie SK Hynix und Samsung trugen die Verluste, die US-Futures notierten ebenfalls tiefer. Für den DAX deutet das auf einen schwachen Wochenausklang hin."
+   "head": "Ölpreis fällt auf tiefsten Stand seit August:",
+   "text": "Brent rutschte am Freitag um rund 6 Prozent unter 85 Dollar je Barrel, WTI auf etwa 77 Dollar; seit Montag verlor Brent mehr als 6 Prozent. Gründe sind der Machtwechsel in Israel, wo Gadi Eisenkot Benjamin Netanjahu als Regierungschef abgelöst hat, ein knappes Votum im US-Repräsentantenhaus gegen die Fortsetzung des Iran-Kriegs ohne Kongress-Zustimmung und die Erwartung steigender Exporte aus dem Golf trotz gemeldeter Tankerexplosionen in der Straße von Hormus. Ölkonzerne wie Chevron und Exxon verloren mehr als 5 Prozent, Fluglinien und Reisewerte legten deutlich zu.",
+   "sources": [
+    {
+     "name": "finanzen.net, 11.12. 15:15 Uhr",
+     "url": "https://finanzen.net/nachricht/rohstoffe/rohstoffmaerkte-oelpreis-faellt-kraeftig-brent-erstmals-seit-august-unter-85-us-dollar-00-16113309"
+    },
+    {
+     "name": "CNBC, 11.12. 22:20 Uhr",
+     "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    }
+   ]
   },
   {
-   "head": "KI-Ausbau stößt an Finanzierungsgrenzen:",
-   "text": "Der britische Rechenzentrumsbetreiber Nscale hat bereits am Mittwoch den Bau eines Campus in West Virginia für Anthropic gestoppt, weil die Finanzierung fehlt; weiter gehen soll es erst nach Abschluss im ersten Quartal 2027. Am Donnerstag schlug das voll durch: Nebius verlor knapp 10 Prozent, Nvidia mehr als 5 Prozent, AMD und Intel je rund 7 Prozent, Caterpillar als geplanter Stromlieferant fast 8 Prozent."
+   "head": "US-Shutdown in letzter Minute abgewendet:",
+   "text": "Der US-Senat hat am Freitagabend Ortszeit, wenige Stunden vor Fristablauf, ein Übergangsgesetz mit 82 zu 14 Stimmen beschlossen, das Repräsentantenhaus hatte bereits am Mittwoch zugestimmt; nun muss Präsident Trump unterschreiben. Der Großteil der Bundesverwaltung ist damit nur bis zum 19. März finanziert, ganzjährig gesichert sind lediglich Veteranenministerium, Militärbauten und Parlament. Der Streit um Verteidigungsausgaben und den Iran-Krieg ist damit nur vertagt, das nächste Shutdown-Risiko fällt ins erste Quartal.",
+   "sources": [
+    {
+     "name": "KPBS/NPR, 11.12. US-Ortszeit",
+     "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+    },
+    {
+     "name": "Federal News Network, 11.12. US-Ortszeit",
+     "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+    }
+   ]
   },
   {
-   "head": "Adobe zieht Software-Aktien nach unten:",
-   "text": "Adobe erwartet für das neue Geschäftsjahr nur 27,9 bis 28,1 Milliarden Dollar Umsatz und damit weniger als die erwarteten 29 Milliarden; ohne eine Sonderwoche bleiben rund 3 Prozent Wachstum. Die Aktie fiel am Donnerstag deutlich, SAP verlor im Sog 3,4 Prozent und war Schlusslicht im DAX, Nemetschek im MDax 5,5 Prozent."
+   "head": "Bundestag beschließt Spritpreisdeckel:",
+   "text": "Der Bundestag hat am Freitag einen staatlichen Höchstpreis für Benzin und Diesel beschlossen, der erstmals am 6. Januar greifen könnte; die Verordnungen gelten jeweils vier Monate und sind bis Ende 2027 verlängerbar, die Länder dürfen abweichende Höchstpreise festsetzen. Zugleich fällt zum 1. Januar die 12-Uhr-Regel für Preiserhöhungen an Tankstellen. Der Deckel ersetzt den Ende Dezember auslaufenden Tankrabatt von knapp 17 Cent je Liter, Experten erwarten eine deutlich schwächere Entlastung, der Bundesrat entscheidet am 18. Dezember.",
+   "sources": [
+    {
+     "name": "dpa-AFX via finanzen.net, 11.12. 12:35 Uhr",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-bundestag-beschliesst-spritpreisdeckel-16113827"
+    },
+    {
+     "name": "dpa-AFX-Überblick via ariva, 11.12. 15:20 Uhr",
+     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-11-12-2026-15-15-uhr-12238774"
+    }
+   ]
   },
   {
-   "head": "Euro auf Tiefstand seit Frühjahr 2025:",
-   "text": "Der Euro fiel am Donnerstag unter 1,08 Dollar und notierte am Abend bei rund 1,076 Dollar, dem niedrigsten Stand seit März 2025; am Vorabend waren es noch gut 1,09 Dollar. Grund ist der wachsende Zinsvorsprung der USA. Das verteuert Importe in Dollar, vor allem Energie, und stützt Exporteure."
+   "head": "Zinswende nach oben setzt sich fest:",
+   "text": "Nach der Fed-Erhöhung vom Mittwoch auf 4 bis 4,25 Prozent und zwei angekündigten weiteren Schritten 2027 sagte Chicagos Fed-Chef Austan Goolsbee am Freitag, der Fortschritt bei der Inflation sei ins Stocken geraten; die US-Teuerung lag im November bei 3,7 Prozent. In Europa rechnen Anleger fest damit, dass die EZB am kommenden Donnerstag ebenfalls erhöht. Steigende Zinsen belasten vor allem Immobilien, hoch bewertete Technologiewerte und kreditfinanzierte Investitionen.",
+   "sources": [
+    {
+     "name": "CNBC, 11.12. 22:20 Uhr",
+     "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+     "name": "dpa-AFX via ariva, 11.12. 18:10 Uhr",
+     "url": "https://www.ariva.de/news/aktien-europa-schluss-verluste-verringert-dank-erholung-in-12239007"
+    }
+   ]
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.605,05",
-    "change": "−1,43 %",
-    "note": "10.12., Xetra-Schluss",
-    "srcName": "finanzen.net, 10.12. 17:57 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/boerse-frankfurt-dax-schlussendlich-im-minus-16112546",
+    "value": "25.315,60",
+    "change": "−1,13 %",
+    "note": "11.12., Xetra-Schluss",
+    "srcName": "finanzen.ch",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/schwache-performance-in-frankfurt-dax-faellt-letztendlich-1036838663",
     "movers": {
-     "note": "Xetra-Schluss 10.12.",
-     "srcName": "finanzen.net, 10.12. 17:57 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/boerse-frankfurt-dax-schlussendlich-im-minus-16112546",
+     "note": "Xetra-Schluss 11.12.",
+     "srcName": "finanzen.ch; Gründe dpa-AFX",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/schwache-performance-in-frankfurt-dax-faellt-letztendlich-1036838663",
      "up": [
       {
-       "name": "Rheinmetall",
-       "change": "+3,09 %",
-       "why": "Rüstungswerte waren europaweit gefragt."
+       "name": "BMW",
+       "change": "+2,83 %",
+       "why": "Anleger nutzten die stark gesunkenen Bewertungen der Autobauer."
       },
       {
-       "name": "Commerzbank",
-       "change": "+0,89 %"
+       "name": "Symrise",
+       "change": "+2,42 %"
       },
       {
-       "name": "RWE",
-       "change": "+0,44 %",
-       "why": "Anleger schichteten in defensive Versorger um."
+       "name": "MTU Aero Engines",
+       "change": "+2,04 %",
+       "why": "Erholung der Luftfahrtwerte, auch dank gefallener Ölpreise."
       },
       {
-       "name": "Munich Re",
-       "change": "+0,38 %",
-       "why": "Gewinnziel 2027 von 6,4 Mrd. Euro liegt über den Erwartungen."
+       "name": "Volkswagen Vz.",
+       "change": "+1,83 %",
+       "why": "Käufe nach den starken Verlusten der Autowerte."
       },
       {
-       "name": "E.ON",
-       "change": "+0,31 %",
-       "why": "Anleger schichteten in defensive Versorger um."
+       "name": "Mercedes-Benz",
+       "change": "+1,68 %",
+       "why": "Käufe nach den starken Verlusten der Autowerte."
       }
      ],
      "down": [
       {
-       "name": "SAP",
-       "change": "−3,43 %",
-       "why": "Adobes schwacher Umsatzausblick belastete Softwarewerte."
+       "name": "Deutsche Börse",
+       "change": "−2,77 %",
+       "why": "Ein Analyst strich seine Kaufempfehlung."
       },
       {
-       "name": "Brenntag",
-       "change": "−3,42 %"
+       "name": "DHL Group",
+       "change": "−2,65 %"
       },
       {
-       "name": "Fresenius",
-       "change": "−3,16 %"
+       "name": "BASF",
+       "change": "−2,64 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.119,08",
-    "change": "−1,47 %",
-    "note": "10.12., Schluss",
-    "srcName": "finanzen.at, 10.12. 17:59 Uhr",
-    "url": "https://www.finanzen.at/nachrichten/aktien/schwache-performance-in-europa-euro-stoxx-50-gibt-schlussendlich-nach-1036837032",
+    "value": "6.075,43",
+    "change": "−0,74 %",
+    "note": "11.12., Schluss",
+    "srcName": "dpa-AFX via ariva",
+    "url": "https://www.ariva.de/news/aktien-europa-schluss-verluste-verringert-dank-erholung-in-12239007",
     "movers": {
-     "note": "Schluss 10.12.; nur drei Werte im Plus",
-     "srcName": "finanzen.at, 10.12. 17:59 Uhr",
-     "url": "https://www.finanzen.at/nachrichten/aktien/schwache-performance-in-europa-euro-stoxx-50-gibt-schlussendlich-nach-1036837032",
+     "note": "Schluss 11.12.; nur vier Werte im Plus",
+     "srcName": "finanzen.ch",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/schwacher-handel-euro-stoxx-50-praesentiert-sich-schlussendlich-leichter-1036838655",
      "up": [
       {
-       "name": "Rheinmetall",
-       "change": "+3,09 %",
-       "why": "Rüstungswerte waren europaweit gefragt."
+       "name": "BMW",
+       "change": "+2,83 %",
+       "why": "Anleger nutzten die stark gesunkenen Bewertungen der Autobauer."
       },
       {
-       "name": "Münchener Rück",
-       "change": "+0,38 %",
-       "why": "Gewinnziel 2027 liegt über den Erwartungen."
+       "name": "Mercedes-Benz",
+       "change": "+1,68 %"
       },
       {
-       "name": "Eni",
-       "change": "+0,31 %"
+       "name": "Airbus",
+       "change": "+0,65 %"
+      },
+      {
+       "name": "Deutsche Telekom",
+       "change": "+0,48 %"
       }
      ],
      "down": [
       {
-       "name": "SAP",
-       "change": "−3,43 %",
-       "why": "Adobes schwacher Umsatzausblick belastete Softwarewerte."
+       "name": "Eni",
+       "change": "−3,73 %"
       },
       {
-       "name": "adidas",
-       "change": "−3,00 %"
+       "name": "Intesa Sanpaolo",
+       "change": "−2,89 %"
       },
       {
-       "name": "BASF",
-       "change": "−2,95 %"
+       "name": "Deutsche Börse",
+       "change": "−2,77 %",
+       "why": "Ein Analyst strich seine Kaufempfehlung."
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "25.980,12",
-    "change": "−3,25 %",
-    "note": "10.12., Schluss",
-    "srcName": "finanzen.net, 10.12. 22:32 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-schliesst-weit-in-der-verlustzone-16112872",
+    "value": "26.312,85",
+    "change": "+1,28 %",
+    "note": "11.12., Schluss",
+    "srcName": "Nasdaq.com",
+    "url": "https://www.nasdaq.com/market-activity",
     "movers": {
-     "note": "Schluss 10.12.",
-     "srcName": "finanzen.net, 10.12. 22:32 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-schliesst-weit-in-der-verlustzone-16112872",
+     "note": "Schluss 11.12.",
+     "srcName": "finanzen.ch",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/gute-stimmung-in-new-york-nasdaq-100-beendet-den-freitagshandel-in-der-gewinnzone-1036838814",
      "up": [
       {
-       "name": "Copart",
-       "change": "+4,48 %"
+       "name": "Shopify",
+       "change": "+10,31 %"
       },
       {
        "name": "Broadcom",
-       "change": "+1,99 %",
-       "why": "Starke Quartalszahlen und KI-Umsatzprognose über den Erwartungen."
+       "change": "+8,72 %"
       },
       {
-       "name": "Kraft Heinz",
-       "change": "+1,50 %"
+       "name": "Teradyne",
+       "change": "+6,78 %"
       },
       {
-       "name": "SpaceX",
-       "change": "+0,90 %"
+       "name": "Micron",
+       "change": "+6,62 %",
+       "why": "Chipwerte erholten sich nach dem Ausverkauf vom Donnerstag."
       },
       {
-       "name": "AppLovin",
-       "change": "+0,31 %"
+       "name": "Meta Platforms",
+       "change": "+5,85 %"
       }
      ],
      "down": [
       {
+       "name": "CoreWeave",
+       "change": "−7,24 %",
+       "why": "Sorgen um die Finanzierung kreditfinanzierter KI-Rechenzentren."
+      },
+      {
        "name": "Nebius",
-       "change": "−9,87 %",
-       "why": "Nscale stoppt Rechenzentrumsbau für Anthropic, Cloud-Anbieter unter Druck."
+       "change": "−6,58 %",
+       "why": "Sorgen um die Finanzierung kreditfinanzierter KI-Rechenzentren."
       },
       {
-       "name": "Applied Materials",
-       "change": "−8,92 %",
-       "why": "Breiter Ausverkauf bei Chipwerten."
-      },
-      {
-       "name": "Sandisk",
-       "change": "−8,55 %"
+       "name": "Strategy",
+       "change": "−6,48 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.560,69",
-    "change": "−2,59 %",
-    "note": "10.12., Schluss",
-    "srcName": "Investing.com, 10.12.",
-    "url": "https://www.investing.com/indices/msci-world-historical-data"
+    "value": "nicht gefunden",
+    "change": "",
+    "note": "kein belastbarer Schlussstand vom 11.12.",
+    "srcName": "–",
+    "url": "https://www.msci.com/indexes/index/990100"
    },
    {
     "name": "Shanghai",
-    "value": "3.652,71",
-    "change": "+0,49 %",
-    "note": "10.12., Schluss",
-    "srcName": "Trading Economics, 10.12.",
-    "url": "https://tradingeconomics.com/china/stock-market"
+    "value": "3.629,10",
+    "change": "−0,65 %",
+    "note": "11.12., Schluss",
+    "srcName": "Longbridge",
+    "url": "https://longbridge.com/en/news/308443315"
    },
    {
-    "name": "Stärkste Bewegung: S&P 500",
-    "value": "7.046,57",
-    "change": "−2,91 %",
-    "note": "10.12., Schluss",
-    "srcName": "AP, 10.12. 22:47 Uhr",
-    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-10-2026"
+    "name": "Stärkste Bewegung: Kospi",
+    "value": "5.064,32",
+    "change": "−5,36 %",
+    "note": "11.12., Schluss",
+    "srcName": "Korea JoongAng Daily",
+    "url": "https://www.koreajoongangdaily.com/business/black-friday-hits-kospi-as-ai-funding-fears-deepen-rate-worries-mount/13019248"
    }
   ],
-  "comment": "Eine falkenhafte Fed, die steigende US-Kerninflation und Zweifel an der Finanzierung des KI-Ausbaus lösten am Donnerstag den schwersten Ausverkauf seit Wochen aus; in Europa hielten sich nur Rüstung und Versorger. Shanghai schloss noch vor dem US-Einbruch im Plus, am Freitagmorgen fallen auch die asiatischen Börsen deutlich."
+  "comment": "Zinsangst nach der Fed-Erhöhung und Zweifel an der Finanzierung von KI-Rechenzentren drückten am Freitag Asien und Europa, die Wall Street erholte sich am Abend dank Chipwerten. Der Ölpreisrutsch half Fluglinien und belastete Energiewerte; in der neuen Woche stehen EZB und Bank of Japan im Fokus."
  },
  "sections": [
   {
@@ -210,152 +267,96 @@
     {
      "region": "USA",
      "topic": "Unternehmen",
-     "head": "Nvidia warnt vor hohen Strafen wegen Taiwan-Lieferungen",
-     "text": "In seinem am Mittwochabend eingereichten Quartalsbericht schreibt Nvidia, Strafen wegen möglicher Verstöße gegen Exportkontrollen bei Lieferungen an einen Kunden in Taiwan seien \"reasonably possible\" und könnten wesentlich sein; eine Höhe nennt der Konzern nicht. Taiwanische Kunden stehen für gut ein Viertel des Umsatzes. Die Aktie fiel am Donnerstag um mehr als 5 Prozent und nähert sich dem Jahrestief.",
+     "head": "Wall Street erholt sich, Rechenzentrumsvermieter fallen weiter",
+     "text": "Am Freitag stieg der Nasdaq 100 um 1,28 Prozent, der S&P 500 um 0,3 Prozent; Broadcom gewann 8,7 Prozent, Micron rund 6 Prozent, United Airlines fast 11 Prozent dank des Ölpreisrutschs. Dagegen verloren die Neocloud-Anbieter CoreWeave, Nebius und Iren zwischen 5 und 10 Prozent. Der Markt trennt damit zwischen finanzstarken Chip- und Plattformkonzernen und kreditfinanzierten Vermietern von Rechenleistung. Auf Wochensicht verloren S&P 500 und Dow mehr als 3 Prozent, die zweite Verlustwoche in Folge.",
      "sources": [
       {
-       "name": "Bloomberg, 09.12.",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
+       "name": "AP via KSAT, 11.12. 21:47 Uhr",
+       "url": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
       },
       {
-       "name": "dpa-AFX via onvista, 10.12. 15:15 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-10-dpa-afx-ueberblick-unternehmen-vom-10-12-2026-15-15-uhr-0-10-26590206"
-      },
+       "name": "CNBC, 11.12. 22:20 Uhr",
+       "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Unternehmen",
+     "head": "UniCredit kommt rechnerisch über 50 Prozent der Commerzbank",
+     "text": "Laut einer am Freitag veröffentlichten Stimmrechtsmitteilung hält UniCredit direkt 46,69 Prozent der Commerzbank und kann über Swaps weitere 3,36 Prozent erwerben, zusammen 50,05 Prozent. Die Aufstockung ist laut Reuters vor allem symbolisch, weil UniCredit schon zuvor eine sichere Hauptversammlungsmehrheit hatte; ein Pflichtangebot für die polnische Tochter mBank wird noch nicht ausgelöst. Die Commerzbank-Aktie notierte am Freitag bei 30,90 Euro, rund 29 Prozent unter dem Hoch vom September.",
+     "sources": [
       {
-       "name": "CNBC, 10.12.",
-       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+       "name": "Reuters via onvista, 11.12. 10:38 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-11-unicredit-verschafft-sich-zugriff-auf-commerzbank-mehrheit-0-20-26590713"
       }
      ]
     },
     {
      "region": "USA",
-     "topic": "Zinsen",
-     "head": "US-Banken rutschen in den Bärenmarkt",
-     "text": "Der KBW-Bankenindex fiel am Donnerstag um 3 Prozent und liegt nun mehr als 20 Prozent unter seinem Hoch vom August. Die Rendite zehnjähriger US-Staatsanleihen hält sich bei knapp 4,95 Prozent, die Zinskurve ist so flach wie seit zwei Jahren nicht. Für Banken drückt das auf die Marge, Anleger rechnen nun schon im Januar mit der nächsten Fed-Erhöhung.",
+     "topic": "Regulierung",
+     "head": "Nvidia will Rechenzentrumssysteme vermieten statt verkaufen",
+     "text": "Nvidia-Chef Jensen Huang kündigte am Freitag im Umfeld einer Befragung im Geheimdienstausschuss des US-Repräsentantenhauses an, an regionale Rechenzentren gelieferte Systeme künftig selbst zu besitzen und zu vermieten, um den Schmuggel von KI-Chips nach China zu verhindern. Gegen Nvidia laufen Untersuchungen, ob über Umwege gelieferte Chips die nationale Sicherheit gefährdet haben. Das Mietmodell würde Kapital in Nvidias Bilanz binden und das Geschäft mit Großkunden verändern; die Aktie stieg am Freitag um 1,4 Prozent nach minus 5,5 Prozent am Donnerstag.",
      "sources": [
       {
-       "name": "CNBC, 10.12.",
-       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+       "name": "dpa-AFX-Überblick via ariva, 11.12. 15:20 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-11-12-2026-15-15-uhr-12238774"
       },
       {
-       "name": "CNBC, 10.12.",
-       "url": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html"
+       "name": "AP via KSAT, 11.12. 21:47 Uhr",
+       "url": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
       }
      ]
     },
     {
      "region": "DE",
-     "topic": "Energie",
-     "head": "Bundestag beschließt EEG-Reform und Netzpaket",
-     "text": "Der Bundestag hat am Donnerstag mit den Stimmen von Union und SPD die Reform der Ökostromförderung und neue Regeln für den Netzanschluss beschlossen. In überlasteten Netzgebieten dürfen neue Wind- und Solaranlagen künftig nur begrenzt gleichzeitig einspeisen; den von Ministerin Reiche geplanten Wegfall von Entschädigungen bei Netzengpässen strich die Koalition. Kleine Solaranlagen behalten ihre Einspeisevergütung. Eile war nötig, weil die EU-Beihilfegenehmigung für das EEG zum Jahresende ausläuft.",
+     "topic": "Konjunktur",
+     "head": "Firmenpleiten steigen weiter",
+     "text": "Laut Statistischem Bundesamt wurden in den ersten drei Quartalen 19.452 Unternehmensinsolvenzen beantragt, 7,3 Prozent mehr als im Vorjahreszeitraum; allein im September stieg die Zahl um gut 13 Prozent. Fachleute erwarten auch für 2027 keine Trendwende, unter anderem wegen der steigenden Zinsen. Die Daten wurden am Freitag veröffentlicht.",
      "sources": [
       {
-       "name": "Reuters via onvista, 10.12. 12:31 Uhr",
-       "url": "https://onvista.de/news/2026/12-10-energiepaket-nimmt-erste-huerde-bundestag-beschliesst-netzpaket-0-20-26590103"
+       "name": "dpa-AFX-Überblick via investing.com, 11.12. 17:05 Uhr",
+       "url": "https://de.investing.com/news/economy-news/uberblick-konjunktur-vom-11122026--1700-uhr-3809328"
+      }
+     ]
+    },
+    {
+     "region": "Japan",
+     "topic": "Zinsen",
+     "head": "Yen nahe 161 je Dollar, Tokio warnt erneut",
+     "text": "Japanische Regierungsvertreter warnten am Freitag vor übermäßigen Währungsbewegungen, der Yen lag bei rund 161,5 je Dollar und damit in der Zone, in der Tokio im Frühjahr interveniert hatte. Eine Intervention würde Yen-Carry-Geschäfte schlagartig verteuern und könnte die ohnehin nervösen Märkte zusätzlich treffen. Gleichzeitig brach der Nikkei am Freitag um rund 3,8 Prozent ein.",
+     "sources": [
+      {
+       "name": "CNBC, 11.12. 22:20 Uhr",
+       "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
       },
       {
-       "name": "ZDFheute, 10.12.",
-       "url": "https://zdfheute.de/politik/deutschland/bundestag-neue-regeln-windkraft-solarstrom-100.html"
+       "name": "Euronews, 11.12. 08:18 Uhr",
+       "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai"
       }
      ]
     },
     {
      "region": "EU",
-     "topic": "Regulierung",
-     "head": "Durchbruch beim digitalen Euro",
-     "text": "Unterhändler der EU-Staaten und des Europaparlaments haben sich vorläufig auf den Rechtsrahmen für den digitalen Euro geeinigt, wie am Donnerstagmorgen bekannt wurde. Händler müssen ihn bis auf Ausnahmen für Kleinstbetriebe annehmen, Zahlungen sollen auch offline funktionieren, Zinsen gibt es keine. Die EZB will ihn 2029 starten; Ziel ist weniger Abhängigkeit von PayPal, Visa und Mastercard, was für Banken und US-Zahlungsanbieter Konkurrenz bedeutet.",
+     "topic": "Politik",
+     "head": "Frankreichs Regierung übersteht Misstrauensvoten, Inflation sinkt",
+     "text": "Die Minderheitsregierung von Premierminister Sébastien Lecornu hat am Freitag die Misstrauensanträge gegen ihren per Verfassungsartikel durchgedrückten Haushalt überstanden, nötig gewesen wären 288 Stimmen. Damit ist der Haushalt für 2027 auf dem Weg und ein neuer Schub für die Risikoaufschläge französischer Staatsanleihen vorerst abgewendet. Die harmonisierte Inflation lag im November bei 3,1 Prozent und damit 0,1 Punkte unter der ersten Schätzung.",
      "sources": [
       {
-       "name": "ZDFheute, 10.12. 05:21 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Energie",
-     "head": "Ölpreis fällt trotz Tanker-Zwischenfällen in Hormus",
-     "text": "Brent fiel am Freitagmorgen um 2,1 Prozent auf 88,33 Dollar, nachdem es sich am Donnerstag um 90 Dollar gehalten hatte. Iran meldet zwar weiter Explosionen an Tankern in der Straße von Hormus, die Lieferungen laufen aber; am Mittwoch hatte ein Angriff auf einen Gastanker den Preis noch kurz über 95 Dollar getrieben. Die Sorge vor einer Abkühlung der Weltwirtschaft und einem Überangebot 2027 wiegt derzeit schwerer.",
-     "sources": [
-      {
-       "name": "AP, 11.12. 05:41 Uhr",
-       "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
-      },
-      {
-       "name": "dpa-AFX via ariva, 10.12.",
-       "url": "https://www.ariva.de/news/oelpreise-legen-etwas-zu-12237440"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Regulierung",
-     "head": "Bundestag stimmt heute über Spritpreisdeckel ab",
-     "text": "Am Freitag um 11.20 Uhr entscheidet der Bundestag über das Gesetz, mit dem die Regierung einen bundesweiten Höchstpreis für Benzin und Diesel festlegen kann; zugleich soll die 12-Uhr-Regel für Tankstellen fallen. Der Bundesrat muss am 18. Dezember zustimmen, damit der Deckel Anfang Januar nach dem Auslaufen des Tankrabatts greifen kann. Für Mineralölkonzerne und Tankstellenbetreiber ist das ein direkter Eingriff in die Preissetzung.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 11.12.",
-       "url": "https://ariva.de/news/bundestag-entscheidet-ueber-spritpreisdeckel-12238074"
-      },
-      {
-       "name": "Bundeswirtschaftsministerium, 02.12.",
-       "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-kraftstoffhoechstpreisgesetz.html"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Zinsen",
-     "head": "Schweizer Notenbank hält still, warnt aber",
-     "text": "Die SNB hat am Donnerstag den Leitzins zum sechsten Mal in Folge bei 0 Prozent belassen. Die Inflation ist im November auf 1,4 Prozent gestiegen, die Notenbank hob ihre Prognosen für 2027 und 2028 auf 0,9 Prozent an und sieht erste Anzeichen breiterer Teuerung. Eine Zinserhöhung im kommenden Jahr wird damit wahrscheinlicher.",
-     "sources": [
-      {
-       "name": "SNB, 10.12.",
-       "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+       "name": "dpa-AFX-Überblick via investing.com, 11.12. 17:05 Uhr",
+       "url": "https://de.investing.com/news/economy-news/uberblick-konjunktur-vom-11122026--1700-uhr-3809328"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Unternehmen",
-     "head": "Munich Re erwartet 2027 weniger Gewinn",
-     "text": "Der Rückversicherer peilt für 2027 einen Gewinn von 6,4 Milliarden Euro an, nach angepeilten 6,6 Milliarden in diesem Jahr; Analysten hatten mit 6,2 Milliarden gerechnet. Hintergrund sind sinkende Preise in der Rückversicherung nach einem schadenarmen Jahr. Die Aktie gewann am Donnerstag leicht gegen den Markt.",
+     "head": "Frankfurter Flughafen verliert Passagiere",
+     "text": "Fraport zählte im November 4,6 Millionen Fluggäste, 5,4 Prozent weniger als vor einem Jahr; im Inlandsverkehr betrug das Minus 15,2 Prozent. Als Gründe nennt der Betreiber das reduzierte Flugangebot, hohe Standortkosten und stark gestiegene Kerosinpreise. Die Zahlen wurden am Freitag veröffentlicht und zeigen, wie stark die Energiepreise des Iran-Kriegs den Luftverkehr in Deutschland bremsen.",
      "sources": [
       {
-       "name": "Dow Jones via finanzen.at, 10.12. 17:58 Uhr",
-       "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-autowerte-ziehen-dax-nach-unten-rheinmetall-stuetzt-1036837052"
-      },
-      {
-       "name": "dpa-AFX via onvista, 10.12. 16:58 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-10-roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-0-10-26590336"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Unternehmen",
-     "head": "Wirecard: 13 Jahre Haft für Braun gefordert",
-     "text": "Die Staatsanwaltschaft München hat am Donnerstag 13 Jahre Haft für den früheren Wirecard-Chef Markus Braun gefordert, unter anderem wegen Bilanzfälschung, Marktmanipulation und Betrugs. Für den früheren Chefbuchhalter fordert sie neuneinhalb Jahre. Braun bestreitet die Vorwürfe, das Urteil soll am 14. Januar fallen. Der Zusammenbruch 2020 mit 1,9 Milliarden Euro Lücke ist der größte Bilanzskandal der Nachkriegszeit.",
-     "sources": [
-      {
-       "name": "ZDFheute, 10.12. 18:59 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/wirecard-chef-markus-braun-haft-anklage-100.html"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Unternehmen",
-     "head": "RTL zieht sich weitgehend aus dem französischen Fernsehen zurück",
-     "text": "RTL Group will ihre Tochter M6 mit dem Konkurrenten TF1 des Bouygues-Konzerns zusammenführen, wie am Donnerstag bekannt wurde; RTL hält fast die Hälfte der M6-Aktien. Es entstünde ein dominanter Privatsender in Frankreich, die Kartellbehörden dürften genau hinschauen. Die RTL-Aktie stieg um 1,7 Prozent.",
-     "sources": [
-      {
-       "name": "Dow Jones via finanzen.at, 10.12. 17:58 Uhr",
-       "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-autowerte-ziehen-dax-nach-unten-rheinmetall-stuetzt-1036837052"
-      },
-      {
-       "name": "dpa-AFX via onvista, 10.12. 16:58 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-10-roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-0-10-26590336"
+       "name": "dpa-AFX-Überblick via ariva, 11.12. 15:20 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-11-12-2026-15-15-uhr-12238774"
       }
      ]
     }
@@ -365,30 +366,30 @@
    "name": "Veröffentlichte Zahlen",
    "items": [
     {
-     "head": "Adobe: Rekordquartal, aber schwacher Ausblick",
-     "text": "Im vierten Quartal stieg der Umsatz um 11 Prozent auf 6,87 Milliarden Dollar, der bereinigte Gewinn je Aktie um 16 Prozent auf 6,38 Dollar, beides über den Erwartungen; im Gesamtjahr 26,64 Milliarden Dollar Umsatz, plus 12 Prozent. Für 2026/27 erwartet Adobe 27,9 bis 28,1 Milliarden Dollar inklusive einer Sonderwoche, Analysten hatten 29 Milliarden erwartet; die wiederkehrenden Erlöse sollen nur um rund 3 Prozent wachsen. Die Aktie fiel nach den Zahlen vom Mittwochabend am Donnerstag deutlich, vorbörslich um rund 6,5 Prozent.",
+     "head": "Costco: Umsatz und Gewinn deutlich höher, aber mit Einmaleffekten",
+     "text": "Costco meldete am Donnerstagabend deutscher Zeit, also nach der letzten Ausgabe, für das erste Geschäftsquartal bis 22. November einen Nettoumsatz von 74,36 Milliarden Dollar, 12,7 Prozent mehr als im Vorjahr. Der Gewinn stieg auf 2,51 Milliarden Dollar oder 5,66 Dollar je Aktie nach 4,50 Dollar, darin stecken aber Steuervorteile und Erstattungen von US-Zöllen; bereinigt wuchs der Gewinn je Aktie laut Analysten nur um rund 14 Prozent. Die vergleichbaren Umsätze legten um 11 Prozent zu, ohne Benzin- und Währungseffekte um 7,7 Prozent; damit lag Costco über den Markterwartungen von rund 4,90 Dollar je Aktie. Einen Zahlenausblick gibt Costco nicht.",
      "sources": [
       {
-       "name": "Adobe, 09.12.",
-       "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+       "name": "Costco, Pressemitteilung 10.12.",
+       "url": "https://s201.q4cdn.com/287523651/files/doc_news/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results-2026.pdf"
       },
       {
-       "name": "CNBC, 10.12.",
-       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+       "name": "stockanalysis.com, Datum unklar",
+       "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
       }
      ]
     },
     {
-     "head": "Costco: Umsatz über Erwartungen, Gewinn im Rahmen",
-     "text": "Im ersten Geschäftsquartal stieg der Umsatz um 12,6 Prozent auf 75,77 Milliarden Dollar, erwartet waren 75,02 Milliarden; die vergleichbaren Umsätze legten um 11 Prozent zu, ohne Benzin- und Währungseffekte um 7,7 Prozent. Der Gewinn je Aktie stieg von 4,50 auf 5,66 Dollar, bereinigt um Steuer- und Zollrückerstattungseffekte waren es 4,93 Dollar und damit genau die Erwartung. Die Aktie hatte am Donnerstag 1,4 Prozent verloren und lag nachbörslich kaum verändert.",
+     "head": "RH: Verlust statt Gewinn, Aktie bricht um 22,6 Prozent ein",
+     "text": "Der Möbelhändler RH steigerte den Umsatz im dritten Quartal nur um 2,9 Prozent auf 909 Millionen Dollar und verfehlte damit die eigene Prognose. Unter dem Strich stand ein Verlust von 7,8 Millionen Dollar nach 36,3 Millionen Gewinn im Vorjahr, bereinigt minus 16 Cent je Aktie nach plus 1,71 Dollar. Für das Gesamtjahr erwartet RH nur noch 2,7 bis 3,2 Prozent Umsatzwachstum, Chef Gary Friedman macht die steigenden Hypothekenzinsen verantwortlich. Die Aktie fiel am Freitag um 22,6 Prozent, ein Warnsignal für alle hausnahen Konsumbranchen.",
      "sources": [
       {
-       "name": "Costco, 10.12.",
-       "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+       "name": "RH, SEC-Mitteilung, 11.12.",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001528849/000110465926136370/rh-ex99d2.htm"
       },
       {
-       "name": "Stockanalysis, 10.12. 22:58 Uhr",
-       "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
+       "name": "AP via KSAT, 11.12. 21:47 Uhr",
+       "url": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
       }
      ]
     }
@@ -396,14 +397,15 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 11.12.2026, 06:52 Uhr deutscher Zeit. Kurse: Schluss vom 10.12.2026.",
-  "Kursdaten von Shanghai (Trading Economics) und MSCI World (Investing.com) jeweils nur aus einer Quelle belegt.",
-  "Sechster Kasten: Der S&P 500 fiel um 2,91 %, der Nasdaq Composite mit 3,03 % minimal stärker; der Composite wurde wegen der starken Überschneidung mit dem Nasdaq 100 nicht gewählt.",
-  "Euro Stoxx 50: Nur drei Werte schlossen im Plus, daher nur drei Gewinner. Für Gewinner und Verlierer ohne Grundangabe nannte keine seriöse Quelle einen Anlass.",
-  "Gründe bei DAX- und Euro-Stoxx-Gewinnern und -Verlierern stammen aus den Schlussberichten von dpa-AFX und Dow Jones, nicht aus der Kursliste selbst.",
-  "Nscale-Baustopp und Nvidias Taiwan-Warnung wurden bereits am Mittwoch bekannt, wirkten aber erst am Donnerstag auf die Kurse.",
-  "Asiatische Indexstände vom Freitag sind Momentaufnahmen aus dem frühen Handel laut AP.",
-  "Die Einigung zum digitalen Euro wurde nur über ZDFheute belegt.",
-  "Nicht aufgenommen: Spritpreisdeckel-Ergebnis (Abstimmung erst heute 11.20 Uhr), Zahlen von Carl Zeiss Meditec (keine belastbaren Eckdaten gefunden)."
+  "Stand der Ausgabe: 12.12.2026, 06:54 Uhr. Kurse: Schluss vom 11.12.2026.",
+  "MSCI World: kein belastbarer Schlussstand gefunden.",
+  "Nasdaq 100: finanzen.ch rechnet mit falschem Vortagesschluss (+0,05 %); Nasdaq.com und mehrere Berichte nennen +1,28 %. Nasdaq.com war bei der Prüfung selbst nicht abrufbar, der Wert stammt aus Suchergebnissen.",
+  "Euro Stoxx 50: finanzen.ch nennt abweichend −2,17 bis −2,32 %, hier gilt der dpa-AFX-Schluss von −0,74 %.",
+  "Shanghai stammt aus Longbridge, außerhalb der Standardliste; Euronews bestätigt ein Minus von rund 0,7 %.",
+  "Kospi-Gewinner und -Verlierer sowie Movers für Shanghai und MSCI World: keine belastbare Liste gefunden.",
+  "Mehrere Kursgründe bei Gewinnern und Verlierern nicht seriös belegt und daher weggelassen.",
+  "Goolsbee-Zitat nur über CNBC-Liveblog belegt; UniCredit-Meldung nur aus einer Quelle (Reuters).",
+  "Frankreich: Die Zahl der Misstrauensvoten am Freitag ist in den dpa-AFX-Meldungen uneinheitlich (eine oder zwei Abstimmungen).",
+  "Diese Ausgabe ersetzt eine kürzere Fassung, die heute um 06:50 Uhr erschienen war."
  ]
 }
