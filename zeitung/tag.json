@@ -1,81 +1,27 @@
 {
  "kind": "tag",
- "dateLabel": "Samstag, 12. Dezember 2026",
- "updatedAt": "2026-12-12T05:54:44Z",
+ "dateLabel": "Sonntag, 13. Dezember 2026",
+ "updatedAt": "2026-12-13T05:54:11Z",
  "top": [
   {
-   "head": "KI-Finanzierungsangst trifft Asien und Europa hart:",
-   "text": "Am Freitag fiel der Kospi um 5,36 Prozent, der Taiex um gut 5 Prozent, der Nikkei um rund 3,8 Prozent, der DAX schloss 1,13 Prozent tiefer bei 25.315,60 Punkten und verlor in der Woche gut 2 Prozent. Auslöser ist der bereits am Mittwoch bekannt gewordene Baustopp des Nvidia-gestützten Betreibers Nscale an einem Rechenzentrum für Anthropic, dem die Finanzierung fehlt; seitdem zweifeln Anleger, ob die schuldenfinanzierten KI-Projekte bei steigenden Zinsen tragen. Samsung verlor 5,9 und SK Hynix 8,1 Prozent, ausländische Investoren zogen in Seoul netto rund 2,7 Billionen Won ab.",
-   "sources": [
-    {
-     "name": "Korea JoongAng Daily, 11.12. 10:52 Uhr",
-     "url": "https://www.koreajoongangdaily.com/business/black-friday-hits-kospi-as-ai-funding-fears-deepen-rate-worries-mount/13019248"
-    },
-    {
-     "name": "dpa-AFX via ariva, 11.12. 18:06 Uhr",
-     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
-    },
-    {
-     "name": "Reuters via Business Standard, 10.12.",
-     "url": "https://www.business-standard.com/amp/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html"
-    }
-   ]
+   "head": "US-Shutdown endgültig abgewendet:",
+   "text": "Präsident Trump hat am Samstag das Übergangsgesetz unterschrieben, das der Senat am Freitag mit 82 zu 14 Stimmen beschlossen hatte. Die meisten Bundesbehörden sind damit nur bis zum 19. März finanziert; ein Antrag der Demokraten, offensive Einsätze im Iran zu beenden, wurde blockiert und soll im Januar neu kommen, wenn die Demokraten den Kongress übernehmen."
   },
   {
-   "head": "Ölpreis fällt auf tiefsten Stand seit August:",
-   "text": "Brent rutschte am Freitag um rund 6 Prozent unter 85 Dollar je Barrel, WTI auf etwa 77 Dollar; seit Montag verlor Brent mehr als 6 Prozent. Gründe sind der Machtwechsel in Israel, wo Gadi Eisenkot Benjamin Netanjahu als Regierungschef abgelöst hat, ein knappes Votum im US-Repräsentantenhaus gegen die Fortsetzung des Iran-Kriegs ohne Kongress-Zustimmung und die Erwartung steigender Exporte aus dem Golf trotz gemeldeter Tankerexplosionen in der Straße von Hormus. Ölkonzerne wie Chevron und Exxon verloren mehr als 5 Prozent, Fluglinien und Reisewerte legten deutlich zu.",
-   "sources": [
-    {
-     "name": "finanzen.net, 11.12. 15:15 Uhr",
-     "url": "https://finanzen.net/nachricht/rohstoffe/rohstoffmaerkte-oelpreis-faellt-kraeftig-brent-erstmals-seit-august-unter-85-us-dollar-00-16113309"
-    },
-    {
-     "name": "CNBC, 11.12. 22:20 Uhr",
-     "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-    }
-   ]
+   "head": "Kanada und Indien schließen Freihandelsabkommen:",
+   "text": "Beim Besuch von Premier Modi verkündeten beide Regierungen am Samstag, dass Zölle auf mehr als 95 Prozent des Handels gesenkt oder gestrichen werden. Der Handel von zuletzt 30,3 Milliarden kanadischen Dollar soll sich bis 2030 auf 70 Milliarden mehr als verdoppeln; Kanada macht sich damit ein Stück unabhängiger von den USA."
   },
   {
-   "head": "US-Shutdown in letzter Minute abgewendet:",
-   "text": "Der US-Senat hat am Freitagabend Ortszeit, wenige Stunden vor Fristablauf, ein Übergangsgesetz mit 82 zu 14 Stimmen beschlossen, das Repräsentantenhaus hatte bereits am Mittwoch zugestimmt; nun muss Präsident Trump unterschreiben. Der Großteil der Bundesverwaltung ist damit nur bis zum 19. März finanziert, ganzjährig gesichert sind lediglich Veteranenministerium, Militärbauten und Parlament. Der Streit um Verteidigungsausgaben und den Iran-Krieg ist damit nur vertagt, das nächste Shutdown-Risiko fällt ins erste Quartal.",
-   "sources": [
-    {
-     "name": "KPBS/NPR, 11.12. US-Ortszeit",
-     "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
-    },
-    {
-     "name": "Federal News Network, 11.12. US-Ortszeit",
-     "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
-    }
-   ]
+   "head": "Notenbank-Woche mit EZB, Bank of England und Bank of Japan:",
+   "text": "Die EZB entscheidet am Donnerstag, 14:15 Uhr, mit neuen Prognosen, am selben Tag folgt die Bank of England, am Freitag die Bank of Japan. Nach der Fed-Erhöhung vom Mittwoch wird auch von der EZB ein weiterer Zinsschritt erwartet, was Kredite und Anleihekurse weiter belastet."
   },
   {
-   "head": "Bundestag beschließt Spritpreisdeckel:",
-   "text": "Der Bundestag hat am Freitag einen staatlichen Höchstpreis für Benzin und Diesel beschlossen, der erstmals am 6. Januar greifen könnte; die Verordnungen gelten jeweils vier Monate und sind bis Ende 2027 verlängerbar, die Länder dürfen abweichende Höchstpreise festsetzen. Zugleich fällt zum 1. Januar die 12-Uhr-Regel für Preiserhöhungen an Tankstellen. Der Deckel ersetzt den Ende Dezember auslaufenden Tankrabatt von knapp 17 Cent je Liter, Experten erwarten eine deutlich schwächere Entlastung, der Bundesrat entscheidet am 18. Dezember.",
-   "sources": [
-    {
-     "name": "dpa-AFX via finanzen.net, 11.12. 12:35 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/roundup-bundestag-beschliesst-spritpreisdeckel-16113827"
-    },
-    {
-     "name": "dpa-AFX-Überblick via ariva, 11.12. 15:20 Uhr",
-     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-11-12-2026-15-15-uhr-12238774"
-    }
-   ]
+   "head": "G20-Gipfel in Miami beginnt am Montag:",
+   "text": "Trump will laut Weißem Haus am Montag ein Handelsabkommen mit Vietnam unterzeichnen und am Dienstag mit Chinas Staatschef Xi zu Abend essen, Ankündigungen werden aber nicht erwartet. Der Zollfrieden mit China läuft am 10. Januar aus; Trump spricht von einer Verlängerung, Peking hat das nicht bestätigt."
   },
   {
-   "head": "Zinswende nach oben setzt sich fest:",
-   "text": "Nach der Fed-Erhöhung vom Mittwoch auf 4 bis 4,25 Prozent und zwei angekündigten weiteren Schritten 2027 sagte Chicagos Fed-Chef Austan Goolsbee am Freitag, der Fortschritt bei der Inflation sei ins Stocken geraten; die US-Teuerung lag im November bei 3,7 Prozent. In Europa rechnen Anleger fest damit, dass die EZB am kommenden Donnerstag ebenfalls erhöht. Steigende Zinsen belasten vor allem Immobilien, hoch bewertete Technologiewerte und kreditfinanzierte Investitionen.",
-   "sources": [
-    {
-     "name": "CNBC, 11.12. 22:20 Uhr",
-     "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-    },
-    {
-     "name": "dpa-AFX via ariva, 11.12. 18:10 Uhr",
-     "url": "https://www.ariva.de/news/aktien-europa-schluss-verluste-verringert-dank-erholung-in-12239007"
-    }
-   ]
+   "head": "USA nehmen Mexiko ins Zollvisier:",
+   "text": "Der US-Handelsbeauftragte hat am Freitag Mexikos Industriepraktiken als unangemessen und nach Section 301 sanktionierbar eingestuft. Konkrete Zölle sollen später folgen; für Autozulieferer und Industrie mit Werken in Mexiko wächst das Risiko, solange das geplante Zwischenabkommen nicht steht."
   }
  ],
  "markets": {
@@ -258,7 +204,7 @@
     "url": "https://www.koreajoongangdaily.com/business/black-friday-hits-kospi-as-ai-funding-fears-deepen-rate-worries-mount/13019248"
    }
   ],
-  "comment": "Zinsangst nach der Fed-Erhöhung und Zweifel an der Finanzierung von KI-Rechenzentren drückten am Freitag Asien und Europa, die Wall Street erholte sich am Abend dank Chipwerten. Der Ölpreisrutsch half Fluglinien und belastete Energiewerte; in der neuen Woche stehen EZB und Bank of Japan im Fokus."
+  "comment": "Seit Freitag wurde nicht gehandelt: Zinsangst nach der Fed-Erhöhung und Zweifel an der Finanzierung von KI-Rechenzentren drückten Asien und Europa, die Wall Street erholte sich dank Chipwerten und billigerem Öl. In der neuen Woche entscheiden EZB, Bank of England und Bank of Japan."
  },
  "sections": [
   {
@@ -266,130 +212,121 @@
    "items": [
     {
      "region": "USA",
-     "topic": "Unternehmen",
-     "head": "Wall Street erholt sich, Rechenzentrumsvermieter fallen weiter",
-     "text": "Am Freitag stieg der Nasdaq 100 um 1,28 Prozent, der S&P 500 um 0,3 Prozent; Broadcom gewann 8,7 Prozent, Micron rund 6 Prozent, United Airlines fast 11 Prozent dank des Ölpreisrutschs. Dagegen verloren die Neocloud-Anbieter CoreWeave, Nebius und Iren zwischen 5 und 10 Prozent. Der Markt trennt damit zwischen finanzstarken Chip- und Plattformkonzernen und kreditfinanzierten Vermietern von Rechenleistung. Auf Wochensicht verloren S&P 500 und Dow mehr als 3 Prozent, die zweite Verlustwoche in Folge.",
+     "topic": "Politik",
+     "head": "Trump unterschreibt Übergangshaushalt, nächste Frist im März",
+     "text": "Trump hat das Gesetz am Samstagabend deutscher Zeit unterzeichnet, nachdem der Senat am Freitag zugestimmt hatte. Ganzjährig finanziert sind nur Veteranenministerium, Militärbauten und Parlament, der Rest der Verwaltung bis zum 19. März. Nicht enthalten sind unter anderem neue Exportkontrollen, eine Verlängerung des Verteidigungsgesetzes und ein Agrargesetz. Das nächste Haushaltsrisiko fällt damit ins erste Quartal, dann mit einem Kongress unter Führung der Demokraten.",
      "sources": [
       {
-       "name": "AP via KSAT, 11.12. 21:47 Uhr",
-       "url": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+       "name": "CNBC, 12.12. 23:01 Uhr",
+       "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
       },
       {
-       "name": "CNBC, 11.12. 22:20 Uhr",
-       "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+       "name": "NPR/KPBS, 11.12.",
+       "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
       }
      ]
     },
     {
-     "region": "DE",
-     "topic": "Unternehmen",
-     "head": "UniCredit kommt rechnerisch über 50 Prozent der Commerzbank",
-     "text": "Laut einer am Freitag veröffentlichten Stimmrechtsmitteilung hält UniCredit direkt 46,69 Prozent der Commerzbank und kann über Swaps weitere 3,36 Prozent erwerben, zusammen 50,05 Prozent. Die Aufstockung ist laut Reuters vor allem symbolisch, weil UniCredit schon zuvor eine sichere Hauptversammlungsmehrheit hatte; ein Pflichtangebot für die polnische Tochter mBank wird noch nicht ausgelöst. Die Commerzbank-Aktie notierte am Freitag bei 30,90 Euro, rund 29 Prozent unter dem Hoch vom September.",
+     "region": "Welt",
+     "topic": "Handel",
+     "head": "Kanada und Indien einigen sich auf umfassendes Handelsabkommen",
+     "text": "Carney und Modi verkündeten den Abschluss am Samstag in Ottawa; Einzelheiten wurden zunächst nicht veröffentlicht. Laut AP soll das Abkommen Waren, Dienstleistungen, Investitionen, Digitalhandel und Arbeitsmobilität abdecken, Schwerpunkte sind Agrarprodukte, kritische Rohstoffe und Energie. Kanadas Warenexporte nach Indien stiegen in den ersten neun Monaten bereits um 35 Prozent. Für Kanada ist es ein wichtiger Schritt weg von der Abhängigkeit vom US-Markt.",
      "sources": [
       {
-       "name": "Reuters via onvista, 11.12. 10:38 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-11-unicredit-verschafft-sich-zugriff-auf-commerzbank-mehrheit-0-20-26590713"
+       "name": "RTÉ/AFP, 13.12. 00:23 Uhr",
+       "url": "https://www.rte.ie/news/world/2026/1212/1602729-canada-india-deal/"
+      },
+      {
+       "name": "AP, 11.12. 21:10 Uhr",
+       "url": "https://www.post-gazette.com/nation-world/modi-carney-canada-india-trade-ENBNUM7GAXZK7QAUYXNX454ASU/"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Handel",
+     "head": "G20 in Miami: Vietnam-Deal und Treffen mit Xi",
+     "text": "Der Gipfel in Trumps Golfresort Doral läuft am Montag und Dienstag. Laut Weißem Haus will Trump am Montag ein Abkommen mit Vietnam unterzeichnen; Washington hatte im November Zölle von bis zu 35 Prozent auf vietnamesische Waren angedroht, mit Abkommen wären es laut Reuters 20 Prozent. Ein umfassender Handelsvertrag mit China gilt in Washington als nicht machbar, angestrebt wird nur Stabilität; eine Ankündigung zu Gesprächen mit Indien ist möglich.",
+     "sources": [
+      {
+       "name": "CNBC, 12.12. 21:28 Uhr",
+       "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+      },
+      {
+       "name": "Reuters, 07.12. 08:17 Uhr",
+       "url": "https://www.thestar.com.my/news/world/2026/12/07/vietnam039s-leader-prepares-for-eric-trump-meeting-amid-crucial-us-trade-talks"
       }
      ]
     },
     {
      "region": "USA",
-     "topic": "Regulierung",
-     "head": "Nvidia will Rechenzentrumssysteme vermieten statt verkaufen",
-     "text": "Nvidia-Chef Jensen Huang kündigte am Freitag im Umfeld einer Befragung im Geheimdienstausschuss des US-Repräsentantenhauses an, an regionale Rechenzentren gelieferte Systeme künftig selbst zu besitzen und zu vermieten, um den Schmuggel von KI-Chips nach China zu verhindern. Gegen Nvidia laufen Untersuchungen, ob über Umwege gelieferte Chips die nationale Sicherheit gefährdet haben. Das Mietmodell würde Kapital in Nvidias Bilanz binden und das Geschäft mit Großkunden verändern; die Aktie stieg am Freitag um 1,4 Prozent nach minus 5,5 Prozent am Donnerstag.",
+     "topic": "Handel",
+     "head": "Section-301-Befund gegen Mexiko",
+     "text": "Die US-Handelsbehörde stufte am Freitag Mexikos strukturelle Überkapazitäten in der Industrie als unangemessen ein und kündigte eine Gegenmaßnahme zu einem späteren Zeitpunkt an. Bisher war Mexiko von Zöllen von bis zu 40 Prozent verschont geblieben, die gegen Exporteure mit Überkapazitäten wie China, die EU, Japan und Südkorea vorgesehen sind. Mexiko verlangt für ein Zwischenabkommen Schutz vor weiteren 301-Zöllen und niedrigere Zölle auf Autos und Metalle. Für Autobauer mit Werken in Mexiko, darunter VW, BMW und Mercedes, steigt die Unsicherheit.",
      "sources": [
       {
-       "name": "dpa-AFX-Überblick via ariva, 11.12. 15:20 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-11-12-2026-15-15-uhr-12238774"
-      },
-      {
-       "name": "AP via KSAT, 11.12. 21:47 Uhr",
-       "url": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Firmenpleiten steigen weiter",
-     "text": "Laut Statistischem Bundesamt wurden in den ersten drei Quartalen 19.452 Unternehmensinsolvenzen beantragt, 7,3 Prozent mehr als im Vorjahreszeitraum; allein im September stieg die Zahl um gut 13 Prozent. Fachleute erwarten auch für 2027 keine Trendwende, unter anderem wegen der steigenden Zinsen. Die Daten wurden am Freitag veröffentlicht.",
-     "sources": [
-      {
-       "name": "dpa-AFX-Überblick via investing.com, 11.12. 17:05 Uhr",
-       "url": "https://de.investing.com/news/economy-news/uberblick-konjunktur-vom-11122026--1700-uhr-3809328"
-      }
-     ]
-    },
-    {
-     "region": "Japan",
-     "topic": "Zinsen",
-     "head": "Yen nahe 161 je Dollar, Tokio warnt erneut",
-     "text": "Japanische Regierungsvertreter warnten am Freitag vor übermäßigen Währungsbewegungen, der Yen lag bei rund 161,5 je Dollar und damit in der Zone, in der Tokio im Frühjahr interveniert hatte. Eine Intervention würde Yen-Carry-Geschäfte schlagartig verteuern und könnte die ohnehin nervösen Märkte zusätzlich treffen. Gleichzeitig brach der Nikkei am Freitag um rund 3,8 Prozent ein.",
-     "sources": [
-      {
-       "name": "CNBC, 11.12. 22:20 Uhr",
-       "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-      },
-      {
-       "name": "Euronews, 11.12. 08:18 Uhr",
-       "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai"
+       "name": "CNBC, 12.12. 09:13 Uhr",
+       "url": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html"
       }
      ]
     },
     {
      "region": "EU",
-     "topic": "Politik",
-     "head": "Frankreichs Regierung übersteht Misstrauensvoten, Inflation sinkt",
-     "text": "Die Minderheitsregierung von Premierminister Sébastien Lecornu hat am Freitag die Misstrauensanträge gegen ihren per Verfassungsartikel durchgedrückten Haushalt überstanden, nötig gewesen wären 288 Stimmen. Damit ist der Haushalt für 2027 auf dem Weg und ein neuer Schub für die Risikoaufschläge französischer Staatsanleihen vorerst abgewendet. Die harmonisierte Inflation lag im November bei 3,1 Prozent und damit 0,1 Punkte unter der ersten Schätzung.",
+     "topic": "Zinsen",
+     "head": "Wochenvorschau: Drei große Notenbanken und viele Konjunkturdaten",
+     "text": "Am Donnerstag entscheiden EZB und Bank of England, am Freitag die Bank of Japan; zuvor kommen am Montag der japanische Tankan, am Dienstag Chinas Novemberdaten und der ZEW-Index, am Mittwoch die Einkaufsmanagerindizes und US-Einzelhandelsumsätze, am Donnerstag das Ifo-Geschäftsklima. Für die EZB gilt eine Anhebung des Einlagensatzes von 2,50 Prozent als wahrscheinlich, weil die energiegetriebene Inflation hoch bleibt. Am Freitag legt die Bundesbank ihre neue Prognose für Deutschland vor.",
      "sources": [
       {
-       "name": "dpa-AFX-Überblick via investing.com, 11.12. 17:05 Uhr",
-       "url": "https://de.investing.com/news/economy-news/uberblick-konjunktur-vom-11122026--1700-uhr-3809328"
+       "name": "finanzen.ch/Dow Jones, 11.12.",
+       "url": "https://www.finanzen.ch/nachrichten/aktien/wochenvorschau-14-bis-20-dezember-51-kw-1036838136"
+      },
+      {
+       "name": "ZDFheute, Datum unklar",
+       "url": "https://www.zdfheute.de/wirtschaft/ezb-leitzins-lagarde-keine-zinserhoehung-100.html"
       }
      ]
     },
     {
      "region": "DE",
-     "topic": "Unternehmen",
-     "head": "Frankfurter Flughafen verliert Passagiere",
-     "text": "Fraport zählte im November 4,6 Millionen Fluggäste, 5,4 Prozent weniger als vor einem Jahr; im Inlandsverkehr betrug das Minus 15,2 Prozent. Als Gründe nennt der Betreiber das reduzierte Flugangebot, hohe Standortkosten und stark gestiegene Kerosinpreise. Die Zahlen wurden am Freitag veröffentlicht und zeigen, wie stark die Energiepreise des Iran-Kriegs den Luftverkehr in Deutschland bremsen.",
+     "topic": "Energie",
+     "head": "Gasspeicher so leer wie nie zu Winterbeginn",
+     "text": "Die deutschen Speicher waren am Donnerstag laut Bundesnetzagentur zu 45,6 Prozent gefüllt, nach 64,3 Prozent vor einem Jahr; das gesetzliche Ziel von 80 Prozent zum 1. November wurde mit 61 Prozent klar verfehlt. Die Versorgung gilt als stabil, hängt aber von ungestörten Importen aus Norwegen und per LNG sowie von einem nicht zu kalten Winter ab. Ein Kältewinter würde Gaspreise und damit Kosten für Industrie und Haushalte nach oben treiben.",
      "sources": [
       {
-       "name": "dpa-AFX-Überblick via ariva, 11.12. 15:20 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-11-12-2026-15-15-uhr-12238774"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Veröffentlichte Zahlen",
-   "items": [
-    {
-     "head": "Costco: Umsatz und Gewinn deutlich höher, aber mit Einmaleffekten",
-     "text": "Costco meldete am Donnerstagabend deutscher Zeit, also nach der letzten Ausgabe, für das erste Geschäftsquartal bis 22. November einen Nettoumsatz von 74,36 Milliarden Dollar, 12,7 Prozent mehr als im Vorjahr. Der Gewinn stieg auf 2,51 Milliarden Dollar oder 5,66 Dollar je Aktie nach 4,50 Dollar, darin stecken aber Steuervorteile und Erstattungen von US-Zöllen; bereinigt wuchs der Gewinn je Aktie laut Analysten nur um rund 14 Prozent. Die vergleichbaren Umsätze legten um 11 Prozent zu, ohne Benzin- und Währungseffekte um 7,7 Prozent; damit lag Costco über den Markterwartungen von rund 4,90 Dollar je Aktie. Einen Zahlenausblick gibt Costco nicht.",
-     "sources": [
-      {
-       "name": "Costco, Pressemitteilung 10.12.",
-       "url": "https://s201.q4cdn.com/287523651/files/doc_news/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results-2026.pdf"
+       "name": "ZDFheute, 12.12. 17:17 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/gasversorgung-energiesicherheit-deutschland-pipelines-russland-100.html"
       },
       {
-       "name": "stockanalysis.com, Datum unklar",
-       "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
+       "name": "dpa-AFX via onvista, 11.12. 17:00 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-11-dpa-afx-ueberblick-konjunktur-vom-11-12-2026-17-00-uhr-0-10-26590917"
       }
      ]
     },
     {
-     "head": "RH: Verlust statt Gewinn, Aktie bricht um 22,6 Prozent ein",
-     "text": "Der Möbelhändler RH steigerte den Umsatz im dritten Quartal nur um 2,9 Prozent auf 909 Millionen Dollar und verfehlte damit die eigene Prognose. Unter dem Strich stand ein Verlust von 7,8 Millionen Dollar nach 36,3 Millionen Gewinn im Vorjahr, bereinigt minus 16 Cent je Aktie nach plus 1,71 Dollar. Für das Gesamtjahr erwartet RH nur noch 2,7 bis 3,2 Prozent Umsatzwachstum, Chef Gary Friedman macht die steigenden Hypothekenzinsen verantwortlich. Die Aktie fiel am Freitag um 22,6 Prozent, ein Warnsignal für alle hausnahen Konsumbranchen.",
+     "region": "Welt",
+     "topic": "Energie",
+     "head": "IEA: Ölüberschuss 2027 deutlich kleiner",
+     "text": "Die Internationale Energieagentur senkte am Freitag ihre Schätzung für den Überschuss 2027 von 3,8 auf 2,5 Millionen Barrel pro Tag. Das weltweite Angebot fiel im November um 2,3 Millionen Barrel pro Tag, weil Angriffe auf Energieanlagen im Nahen Osten und in Russland zunahmen; die Lager aufzufüllen könnte bis 2028 dauern. Der Ölpreisrutsch vom Freitag steht damit auf wackligem Fundament.",
      "sources": [
       {
-       "name": "RH, SEC-Mitteilung, 11.12.",
-       "url": "https://www.sec.gov/Archives/edgar/data/0001528849/000110465926136370/rh-ex99d2.htm"
+       "name": "Euronews, 11.12.",
+       "url": "https://euronews.com/2026/12/11/global-oil-demand-to-stay-well-below-2025-levels-in-2027-iea-says"
       },
       {
-       "name": "AP via KSAT, 11.12. 21:47 Uhr",
-       "url": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+       "name": "IEA, 11.12.",
+       "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Konflikt",
+     "head": "Iran gehen die Öleinnahmen aus",
+     "text": "Wegen der seit Juli wieder verhängten US-Seeblockade kann Iran praktisch kein Öl mehr exportieren; Experten erwarten, dass die Einnahmen bis Ende Dezember versiegen. Seit Oktober hat Iran laut IMO mindestens 66 Handelsschiffe angegriffen. Rystad warnt, dass eine erneute Eskalation wie im Sommer den für 2027 erwarteten Ölüberschuss zunichtemachen würde.",
+     "sources": [
+      {
+       "name": "CNBC, 11.12. 19:52 Uhr, aktualisiert 21:23 Uhr",
+       "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
       }
      ]
     }
@@ -397,15 +334,12 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 12.12.2026, 06:54 Uhr. Kurse: Schluss vom 11.12.2026.",
-  "MSCI World: kein belastbarer Schlussstand gefunden.",
-  "Nasdaq 100: finanzen.ch rechnet mit falschem Vortagesschluss (+0,05 %); Nasdaq.com und mehrere Berichte nennen +1,28 %. Nasdaq.com war bei der Prüfung selbst nicht abrufbar, der Wert stammt aus Suchergebnissen.",
-  "Euro Stoxx 50: finanzen.ch nennt abweichend −2,17 bis −2,32 %, hier gilt der dpa-AFX-Schluss von −0,74 %.",
-  "Shanghai stammt aus Longbridge, außerhalb der Standardliste; Euronews bestätigt ein Minus von rund 0,7 %.",
-  "Kospi-Gewinner und -Verlierer sowie Movers für Shanghai und MSCI World: keine belastbare Liste gefunden.",
-  "Mehrere Kursgründe bei Gewinnern und Verlierern nicht seriös belegt und daher weggelassen.",
-  "Goolsbee-Zitat nur über CNBC-Liveblog belegt; UniCredit-Meldung nur aus einer Quelle (Reuters).",
-  "Frankreich: Die Zahl der Misstrauensvoten am Freitag ist in den dpa-AFX-Meldungen uneinheitlich (eine oder zwei Abstimmungen).",
-  "Diese Ausgabe ersetzt eine kürzere Fassung, die heute um 06:50 Uhr erschienen war."
+  "Stand der Ausgabe: 13.12.2026, 06:54 Uhr. Kurse: Schluss vom 11.12.2026.",
+  "Sonntagsausgabe: Seit Freitag kein Börsenhandel, die Kurse und Gewinner/Verlierer sind dieselben wie in der Samstagsausgabe.",
+  "Wenig Neues am Wochenende; die Ausgabe ist daher kürzer. Keine relevanten Quartalszahlen seit der letzten Ausgabe, die Rubrik entfällt.",
+  "MSCI World: kein belastbarer Schlussstand gefunden. Shanghai-Wert aus Longbridge, außerhalb der Standardliste.",
+  "Mexiko-Meldung und Iran-Meldung nur aus einer Quelle (CNBC) belegt.",
+  "EZB-Erwartung für Donnerstag nicht über dpa-AFX oder Reuters aktuell gegengeprüft; der ZDFheute-Artikel ist älter und ohne klares Datum.",
+  "Gemeldete Tankertreffer in der Straße von Hormus vom Freitag/Samstag nur über Quellen außerhalb der Standardliste gefunden und daher weggelassen."
  ]
 }
