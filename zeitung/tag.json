@@ -1,408 +1,377 @@
 {
  "kind": "tag",
- "dateLabel": "Dienstag, 15. Dezember 2026",
- "updatedAt": "2026-12-15T05:54:06Z",
+ "dateLabel": "Mittwoch, 16. Dezember 2026",
+ "updatedAt": "2026-12-16T05:55:32Z",
  "top": [
   {
-   "head": "Asiens Börsen brechen am Dienstag ein:",
-   "text": "Der Kospi fällt um 4,3 Prozent unter 5.000 Punkte, Taiwan verliert 2,5 Prozent, der Nikkei 1,1 Prozent. Auslöser sind der Rückschlag an der Wall Street vom Montag, neue Zweifel an der Finanzierung des KI-Ausbaus und die Erwartung weiterer Zinserhöhungen der Fed."
+   "head": "Wall Street gibt Jahresplus beim Dow ab:",
+   "text": "Die US-Erzeugerpreise ohne Energie und Nahrung stiegen im November um 0,4 statt der erwarteten 0,2 Prozent. Das nährt am Dienstag die Furcht vor mehreren Fed-Zinserhöhungen 2027; der Dow verlor 786 Punkte oder 1,6 Prozent, der S&P 500 1,3 Prozent."
   },
   {
-   "head": "Zinswoche in Europa:",
-   "text": "Für Donnerstag erwarten laut Reuters-Umfrage alle befragten Ökonomen, dass die EZB den Einlagensatz von 2,50 auf 2,75 Prozent anhebt, getrieben vom Energiepreisschock durch den Golfkonflikt. Am selben Tag entscheidet die Bank of England; die Fed hatte bereits in der Vorwoche erhöht."
+   "head": "Nvidia rutscht auf Jahrestief:",
+   "text": "Die Aktie fiel am Dienstag um 3,6 Prozent auf 119,22 Dollar, den tiefsten Stand seit Mai 2025. In der Nacht berichtete CNBC, Huang habe dem Geheimdienstausschuss des Repräsentantenhauses weitere Affären mit Ausländerinnen eingeräumt; zudem ermittelt New Yorks Generalstaatsanwältin."
   },
   {
-   "head": "Oracle wächst stark, verbrennt aber Geld:",
-   "text": "Der Umsatz stieg im Quartal um 38 Prozent auf 22,1 Milliarden Dollar, doch der freie Cashflow lag wegen 31 Milliarden Dollar Investitionen bei minus 24,4 Milliarden. Die Zahlen vom Montagabend gelten als Test, ob sich der KI-Ausbau finanzieren lässt."
+   "head": "ZEW-Erwartungen brechen ein:",
+   "text": "Der Index für Deutschland fiel am Dienstag von 35,6 auf 24,0 Punkte, stärker als erwartet. Der Dax schloss 0,85 Prozent tiefer bei 25.141 Punkten, nahe der 200-Tage-Linie; am Donnerstag dürfte die EZB den Einlagensatz auf 2,75 Prozent anheben."
   },
   {
-   "head": "Chinas Wirtschaft schwächelt weiter:",
-   "text": "Die am Dienstag veröffentlichten Novemberdaten verfehlen alle Prognosen: Einzelhandel nur plus 0,5 Prozent, Industrieproduktion plus 4,6 Prozent, Anlageinvestitionen minus 8,9 Prozent und Immobilieninvestitionen minus 22,1 Prozent seit Jahresbeginn."
+   "head": "Öl trotz Hormus auf Viermonatstief:",
+   "text": "Brent schloss am Dienstag nach rund 2 Prozent Minus bei gut 83 Dollar, belastet von Überangebotssorgen und starkem Dollar. Am Mittwochmorgen erholt sich der Preis leicht, obwohl Iran weitere Minentreffer bei Tankern meldet."
   },
   {
-   "head": "Hormus bleibt Risiko für den Ölpreis:",
-   "text": "Iran behauptet, seit Sonntag seien acht Tanker auf Minen gelaufen, das US-Zentralkommando nennt das falsch. Brent hielt sich am Dienstagmorgen bei knapp 85 Dollar, nachdem der Preis am Freitag um rund 6 Prozent gefallen war."
+   "head": "HSBC verliert 8,5 Milliarden Dollar Eigenkapital:",
+   "text": "Die Bank stellt die Bilanzierung ihrer Beteiligung an der chinesischen Bank of Communications zum 1. Januar auf Marktwerte um, teilte sie am Mittwoch mit. Kapitalquote und Ausschüttungen sollen weitgehend unberührt bleiben."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.358,32",
-    "change": "+0,17 %",
-    "note": "14.12., Xetra-Schluss",
-    "srcName": "dpa-AFX via ariva, 14.12. 18:16 Uhr",
-    "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903",
+    "value": "25.141,77",
+    "change": "−0,85 %",
+    "note": "15.12., Xetra-Schluss",
+    "srcName": "dpa-AFX via finanzen.net, 15.12. 18:35 Uhr",
+    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-16119206",
     "movers": {
-     "note": "Xetra-Schluss 14.12.",
-     "srcName": "aktiencheck.de, 14.12.; Gründe teils dpa-AFX",
-     "url": "https://aktiencheck.de/artikel/dax-check-am-abend-bayer-vw-und-bmw-treiben-den-dax-ueber-25358-punkte-mtu",
+     "note": "Xetra-Schluss 15.12.",
+     "srcName": "finanzen.net, 15.12. 17:57 Uhr; Gründe dpa-AFX",
+     "url": "https://www.finanzen.net/nachricht/aktien/verluste-in-frankfurt-dax-beendet-die-dienstagssitzung-mit-verlusten-16119129",
      "up": [
       {
-       "name": "Bayer",
-       "change": "+4,84 %",
-       "why": "Der Gerinnungshemmer Milvexian von Bristol Myers Squibb und J&J ist in Phase 3 gescheitert, ein Konkurrent für Bayers Asundexian fällt weg."
-      },
-      {
-       "name": "Volkswagen Vz.",
-       "change": "+3,14 %",
-       "why": "Barclays gibt die negative Haltung zu Europas Autobranche auf und führt VW als Favoriten."
+       "name": "Rheinmetall",
+       "change": "+4,11 %",
+       "why": "Morgan Stanley bleibt für die Rüstungsnachfrage bis Mitte der 2030er Jahre optimistisch."
       },
       {
        "name": "BMW",
-       "change": "+2,68 %",
-       "why": "Barclays stuft auf Overweight hoch."
+       "change": "+1,93 %"
       },
       {
-       "name": "Commerzbank",
-       "change": "+2,52 %"
+       "name": "Bayer",
+       "change": "+0,97 %"
       },
       {
-       "name": "Hochtief",
-       "change": "+1,91 %"
+       "name": "Volkswagen Vz.",
+       "change": "+0,30 %"
+      },
+      {
+       "name": "BASF",
+       "change": "+0,26 %"
       }
      ],
      "down": [
       {
-       "name": "MTU Aero Engines",
-       "change": "−4,16 %",
-       "why": "Laut Financial Times wurde MTU wegen des Triebwerksgeschäfts von Melrose angesprochen; Anleger fürchten einen teuren Zukauf."
-      },
-      {
        "name": "Heidelberg Materials",
-       "change": "−2,93 %"
+       "change": "−7,12 %",
+       "why": "Im Pre-Close-Call mit Analysten klang der Konzern unerwartet vorsichtig."
       },
       {
        "name": "Zalando",
-       "change": "−2,23 %"
+       "change": "−3,95 %"
+      },
+      {
+       "name": "Deutsche Bank",
+       "change": "−3,46 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.088,80",
-    "change": "+0,22 %",
-    "note": "14.12., Schluss",
-    "srcName": "finanzen.ch, 14.12.",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/stoxx-handel-euro-stoxx-50-schliesst-im-plus-1036841070",
+    "value": "6.008,30",
+    "change": "−1,10 %",
+    "note": "15.12., Schluss",
+    "srcName": "dpa-AFX via finanzen.net, 15.12. 18:15 Uhr",
+    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-16119181",
     "movers": {
-     "note": "Schluss 14.12.",
-     "srcName": "finanzen.ch",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/stoxx-handel-euro-stoxx-50-schliesst-im-plus-1036841070",
+     "note": "Schluss 15.12.",
+     "srcName": "finanzen.net, 15.12.; Grund dpa-AFX",
+     "url": "https://www.finanzen.net/index/euro_stoxx_50",
      "up": [
       {
-       "name": "Bayer",
-       "change": "+4,84 %",
-       "why": "Studienschlappe des Konkurrenzmittels Milvexian von Bristol Myers Squibb."
+       "name": "Rheinmetall",
+       "change": "+4,11 %",
+       "why": "Optimistischer Branchenausblick von Morgan Stanley für Rüstung."
       },
       {
        "name": "BMW",
-       "change": "+2,68 %",
-       "why": "Hochstufung durch Barclays."
+       "change": "+1,93 %"
       },
       {
-       "name": "Intesa Sanpaolo",
-       "change": "+2,19 %"
+       "name": "Bayer",
+       "change": "+0,97 %"
       },
       {
-       "name": "Mercedes-Benz",
-       "change": "+1,81 %",
-       "why": "Autowerte nach dem positiveren Branchenausblick von Barclays gefragt."
+       "name": "Sanofi",
+       "change": "+0,49 %"
       },
       {
-       "name": "Siemens Energy",
-       "change": "+1,46 %"
+       "name": "BASF",
+       "change": "+0,26 %"
       }
      ],
      "down": [
       {
-       "name": "DHL Group",
-       "change": "−1,62 %"
+       "name": "Deutsche Bank",
+       "change": "−3,46 %"
       },
       {
-       "name": "Rheinmetall",
-       "change": "−1,18 %"
+       "name": "adidas",
+       "change": "−3,12 %"
       },
       {
-       "name": "Eni",
-       "change": "−1,18 %"
+       "name": "Siemens",
+       "change": "−3,06 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "25.951,63",
-    "change": "−1,37 %",
-    "note": "14.12., Schluss",
-    "srcName": "dpa-AFX via ariva, 14.12. 22:30 Uhr",
-    "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-schwacher-wochenauftakt-12241114",
+    "value": "25.728,48",
+    "change": "−0,86 %",
+    "note": "15.12., Schluss",
+    "srcName": "finanzen.net, 15.12.",
+    "url": "https://www.finanzen.net/index/nasdaq_100",
     "movers": {
-     "note": "Schluss 14.12.",
-     "srcName": "aktiencheck.de (Kurse), Gründe: Motley Fool, CNBC",
-     "url": "https://aktiencheck.de/nasdaq-100-gewinner-verlierer-des-tages",
+     "note": "Schluss 15.12.",
+     "srcName": "finanzen.net, 15.12.",
+     "url": "https://www.finanzen.net/index/nasdaq_100",
      "up": [
       {
        "name": "Datadog",
-       "change": "+6,44 %",
-       "why": "Anleger kehrten in ausgewählte wachstumsstarke Softwarewerte zurück."
+       "change": "+6,27 %"
+      },
+      {
+       "name": "CoreWeave",
+       "change": "+4,27 %"
+      },
+      {
+       "name": "Arm Holdings",
+       "change": "+2,99 %"
       },
       {
        "name": "Constellation Energy",
-       "change": "+4,32 %"
+       "change": "+2,79 %"
       },
       {
-       "name": "Synopsys",
-       "change": "+4,26 %"
-      },
-      {
-       "name": "Tesla",
-       "change": "+3,84 %",
-       "why": "Berichte über erweiterte Funktionen des Fahrassistenten FSD in China."
-      },
-      {
-       "name": "Western Digital",
-       "change": "+3,77 %"
+       "name": "Shopify",
+       "change": "+2,61 %"
       }
      ],
      "down": [
       {
-       "name": "Meta",
-       "change": "−4,1 %",
-       "why": "Google hat seinen Gemini-Agenten für Verbraucheraufgaben umgebaut, ein direkter Konkurrent zu Metas Agenten."
+       "name": "O'Reilly Automotive",
+       "change": "−4,60 %"
       },
       {
-       "name": "Nvidia",
-       "change": "−3,1 %",
-       "why": "Tiefster Schluss seit Mai 2025; StoneX senkt das Kursziel von 270 auf 200 Dollar."
+       "name": "Sandisk",
+       "change": "−4,58 %"
+      },
+      {
+       "name": "Thomson Reuters",
+       "change": "−4,28 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.510,94",
-    "change": "−0,85 %",
-    "note": "14.12., Schluss; Veränderung berechnet zum Schluss vom 11.12. (4.549,58 laut boerse.de)",
-    "srcName": "finanzen.at, 14.12.",
-    "url": "https://www.finanzen.at/index/historisch/msci-world"
+    "value": "4.458,12",
+    "change": "−1,17 %",
+    "note": "15.12., Schluss (USD)",
+    "srcName": "finanzen.net, 15.12.",
+    "url": "https://www.finanzen.net/index/msci-world"
    },
    {
     "name": "Shanghai",
-    "value": "3.632,59",
-    "change": "+0,10 %",
-    "note": "14.12., Schluss",
-    "srcName": "The Morning Voice, 14.12.",
-    "url": "https://tmv.in/article/asian-shares-rally-as-wall-street-stabilises-nikkei-and-kospi-lead-gains"
+    "value": "3.627,56",
+    "change": "−0,14 %",
+    "note": "15.12., Schluss",
+    "srcName": "finanzen.net, 15.12.",
+    "url": "https://www.finanzen.net/index/shanghai_composite"
    },
    {
-    "name": "Stärkste Bewegung: Nikkei 225",
-    "value": "58.683,56",
-    "change": "+1,94 %",
-    "note": "14.12., Schluss",
-    "srcName": "CNBC-Kurstabelle, 14.12.",
-    "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    "name": "Stärkste Bewegung: Kospi",
+    "value": "5.010,04",
+    "change": "−2,36 %",
+    "note": "15.12., Schluss",
+    "srcName": "Korea JoongAng Daily, 15.12.",
+    "url": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-investors-hesitate-over-ai-momentum-fed-rate-policy/13024330"
    }
   ],
-  "comment": "Die Wall Street drehte am Montag nach frühen Gewinnen ins Minus, weil Zweifel an der Finanzierung des KI-Ausbaus und erwartete weitere Fed-Zinserhöhungen Chip- und Bankwerte drückten; der Chipindex verlor gut 3 Prozent. Der Dax hielt sich dank Bayer und Autowerten knapp im Plus, am Dienstagmorgen fallen Asiens Börsen deutlich."
+  "comment": "Heißere US-Erzeugerpreise schürten am Dienstag die Sorge vor weiteren Fed-Zinserhöhungen, dazu zog Nvidia mit einem neuen Jahrestief Chip- und Techwerte nach unten. In Europa belasteten die schwachen ZEW-Erwartungen und die Vorsicht vor der EZB-Sitzung am Donnerstag."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "Welt",
-     "topic": "Konflikt",
-     "head": "Hormus: Iran meldet Minentreffer, USA dementieren",
-     "text": "Irans Revolutionsgarden behaupteten am Sonntag, fünf Tanker seien in der Straße von Hormus auf Minen gelaufen; am Montag meldete Irans Marine drei weitere. Das US-Zentralkommando weist das zurück, die Haupttransitrouten seien minenfrei. Seit Oktober wurden laut IMO mindestens 66 Schiffe getroffen. Für den Ölpreis bleibt das ein Aufwärtsrisiko, zumal Analysten erwarten, dass Iran wegen der US-Seeblockade bald ohne Öleinnahmen dasteht und eskaliert.",
+     "region": "USA",
+     "topic": "Unternehmen",
+     "head": "Nvidia: Neue Affären, neue Ermittlungen, neues Tief",
+     "text": "Jensen Huang hat laut CNBC am vergangenen Donnerstag in einer nichtöffentlichen Anhörung weitere Affären mit Ausländerinnen eingeräumt, darunter eine Slowenin; bei seiner Aussage am 1. Dezember hatte er das noch verneint. Laut Wall Street Journal und Reuters untersucht New Yorks Generalstaatsanwältin, was Board und Führung über die Affären und die Geschäfte mit Megaspeed wussten, die des Chipschmuggels nach China verdächtigt wird. Die Aktie fiel am Dienstag um 3,6 Prozent und liegt seit Jahresbeginn rund 36 Prozent im Minus; die Untersuchungen im Kongress dürften bis 2027 laufen.",
      "sources": [
       {
-       "name": "CNBC, 13.12.",
-       "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+       "name": "CNBC, 16.12. 05:13 Uhr",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
       },
       {
-       "name": "Al Arabiya, 14.12.",
-       "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
-      }
-     ]
-    },
-    {
-     "region": "China",
-     "topic": "Konjunktur",
-     "head": "Chinas Novemberdaten: Investitionen so schwach wie seit 2020 nicht",
-     "text": "Die Anlageinvestitionen sanken von Januar bis November um 8,9 Prozent, der stärkste Rückgang seit April 2020; die Immobilieninvestitionen brachen um 22,1 Prozent ein. Der Einzelhandel wuchs am Dienstag gemeldet nur um 0,5 Prozent, Autoverkäufe fielen um 20,5 Prozent. Für deutsche Exporteure und Autobauer bleibt China damit ein schwacher Absatzmarkt.",
-     "sources": [
-      {
-       "name": "CNBC, 15.12.",
-       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-      },
-      {
-       "name": "FXStreet, 15.12. 03:06 Uhr",
-       "url": "https://www.fxstreet.com/news/chinas-retail-sales-rise-05-in-november-industrial-production-up-46-202612150206"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Ifo senkt Prognose, Ministerium sieht nur verhaltene Erholung",
-     "text": "Das Ifo-Institut erwartet am Montag nur noch 1,2 Prozent Wachstum für dieses Jahr, 0,2 Punkte weniger als im Herbst; für die beiden Folgejahre senkte es auf 1,1 und 0,7 Prozent. Zugleich sollen die Aussichten für die Inflation schlechter sein. Das Wirtschaftsministerium spricht im Monatsbericht von einem verhaltenen Erholungspfad, Produktion und Aufträge waren im Oktober schwächer als im September.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 14.12. 17:07 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-14-12-2026-17-00-uhr-12240817"
-      },
-      {
-       "name": "ZDFheute, 14.12.",
-       "url": "https://www.zdfheute.de/wirtschaft/konjunktur-inflation-prognose-ifo-institut-100.html"
+       "name": "Reuters, 16.12.",
+       "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/"
       }
      ]
     },
     {
      "region": "USA",
-     "topic": "Unternehmen",
-     "head": "Anthropic: Haltefrist für 300 Millionen Aktien läuft heute aus",
-     "text": "Ab Dienstag dürfen Altaktionäre erstmals seit dem Börsengang im November mehr als 300 Millionen Anthropic-Aktien verkaufen. Am Montag schloss die Aktie nach anfänglichen Verlusten dank Kaufempfehlungen großer Banken 1,8 Prozent höher. Am 21. Dezember soll Anthropic in den Nasdaq 100 aufgenommen werden, was Indexfonds zu Käufen zwingt.",
+     "topic": "Zinsen",
+     "head": "US-Erzeugerpreise: Kernrate höher als erwartet",
+     "text": "Die Erzeugerpreise fielen im November laut Arbeitsministerium um 0,1 Prozent, die Jahresrate sank von 6,3 auf 5,7 Prozent; über 80 Prozent der Entspannung kamen vom Benzin. Ohne Energie und Nahrung stiegen die Preise aber um 0,4 Prozent, doppelt so stark wie erwartet. New-York-Fed-Chef Williams hält weitere Straffungen 2027 für wahrscheinlich, Anleger fürchten, dass die Fed die Wirtschaft abwürgt.",
      "sources": [
       {
-       "name": "dpa-AFX via ariva, 14.12. 22:30 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-schwacher-wochenauftakt-12241114"
+       "name": "CNBC, 15.12. 14:30 Uhr",
+       "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
       },
       {
-       "name": "CNBC, 15.12. 06:18 Uhr",
+       "name": "CNBC, 15.12. 22:21 Uhr",
        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
       }
      ]
     },
     {
-     "region": "USA",
-     "topic": "Unternehmen",
-     "head": "Bristol Myers scheitert mit Schlaganfallmittel, Bayer profitiert",
-     "text": "Der gemeinsam mit Johnson & Johnson entwickelte Gerinnungshemmer Milvexian verfehlte am Montag in Phase 3 das Hauptziel. Die BMS-Aktie fiel um 8,4 Prozent. Bayer stieg um 4,8 Prozent, weil damit ein direkter Konkurrent für das eigene Mittel Asundexian wegfällt.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 14.12. 22:30 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-schwacher-wochenauftakt-12241114"
-      },
-      {
-       "name": "CNBC, 14.12.",
-       "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html"
-      }
-     ]
-    },
-    {
      "region": "DE",
-     "topic": "Unternehmen",
-     "head": "Puma rutscht nach Gewinnwarnung unter 20 Euro",
-     "text": "Puma hatte am Freitagabend mitgeteilt, dass ein nordamerikanischer Lizenzpartner nicht zahlen kann; eine Wertberichtigung von rund 30 Millionen Euro drückt den operativen Verlust 2026 unter die bisherige Spanne von minus 80 bis minus 130 Millionen Euro. Am Montag verlor die Aktie 14,5 Prozent. Die Sanierung des Sportartikelherstellers zieht sich damit weiter hin.",
+     "topic": "Konjunktur",
+     "head": "ZEW: Finanzexperten so pessimistisch wie seit Juni nicht",
+     "text": "Die ZEW-Konjunkturerwartungen fielen am Dienstag auf 24,0 Punkte, vor dem Iran-Krieg im Februar lagen sie noch bei gut 58. Die Lagebewertung sank auf minus 38,1 Punkte. Verzögerte Reformen und schwache Daten drücken die Stimmung; der Dax-Jahresgewinn ist auf 2,7 Prozent geschrumpft, der MDax liegt im Jahresminus. Am Donnerstag erwarten alle von Reuters befragten Ökonomen eine EZB-Zinserhöhung auf 2,75 Prozent, entscheidend wird der Ausblick auf 2027.",
      "sources": [
       {
-       "name": "dpa-AFX via ariva, 14.12. 18:16 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
+       "name": "dpa-AFX via finanzen.net, 15.12. 18:35 Uhr",
+       "url": "https://www.finanzen.net/nachricht/aktien/korrektur-aktien-frankfurt-verluste-zew-konjunkturerwartungen-eingetruebt-16119205"
       },
       {
-       "name": "boerse-global.de, 12.12.",
-       "url": "https://www.boerse-global.de/puma-aktie-rutscht-um-7-ab/850262"
-      }
-     ]
-    },
-    {
-     "region": "USA",
-     "topic": "Unternehmen",
-     "head": "Boeing: Triebwerkslösung für 777X fällt durch",
-     "text": "Eine Neukonstruktion von GE Aerospace für das GE9X-Triebwerk erfüllt laut Jefferies die nötigen Standards nicht, wie am Montag bekannt wurde. Das droht die Zulassung der 777-9 weiter zu verzögern, die ohnehin Jahre hinter dem Plan liegt. Boeing fiel um 5,4 Prozent, GE Aerospace um 2,2 Prozent.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 14.12. 22:30 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-schwacher-wochenauftakt-12241114"
-      },
-      {
-       "name": "CNBC, 14.12.",
-       "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html"
-      }
-     ]
-    },
-    {
-     "region": "USA",
-     "topic": "Unternehmen",
-     "head": "Stellantis legt neun Werke in Nordamerika still",
-     "text": "Stellantis will am Montag angekündigt neun nordamerikanische Werke für ein bis acht Wochen ruhen lassen, um Lagerbestände und Kosten zu senken. Die Aktie fiel um rund 7 Prozent und hat 2026 bereits 72 Prozent verloren. Das zeigt, wie schwach die Nachfrage in einem der wichtigsten Märkte des Konzerns ist.",
-     "sources": [
-      {
-       "name": "CNBC, 14.12.",
-       "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Politik",
-     "head": "Frankreichs Regierung übersteht Misstrauensvoten zum Sparhaushalt",
-     "text": "Die Minderheitsregierung von Premier Lecornu überstand am Montag vier Misstrauensanträge gegen ihren Sparhaushalt für 2027, weil die Rechtsnationalen nicht mit der Linken stimmten. Damit kann der Haushalt vorerst kommen, ein Risiko für französische Staatsanleihen und den Euro ist entschärft.",
-     "sources": [
-      {
-       "name": "dpa-AFX via ariva, 14.12. 17:07 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-14-12-2026-17-00-uhr-12240817"
+       "name": "Morningstar, Datum unklar",
+       "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17"
       }
      ]
     },
     {
      "region": "Welt",
      "topic": "Energie",
-     "head": "BP verkauft Nordsee-Felder für bis zu 3,6 Milliarden Dollar",
-     "text": "BP gibt die Anlagen ETAP, Glen Lyon, Clair und Clair Ridge an Serica Energy ab, wie am Montag bekannt wurde. Der Konzern setzt damit seinen Verkaufskurs fort, um Schulden zu senken; am Dienstag folgt ein Strategie-Update.",
+     "head": "Ölpreis: Viermonatstief trotz Minenmeldungen aus Hormus",
+     "text": "Brent und WTI fielen am Dienstag um rund 2 Prozent auf Viermonatstiefs, gedrückt von einem starken Dollar und der Erwartung eines globalen Überangebots. Am Mittwochmorgen stieg Brent leicht auf 83,58 Dollar, weil die US-Rohöllager laut API überraschend um 1,4 Millionen Barrel sanken. Irans Revolutionsgarden meldeten am Dienstag zwei weitere Tanker, die in der Straße von Hormus auf Minen gelaufen seien; der Ölpreis reagiert darauf kaum noch. Für Inflation und Zentralbanken ist der niedrigere Ölpreis eine Entlastung.",
      "sources": [
       {
-       "name": "dpa-AFX via finanzen.net, 14.12. 15:15 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/dpa-afx-ueberblick-unternehmen-vom-14-12-2026-15-15-uhr-16116691"
+       "name": "Reuters via Investing.com, 16.12. 02:34 Uhr",
+       "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737"
+      },
+      {
+       "name": "Reuters via US News, 14.12.",
+       "url": "https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
       }
      ]
     },
     {
      "region": "Welt",
      "topic": "Unternehmen",
-     "head": "AstraZeneca vor Übernahme von Rhythm Pharmaceuticals",
-     "text": "Laut Financial Times steht AstraZeneca kurz vor dem Kauf des US-Spezialisten für Abnehmmittel und seltene Erkrankungen, berichtet am Montag. Damit drängt ein weiterer Pharmariese in den Markt für Adipositas-Medikamente. Rhythm schloss nach anfänglichen Gewinnen 1,3 Prozent tiefer.",
+     "head": "HSBC schreibt 8,5 Milliarden Dollar auf China-Beteiligung ab",
+     "text": "HSBC bilanziert ihre Beteiligung an der Bank of Communications ab 1. Januar zum Marktwert statt über quartalsweise Werthaltigkeitstests, teilte die Bank am Mittwoch mit. Das senkt das Eigenkapital um rund 8,5 Milliarden Dollar, laut HSBC ohne nennenswerte Folgen für Kapitalquote und Ausschüttungen. Kennzahlen wie Buchwert je Aktie und Eigenkapitalrendite verschieben sich dadurch.",
      "sources": [
       {
-       "name": "dpa-AFX via ariva, 14.12. 22:30 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-schwacher-wochenauftakt-12241114"
+       "name": "Reuters via MarketScreener, 16.12.",
+       "url": "https://www.marketscreener.com/news/hsbc-to-write-down-8-5-billion-in-equity-from-change-in-bocom-accounting-ce7850dfdc81f327"
       }
      ]
     },
     {
-     "region": "Indien",
+     "region": "EU",
      "topic": "Regulierung",
-     "head": "VW unterliegt in Indien im Streit um 1,12 Milliarden Euro Steuern",
-     "text": "Das Obergericht in Mumbai wies am Montag den Antrag von Skoda Auto Volkswagen India gegen eine Steuernachforderung von rund 1,12 Milliarden Euro zurück. Für VW droht damit eine hohe Belastung in einem Markt, in dem der Konzern wachsen will.",
+     "head": "Tesla-Fahrassistent vor EU-weiter Zulassung",
+     "text": "Ein Expertenausschuss der EU-Staaten hat am Dienstag die EU-Typgenehmigung für Teslas Fahrassistenzsystem gebilligt, es fehlt noch der Durchführungsbeschluss der Kommission. Tesla will die Software danach sofort freischalten, auch in Deutschland. Das System bleibt eine Assistenz, der Fahrer haftet. Kritiker bemängeln, dass Tesla anders als Waymo oder Zoox nur auf Kameras setzt.",
      "sources": [
       {
-       "name": "dpa-AFX via onvista, 14.12. 15:15 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-14-dpa-afx-ueberblick-unternehmen-vom-14-12-2026-15-15-uhr-0-10-26591920"
+       "name": "ZDFheute, 15.12. 14:10 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/tesla-fahrassistenzsystem-eu-staaten-zulassung-100.html"
       }
      ]
-    }
-   ]
-  },
-  {
-   "name": "Veröffentlichte Zahlen",
-   "items": [
+    },
     {
-     "head": "Oracle: Starkes Wachstum, aber tief negativer Cashflow",
-     "text": "Im zweiten Geschäftsquartal bis Ende November stieg der Umsatz um 38 Prozent auf 22,1 Milliarden Dollar, erwartet waren 21,3 Milliarden; das Cloud-Infrastrukturgeschäft wuchs um 146 Prozent auf 10,0 Milliarden. Der bereinigte Gewinn je Aktie lag bei 2,04 Dollar statt erwarteter 1,89. Wegen 31 Milliarden Dollar Investitionen im Quartal war der freie Cashflow mit minus 24,4 Milliarden tief negativ; Oracle hält an 90 bis 95 Milliarden Dollar Investitionen im Geschäftsjahr fest, hebt die Gewinnprognose auf mindestens 8,10 Dollar je Aktie und hat 20 Milliarden Dollar über Aktien und Anleihen aufgenommen. Die Aktie stieg nachbörslich um rund 3 Prozent, liegt aber seit Jahresbeginn fast 50 Prozent im Minus.",
+     "region": "USA",
+     "topic": "Unternehmen",
+     "head": "Pfizer erwartet 2027 weniger Umsatz und Gewinn",
+     "text": "Pfizer rechnet für 2027 mit 58 bis 61 Milliarden Dollar Umsatz und 2,70 bis 2,90 Dollar bereinigtem Gewinn je Aktie, Analysten hatten 2,95 Dollar erwartet. Grund sind Patentabläufe, die rund 5 Milliarden Dollar Umsatz kosten; 2028 soll der Effekt mit 7,5 Milliarden noch größer werden. Die Aktie fiel am Dienstag um rund 4 Prozent.",
      "sources": [
       {
-       "name": "Oracle Pressemitteilung, 14.12.",
-       "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+       "name": "CNBC, 15.12. 13:13 Uhr",
+       "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Politik",
+     "head": "EU-Außenminister billigen 22. Sanktionspaket gegen Russland",
+     "text": "Die Außenminister gaben am Montag politisch grünes Licht, formell beschlossen werden soll das Paket am Donnerstag. Es zielt auf Banken, Krypto- und Zahlungsdienstleister sowie die Rüstungsindustrie und verlängert die Laufzeit der Wirtschaftssanktionen von sechs Monaten auf drei Jahre. Für Unternehmen und Banken heißt das: Die Beschränkungen gelten deutlich länger und sind schwerer wieder aufzuheben.",
+     "sources": [
+      {
+       "name": "Agence Europe, 15.12.",
+       "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
       },
       {
-       "name": "CNBC, 14.12.",
-       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+       "name": "Reuters via WHBL, 14.12.",
+       "url": "https://whbl.com/2026/12/14/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink/"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Energie",
+     "head": "BP verspricht Rückkäufe und kräftige Kostensenkung",
+     "text": "BP will die Kosten bis 2030 um rund 30 Prozent auf etwa 16 Milliarden Dollar senken und den Gewinn je Aktie bis dahin jährlich um mehr als 10 Prozent steigern, teilte der Konzern am Dienstag mit. Aktienrückkäufe von mindestens 2 Milliarden Dollar im Jahr sollen wieder starten, sobald die Verschuldungsquote im Zielkorridor liegt, spätestens Ende 2027. Die Förderung soll erst bis 2027 sinken und danach jährlich um 2 Prozent wachsen; erneuerbare Energien spielen im Plan keine Rolle.",
+     "sources": [
+      {
+       "name": "BP-Pressemitteilung, 15.12.",
+       "url": "https://www.bp.com/en-US/press-and-publications/press-releases/bp-strategy-and-outlook-update-december-2026"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Unternehmen",
+     "head": "AstraZeneca kauft Rhythm für bis zu 11,3 Milliarden Dollar",
+     "text": "AstraZeneca hat am Dienstag die Übernahme des US-Spezialisten für seltene Formen von Fettleibigkeit vereinbart: 128 Dollar je Aktie in bar, insgesamt rund 10,1 Milliarden Dollar, plus bis zu 1,1 Milliarden bei Zulassungserfolgen. Finanziert wird mit neuen Schulden, der Abschluss ist im ersten Halbjahr 2027 geplant. Rhythm soll in die Sparte für seltene Krankheiten Alexion eingegliedert werden.",
+     "sources": [
+      {
+       "name": "Rhythm-Mitteilung bei der SEC, 15.12.",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Unternehmen",
+     "head": "Heidelberg Materials bricht nach vorsichtigem Ausblick ein",
+     "text": "Die Aktie verlor am Dienstag 7,1 Prozent und war größter Dax-Verlierer, nachdem der Zementkonzern in einem Gespräch mit Analysten vor Jahresschluss unerwartet vorsichtig klang; im November hatte er noch optimistisch geklungen. Rheinmetall stieg dagegen um 4,1 Prozent, weil Morgan Stanley die Rüstungsnachfrage weiter positiv sieht; die Aktie liegt seit Jahresbeginn aber fast 50 Prozent im Minus.",
+     "sources": [
+      {
+       "name": "dpa-AFX via finanzen.net, 15.12. 18:35 Uhr",
+       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-16119206"
       },
       {
-       "name": "dpa-AFX via ariva, 14.12. 22:30 Uhr",
-       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-schwacher-wochenauftakt-12241114"
+       "name": "dpa-AFX via finanzen.net, 15.12. 18:15 Uhr",
+       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-16119181"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Regulierung",
+     "head": "UnitedHealth gewinnt 15 Jahre alten Medicare-Prozess",
+     "text": "Ein Bundesrichter in Kalifornien hat am Montag die Klage des Justizministeriums gegen UnitedHealth endgültig abgewiesen; es ging um rund 2,1 Milliarden Dollar mutmaßlich zu viel kassierter Medicare-Gelder. Die Beweise der Regierung seien spekulativ, eine Neuauflage ist ausgeschlossen. Die strafrechtlichen und zivilen Ermittlungen zum Medicare-Geschäft seit 2025 laufen aber weiter.",
+     "sources": [
+      {
+       "name": "US-Bezirksgericht Kalifornien, 14.12.",
+       "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.663638/gov.uscourts.cacd.663638.685.0_2.pdf"
       }
      ]
     }
@@ -410,13 +379,13 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 15.12.2026, 06:55 Uhr deutscher Zeit. Kurse: Schluss vom 14.12.2026.",
-  "Shanghai-Schluss nur aus einer schwächeren Quelle (The Morning Voice) belegt; der Wert passt aber zum Freitagsschluss von 3.629,10.",
-  "Nikkei 225 nur aus der CNBC-Kurstabelle belegt. Er ist der größte Ausschlag unter den großen Indizes am Montag; am Dienstag fällt der Kospi mit minus 4,3 Prozent deutlich stärker, das zählt aber erst für die nächste Ausgabe.",
-  "MSCI World: Tagesveränderung selbst berechnet aus finanzen.at-Schluss 14.12. und boerse.de-Schluss 11.12.",
-  "Euro Stoxx 50: finanzen.ch meldet +0,22 Prozent, dpa-AFX nannte den Index zum Handelsschluss praktisch unverändert.",
-  "Gewinner und Verlierer bei DAX und Nasdaq 100 stammen von aktiencheck.de; beim Nasdaq 100 fanden sich nur zwei belastbare Verlierer, die Prozentwerte für Meta und Nvidia stammen aus Berichten von aktiencheck.de und CNBC.",
-  "Stellantis-Werksschließungen nur von CNBC belegt. Ölpreis-Schluss vom Montag nicht aus einer erlaubten Quelle gefunden; AP nennt Brent am Dienstagmorgen bei 84,85 Dollar.",
-  "Heute im Blick: ZEW-Konjunkturerwartungen, US-Erzeugerpreise für November, VW-Tarifverhandlungen in Zwickau, Pfizer-Ausblick 2027, BP-Strategie-Update."
+  "Stand der Ausgabe: 16.12.2026, 06:55 Uhr deutscher Zeit. Kurse: Schluss vom 15.12.2026.",
+  "Keine Section \"Veröffentlichte Zahlen\": Seit der letzten Ausgabe haben keine großen Konzerne Quartalszahlen vorgelegt; Oracle stand bereits gestern in der Ausgabe.",
+  "MSCI World: Schluss aus finanzen.net, Tagesveränderung von onvista übernommen. Kospi nur aus Korea JoongAng Daily belegt, deckt sich aber mit Yonhap-Angaben.",
+  "Gewinner und Verlierer: Beim Nasdaq 100 fand sich für keinen Wert eine seriöse Begründung, beim DAX und Euro Stoxx 50 nur für Rheinmetall und Heidelberg Materials. Die Euro-Stoxx-Liste setzt sich aus der finanzen.net-Indexseite zusammen.",
+  "Nvidia-Lieferstopp für exportkonforme Chips nach China nur über Sekundärquellen mit Verweis auf Reuters gefunden, daher nicht als eigene Meldung.",
+  "VW-Tarifrunde in Zwickau am Dienstag: kein Ergebnis gemeldet, dritte Runde am 7. Januar in Hannover; Friedenspflicht endet am 31. Dezember.",
+  "Datum des Morningstar-EZB-Ausblicks nicht auffindbar; die Reuters-Umfrage stammt vom 7. bis 9. Dezember.",
+  "Heute und morgen im Blick: Donnerstag EZB-Zinsentscheid um 14:15 Uhr, formeller Beschluss des EU-Sanktionspakets, Micron-Zahlen nach US-Börsenschluss."
  ]
 }
