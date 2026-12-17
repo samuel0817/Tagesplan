@@ -1,377 +1,421 @@
 {
  "kind": "tag",
- "dateLabel": "Mittwoch, 16. Dezember 2026",
- "updatedAt": "2026-12-16T05:55:32Z",
+ "dateLabel": "Donnerstag, 17. Dezember 2026",
+ "updatedAt": "2026-12-17T05:55:41Z",
  "top": [
   {
-   "head": "Wall Street gibt Jahresplus beim Dow ab:",
-   "text": "Die US-Erzeugerpreise ohne Energie und Nahrung stiegen im November um 0,4 statt der erwarteten 0,2 Prozent. Das nährt am Dienstag die Furcht vor mehreren Fed-Zinserhöhungen 2027; der Dow verlor 786 Punkte oder 1,6 Prozent, der S&P 500 1,3 Prozent."
+   "head": "Öl springt wieder an:",
+   "text": "Nach Tankerangriffen in der Straße von Hormus und bei Basra stieg Brent am Mittwoch um 3,6 Prozent auf 86,18 Dollar, am Donnerstagmorgen in Asien weiter auf rund 88 Dollar. Die Hoffnung auf Entspannung am Golf ist damit vorerst dahin."
   },
   {
-   "head": "Nvidia rutscht auf Jahrestief:",
-   "text": "Die Aktie fiel am Dienstag um 3,6 Prozent auf 119,22 Dollar, den tiefsten Stand seit Mai 2025. In der Nacht berichtete CNBC, Huang habe dem Geheimdienstausschuss des Repräsentantenhauses weitere Affären mit Ausländerinnen eingeräumt; zudem ermittelt New Yorks Generalstaatsanwältin."
+   "head": "EZB entscheidet heute:",
+   "text": "Um 14:15 Uhr gilt eine dritte Zinserhöhung des Jahres auf 2,75 Prozent Einlagensatz als sicher; entscheidend ist, ob Lagarde weitere Schritte 2027 signalisiert."
   },
   {
-   "head": "ZEW-Erwartungen brechen ein:",
-   "text": "Der Index für Deutschland fiel am Dienstag von 35,6 auf 24,0 Punkte, stärker als erwartet. Der Dax schloss 0,85 Prozent tiefer bei 25.141 Punkten, nahe der 200-Tage-Linie; am Donnerstag dürfte die EZB den Einlagensatz auf 2,75 Prozent anheben."
+   "head": "Chip-Rally in New York:",
+   "text": "Der Nasdaq 100 stieg am Mittwoch um 2 Prozent, getrieben vom 8,5-Milliarden-Dollar-Speicherdeal zwischen Apple und Micron und Xis Aussage, Trump wolle mehr Chips nach China liefern. Washington dementiert eine Kursänderung."
   },
   {
-   "head": "Öl trotz Hormus auf Viermonatstief:",
-   "text": "Brent schloss am Dienstag nach rund 2 Prozent Minus bei gut 83 Dollar, belastet von Überangebotssorgen und starkem Dollar. Am Mittwochmorgen erholt sich der Preis leicht, obwohl Iran weitere Minentreffer bei Tankern meldet."
+   "head": "DAX rutscht unter die 200-Tage-Linie:",
+   "text": "Minus 1,27 Prozent auf 24.823 Punkte am Mittwoch; vom Jahresplus sind nur noch 1,4 Prozent übrig. Rheinmetall verlor 5,2 Prozent, schwache Stimmungsdaten aus Europa belasteten."
   },
   {
-   "head": "HSBC verliert 8,5 Milliarden Dollar Eigenkapital:",
-   "text": "Die Bank stellt die Bilanzierung ihrer Beteiligung an der chinesischen Bank of Communications zum 1. Januar auf Marktwerte um, teilte sie am Mittwoch mit. Kapitalquote und Ausschüttungen sollen weitgehend unberührt bleiben."
+   "head": "EU und Indien unterzeichnen Freihandelsabkommen:",
+   "text": "Am Mittwoch in Brüssel unterschrieben, fallen Zölle auf über 96 Prozent der EU-Exporte nach Indien weg oder sinken. Es ist das größte Handelsabkommen beider Seiten, Parlament und Rat müssen noch zustimmen."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.141,77",
-    "change": "−0,85 %",
-    "note": "15.12., Xetra-Schluss",
-    "srcName": "dpa-AFX via finanzen.net, 15.12. 18:35 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-16119206",
+    "value": "24.823,37",
+    "change": "−1,27 %",
+    "note": "16.12., Xetra-Schluss",
+    "srcName": "finanzen.at (dpa-AFX), 16.12. 17:58 Uhr",
+    "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-frankfurt-dax-zum-handelsende-schwacher-1036844545",
     "movers": {
-     "note": "Xetra-Schluss 15.12.",
-     "srcName": "finanzen.net, 15.12. 17:57 Uhr; Gründe dpa-AFX",
-     "url": "https://www.finanzen.net/nachricht/aktien/verluste-in-frankfurt-dax-beendet-die-dienstagssitzung-mit-verlusten-16119129",
+     "note": "Xetra-Schluss 16.12.",
+     "srcName": "finanzen.at, 16.12. 17:58 Uhr",
+     "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-frankfurt-dax-zum-handelsende-schwacher-1036844545",
      "up": [
       {
-       "name": "Rheinmetall",
-       "change": "+4,11 %",
-       "why": "Morgan Stanley bleibt für die Rüstungsnachfrage bis Mitte der 2030er Jahre optimistisch."
+       "name": "Infineon",
+       "change": "+1,20 %",
+       "why": "Erholung der Chipwerte nach positiven Branchennachrichten wie dem AWS-Auftrag für STMicro."
       },
       {
-       "name": "BMW",
-       "change": "+1,93 %"
+       "name": "adidas",
+       "change": "+0,73 %"
       },
       {
-       "name": "Bayer",
-       "change": "+0,97 %"
+       "name": "Hannover Rück",
+       "change": "+0,28 %"
       },
       {
-       "name": "Volkswagen Vz.",
-       "change": "+0,30 %"
+       "name": "Qiagen",
+       "change": "+0,13 %"
       },
       {
-       "name": "BASF",
-       "change": "+0,26 %"
+       "name": "Siemens Energy",
+       "change": "+0,05 %"
       }
      ],
      "down": [
       {
-       "name": "Heidelberg Materials",
-       "change": "−7,12 %",
-       "why": "Im Pre-Close-Call mit Analysten klang der Konzern unerwartet vorsichtig."
+       "name": "Rheinmetall",
+       "change": "−5,21 %",
+       "why": "Citigroup-Branchenausblick weckt Zweifel an den bereits gesenkten Zielen für 2030."
       },
       {
-       "name": "Zalando",
-       "change": "−3,95 %"
+       "name": "Volkswagen Vz.",
+       "change": "−3,03 %",
+       "why": "Autowerte wurden erneut gemieden, die Branche verlor gut 2 Prozent."
       },
       {
-       "name": "Deutsche Bank",
-       "change": "−3,46 %"
+       "name": "Siemens",
+       "change": "−2,56 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.008,30",
-    "change": "−1,10 %",
-    "note": "15.12., Schluss",
-    "srcName": "dpa-AFX via finanzen.net, 15.12. 18:15 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-16119181",
+    "value": "5.943,34",
+    "change": "−1,08 %",
+    "note": "16.12., Schluss",
+    "srcName": "finanzen.at, 16.12. 17:58 Uhr",
+    "url": "https://www.finanzen.at/nachrichten/aktien/minuszeichen-in-europa-euro-stoxx-50-sackt-zum-handelsende-ab-1036844537",
     "movers": {
-     "note": "Schluss 15.12.",
-     "srcName": "finanzen.net, 15.12.; Grund dpa-AFX",
-     "url": "https://www.finanzen.net/index/euro_stoxx_50",
+     "note": "Schluss 16.12.",
+     "srcName": "finanzen.at, 16.12. 17:58 Uhr",
+     "url": "https://www.finanzen.at/nachrichten/aktien/minuszeichen-in-europa-euro-stoxx-50-sackt-zum-handelsende-ab-1036844537",
      "up": [
       {
-       "name": "Rheinmetall",
-       "change": "+4,11 %",
-       "why": "Optimistischer Branchenausblick von Morgan Stanley für Rüstung."
+       "name": "Infineon",
+       "change": "+1,20 %",
+       "why": "Chipwerte erholten sich nach positiven Signalen aus Asien und den USA."
       },
       {
-       "name": "BMW",
-       "change": "+1,93 %"
+       "name": "adidas",
+       "change": "+0,73 %"
       },
       {
-       "name": "Bayer",
-       "change": "+0,97 %"
+       "name": "Enel",
+       "change": "+0,08 %"
       },
       {
-       "name": "Sanofi",
-       "change": "+0,49 %"
+       "name": "Siemens Energy",
+       "change": "+0,05 %"
       },
       {
-       "name": "BASF",
-       "change": "+0,26 %"
+       "name": "Allianz",
+       "change": "−0,02 %",
+       "why": "Versicherer waren stärkster Sektor, RBC hob Kursziele an."
       }
      ],
      "down": [
       {
-       "name": "Deutsche Bank",
-       "change": "−3,46 %"
-      },
-      {
-       "name": "adidas",
-       "change": "−3,12 %"
+       "name": "Rheinmetall",
+       "change": "−5,21 %",
+       "why": "Zweifel an den Mittelfristzielen nach Citigroup-Studie."
       },
       {
        "name": "Siemens",
-       "change": "−3,06 %"
+       "change": "−2,56 %"
+      },
+      {
+       "name": "Bayer",
+       "change": "−2,51 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "25.728,48",
-    "change": "−0,86 %",
-    "note": "15.12., Schluss",
-    "srcName": "finanzen.net, 15.12.",
-    "url": "https://www.finanzen.net/index/nasdaq_100",
+    "value": "26.252,68",
+    "change": "+2,04 %",
+    "note": "16.12., Schluss",
+    "srcName": "finanzen.ch, 16.12. 22:33 Uhr",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/pluszeichen-in-new-york-nasdaq-100-beendet-die-sitzung-mit-gewinnen-1036844689",
     "movers": {
-     "note": "Schluss 15.12.",
-     "srcName": "finanzen.net, 15.12.",
-     "url": "https://www.finanzen.net/index/nasdaq_100",
+     "note": "Schluss 16.12.",
+     "srcName": "finanzen.ch, 16.12. 22:33 Uhr",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/pluszeichen-in-new-york-nasdaq-100-beendet-die-sitzung-mit-gewinnen-1036844689",
      "up": [
       {
-       "name": "Datadog",
-       "change": "+6,27 %"
-      },
-      {
        "name": "CoreWeave",
-       "change": "+4,27 %"
+       "change": "+14,36 %"
       },
       {
-       "name": "Arm Holdings",
-       "change": "+2,99 %"
+       "name": "Sandisk",
+       "change": "+11,87 %"
       },
       {
-       "name": "Constellation Energy",
-       "change": "+2,79 %"
+       "name": "Seagate Technology",
+       "change": "+11,14 %"
       },
       {
-       "name": "Shopify",
-       "change": "+2,61 %"
+       "name": "Western Digital",
+       "change": "+11,06 %"
+      },
+      {
+       "name": "Astera Labs",
+       "change": "+10,44 %"
       }
      ],
      "down": [
       {
-       "name": "O'Reilly Automotive",
-       "change": "−4,60 %"
+       "name": "Rocket Lab",
+       "change": "−5,66 %"
       },
       {
-       "name": "Sandisk",
-       "change": "−4,58 %"
+       "name": "Strategy",
+       "change": "−5,51 %"
       },
       {
-       "name": "Thomson Reuters",
-       "change": "−4,28 %"
+       "name": "Take-Two",
+       "change": "−2,94 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.458,12",
-    "change": "−1,17 %",
-    "note": "15.12., Schluss (USD)",
-    "srcName": "finanzen.net, 15.12.",
-    "url": "https://www.finanzen.net/index/msci-world"
+    "value": "4.480,14",
+    "change": "+0,49 %",
+    "note": "16.12., letzter Stand laut onvista (Uhrzeit unklar)",
+    "srcName": "onvista, 16.12.",
+    "url": "https://www.onvista.de/index/MSCI-WORLD-Index-3193857?notation=3193857"
    },
    {
     "name": "Shanghai",
-    "value": "3.627,56",
-    "change": "−0,14 %",
-    "note": "15.12., Schluss",
-    "srcName": "finanzen.net, 15.12.",
-    "url": "https://www.finanzen.net/index/shanghai_composite"
+    "value": "3.622,14",
+    "change": "−0,2 %",
+    "note": "16.12., Schluss",
+    "srcName": "AP, 16.12.",
+    "url": "https://www.clickondetroit.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
    },
    {
-    "name": "Stärkste Bewegung: Kospi",
-    "value": "5.010,04",
-    "change": "−2,36 %",
-    "note": "15.12., Schluss",
-    "srcName": "Korea JoongAng Daily, 15.12.",
-    "url": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-investors-hesitate-over-ai-momentum-fed-rate-policy/13024330"
+    "name": "Stärkste Bewegung: S&P 500",
+    "value": "6.974,08",
+    "change": "+1,17 %",
+    "note": "16.12., Schluss",
+    "srcName": "AP, 16.12.",
+    "url": "https://mymotherlode.com/news/national/11395523/how-major-us-stock-indexes-fared-wednesday-12-16-2026.html"
    }
   ],
-  "comment": "Heißere US-Erzeugerpreise schürten am Dienstag die Sorge vor weiteren Fed-Zinserhöhungen, dazu zog Nvidia mit einem neuen Jahrestief Chip- und Techwerte nach unten. In Europa belasteten die schwachen ZEW-Erwartungen und die Vorsicht vor der EZB-Sitzung am Donnerstag."
+  "comment": "Europa fiel am Mittwoch den fünften Tag in Folge, belastet von Zinssorgen vor der EZB, schwachen Einkaufsmanagerdaten und Zweifeln an der KI-Rendite. Abends drehte die Wall Street mit einer Chip-Rally, die heute früh auch Asien trägt: Nikkei rund +2,7 Prozent, Taiwan fast +4 Prozent."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "USA",
-     "topic": "Unternehmen",
-     "head": "Nvidia: Neue Affären, neue Ermittlungen, neues Tief",
-     "text": "Jensen Huang hat laut CNBC am vergangenen Donnerstag in einer nichtöffentlichen Anhörung weitere Affären mit Ausländerinnen eingeräumt, darunter eine Slowenin; bei seiner Aussage am 1. Dezember hatte er das noch verneint. Laut Wall Street Journal und Reuters untersucht New Yorks Generalstaatsanwältin, was Board und Führung über die Affären und die Geschäfte mit Megaspeed wussten, die des Chipschmuggels nach China verdächtigt wird. Die Aktie fiel am Dienstag um 3,6 Prozent und liegt seit Jahresbeginn rund 36 Prozent im Minus; die Untersuchungen im Kongress dürften bis 2027 laufen.",
+     "region": "Welt",
+     "topic": "Energie",
+     "head": "Tankerangriffe am Golf treiben den Ölpreis",
+     "text": "Irans Revolutionsgarden erklärten am Mittwoch, vier Tanker in der Straße von Hormus stünden in Flammen, und riefen eine neue Phase der Kontrolle über die Meerenge aus; nahe dem irakischen Basra trafen Drohnen weitere Tanker. Brent schloss 3,6 Prozent höher bei 86,18 Dollar, WTI bei 78,34 Dollar, nachdem der Preis Anfang der Woche noch auf ein Viermonatstief gefallen war. Dazu kam ein überraschender Abbau der US-Rohöllager um 2,1 Millionen Barrel. Für Europa heißt das: Die Entlastung bei Energiepreisen und Inflation ist vorerst wieder fraglich.",
      "sources": [
       {
-       "name": "CNBC, 16.12. 05:13 Uhr",
-       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+       "name": "CNBC (Reuters), 17.12. 03:37 Uhr",
+       "url": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html"
       },
       {
-       "name": "Reuters, 16.12.",
-       "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/"
+       "name": "AP, 17.12. 06:06 Uhr",
+       "url": "https://www.clickorlando.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
       }
      ]
     },
     {
-     "region": "USA",
+     "region": "EU",
      "topic": "Zinsen",
-     "head": "US-Erzeugerpreise: Kernrate höher als erwartet",
-     "text": "Die Erzeugerpreise fielen im November laut Arbeitsministerium um 0,1 Prozent, die Jahresrate sank von 6,3 auf 5,7 Prozent; über 80 Prozent der Entspannung kamen vom Benzin. Ohne Energie und Nahrung stiegen die Preise aber um 0,4 Prozent, doppelt so stark wie erwartet. New-York-Fed-Chef Williams hält weitere Straffungen 2027 für wahrscheinlich, Anleger fürchten, dass die Fed die Wirtschaft abwürgt.",
+     "head": "EZB vor der dritten Zinserhöhung",
+     "text": "Die EZB gibt am heutigen Donnerstag um 14:15 Uhr ihren Zinsentscheid bekannt. Alle von Reuters befragten Ökonomen erwarten eine Anhebung des Einlagensatzes um 0,25 Punkte auf 2,75 Prozent, die dritte nach Juni und September; die Inflation liegt etwa doppelt so hoch wie das Ziel. Offen ist, ob danach Schluss ist: Knapp die Hälfte sieht den Gipfel erreicht, der Markt rechnet laut dpa-AFX mit einem weiteren Schritt im ersten Quartal. Die Umfrage stammt vom 9. Dezember.",
      "sources": [
       {
-       "name": "CNBC, 15.12. 14:30 Uhr",
-       "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+       "name": "Reuters über investing.com, 09.12.",
+       "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229"
       },
       {
-       "name": "CNBC, 15.12. 22:21 Uhr",
-       "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+       "name": "ARIVA (dpa-AFX), 16.12. 18:12 Uhr",
+       "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-anleger-verkaufen-aktien-vor-12243889"
       }
      ]
     },
     {
-     "region": "DE",
+     "region": "USA",
+     "topic": "Handel",
+     "head": "Xi: Trump will mehr Chips nach China liefern",
+     "text": "Nach Angaben der chinesischen Staatsagentur Xinhua sagte Trump Xi bei einem Abendessen nach dem G20-Gipfel, die USA seien zu mehr Chipexporten bereit; Trump selbst sprach von nicht-elitären Chips. Ein US-Regierungsvertreter erklärte am Mittwoch, an der Exportpolitik ändere sich nichts. Die Meldung trieb AMD und Broadcom an; ungeklärt bleibt auch die Verlängerung der Zollwaffenruhe, die am 10. Januar ausläuft. Bereits am Dienstag hatte Reuters berichtet, Nvidia habe Lieferungen erlaubter KI-Chips nach China gestoppt.",
+     "sources": [
+      {
+       "name": "CNBC, 16.12. 08:01 Uhr, aktualisiert 17.12. 00:48 Uhr",
+       "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+      },
+      {
+       "name": "PBS, 16.12.",
+       "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
      "topic": "Konjunktur",
-     "head": "ZEW: Finanzexperten so pessimistisch wie seit Juni nicht",
-     "text": "Die ZEW-Konjunkturerwartungen fielen am Dienstag auf 24,0 Punkte, vor dem Iran-Krieg im Februar lagen sie noch bei gut 58. Die Lagebewertung sank auf minus 38,1 Punkte. Verzögerte Reformen und schwache Daten drücken die Stimmung; der Dax-Jahresgewinn ist auf 2,7 Prozent geschrumpft, der MDax liegt im Jahresminus. Am Donnerstag erwarten alle von Reuters befragten Ökonomen eine EZB-Zinserhöhung auf 2,75 Prozent, entscheidend wird der Ausblick auf 2027.",
+     "head": "Stimmungsdaten enttäuschen auf beiden Seiten des Atlantiks",
+     "text": "Der Einkaufsmanagerindex der Eurozone fiel im Dezember unerwartet um 0,6 auf 51,3 Punkte, in Großbritannien stürzte er um 2,9 auf 50,5 Punkte. In den USA schrumpfte die Industrieaktivität laut S&P Global erstmals seit über anderthalb Jahren, die Geschäftszuversicht ist so niedrig wie selten seit der Pandemie. Die US-Einzelhandelsumsätze stagnierten im November, die Industrieproduktion sank um 0,1 Prozent. Die zehnjährige US-Rendite stieg trotzdem auf 4,90 Prozent.",
      "sources": [
       {
-       "name": "dpa-AFX via finanzen.net, 15.12. 18:35 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/korrektur-aktien-frankfurt-verluste-zew-konjunkturerwartungen-eingetruebt-16119205"
+       "name": "ARIVA (dpa-AFX), 16.12. 17:00 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-16-12-2026-17-00-uhr-12243792"
       },
       {
-       "name": "Morningstar, Datum unklar",
-       "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Energie",
-     "head": "Ölpreis: Viermonatstief trotz Minenmeldungen aus Hormus",
-     "text": "Brent und WTI fielen am Dienstag um rund 2 Prozent auf Viermonatstiefs, gedrückt von einem starken Dollar und der Erwartung eines globalen Überangebots. Am Mittwochmorgen stieg Brent leicht auf 83,58 Dollar, weil die US-Rohöllager laut API überraschend um 1,4 Millionen Barrel sanken. Irans Revolutionsgarden meldeten am Dienstag zwei weitere Tanker, die in der Straße von Hormus auf Minen gelaufen seien; der Ölpreis reagiert darauf kaum noch. Für Inflation und Zentralbanken ist der niedrigere Ölpreis eine Entlastung.",
-     "sources": [
-      {
-       "name": "Reuters via Investing.com, 16.12. 02:34 Uhr",
-       "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737"
-      },
-      {
-       "name": "Reuters via US News, 14.12.",
-       "url": "https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Unternehmen",
-     "head": "HSBC schreibt 8,5 Milliarden Dollar auf China-Beteiligung ab",
-     "text": "HSBC bilanziert ihre Beteiligung an der Bank of Communications ab 1. Januar zum Marktwert statt über quartalsweise Werthaltigkeitstests, teilte die Bank am Mittwoch mit. Das senkt das Eigenkapital um rund 8,5 Milliarden Dollar, laut HSBC ohne nennenswerte Folgen für Kapitalquote und Ausschüttungen. Kennzahlen wie Buchwert je Aktie und Eigenkapitalrendite verschieben sich dadurch.",
-     "sources": [
-      {
-       "name": "Reuters via MarketScreener, 16.12.",
-       "url": "https://www.marketscreener.com/news/hsbc-to-write-down-8-5-billion-in-equity-from-change-in-bocom-accounting-ce7850dfdc81f327"
+       "name": "AP, 16.12.",
+       "url": "https://www.ksat.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
       }
      ]
     },
     {
      "region": "EU",
-     "topic": "Regulierung",
-     "head": "Tesla-Fahrassistent vor EU-weiter Zulassung",
-     "text": "Ein Expertenausschuss der EU-Staaten hat am Dienstag die EU-Typgenehmigung für Teslas Fahrassistenzsystem gebilligt, es fehlt noch der Durchführungsbeschluss der Kommission. Tesla will die Software danach sofort freischalten, auch in Deutschland. Das System bleibt eine Assistenz, der Fahrer haftet. Kritiker bemängeln, dass Tesla anders als Waymo oder Zoox nur auf Kameras setzt.",
+     "topic": "Handel",
+     "head": "EU-Indien-Abkommen unterschrieben",
+     "text": "Handelskommissar Šefčovič und Indiens Handelsminister Goyal unterzeichneten am Mittwoch in Brüssel das Freihandelsabkommen. Zölle auf über 96 Prozent der EU-Exporte nach Indien und über 99 Prozent der indischen Exporte in die EU fallen weg oder sinken; erste Senkungen werden bis Mitte 2027 erwartet. Profitieren dürften vor allem Autobauer, Maschinenbau und Chemie, für die Indien bisher hohe Zölle verlangte. Indien bleibt dem CO2-Grenzausgleich unterworfen, Investitionsschutz ist noch nicht geregelt.",
      "sources": [
       {
-       "name": "ZDFheute, 15.12. 14:10 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/tesla-fahrassistenzsystem-eu-staaten-zulassung-100.html"
+       "name": "EU-Kommission, 16.12.",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+      },
+      {
+       "name": "ARIVA (dpa-AFX), 16.12. 17:00 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-16-12-2026-17-00-uhr-12243792"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Unternehmen",
-     "head": "Pfizer erwartet 2027 weniger Umsatz und Gewinn",
-     "text": "Pfizer rechnet für 2027 mit 58 bis 61 Milliarden Dollar Umsatz und 2,70 bis 2,90 Dollar bereinigtem Gewinn je Aktie, Analysten hatten 2,95 Dollar erwartet. Grund sind Patentabläufe, die rund 5 Milliarden Dollar Umsatz kosten; 2028 soll der Effekt mit 7,5 Milliarden noch größer werden. Die Aktie fiel am Dienstag um rund 4 Prozent.",
+     "head": "Apple kauft für 8,5 Milliarden Dollar Speicher bei Micron",
+     "text": "Apple hat am Mittwoch einen 8,5-Milliarden-Dollar-Vertrag mit Micron angekündigt, der Speicherchips für Apples Modems im Micron-Werk in Virginia vorsieht. Micron stieg um 7,9 Prozent und zog Speicherwerte wie Sandisk, Seagate und Western Digital mit. Micron legt am heutigen Donnerstag nach US-Börsenschluss Quartalszahlen vor; erwartet werden rund 62 Milliarden Dollar Umsatz.",
      "sources": [
       {
-       "name": "CNBC, 15.12. 13:13 Uhr",
-       "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Politik",
-     "head": "EU-Außenminister billigen 22. Sanktionspaket gegen Russland",
-     "text": "Die Außenminister gaben am Montag politisch grünes Licht, formell beschlossen werden soll das Paket am Donnerstag. Es zielt auf Banken, Krypto- und Zahlungsdienstleister sowie die Rüstungsindustrie und verlängert die Laufzeit der Wirtschaftssanktionen von sechs Monaten auf drei Jahre. Für Unternehmen und Banken heißt das: Die Beschränkungen gelten deutlich länger und sind schwerer wieder aufzuheben.",
-     "sources": [
-      {
-       "name": "Agence Europe, 15.12.",
-       "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
+       "name": "CNBC, 16.12.",
+       "url": "https://cnbc.com/2026/12/16/apple-micron-memory-deal.html"
       },
       {
-       "name": "Reuters via WHBL, 14.12.",
-       "url": "https://whbl.com/2026/12/14/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink/"
+       "name": "AP, 17.12. 06:06 Uhr",
+       "url": "https://www.clickorlando.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
       }
      ]
     },
     {
-     "region": "Welt",
-     "topic": "Energie",
-     "head": "BP verspricht Rückkäufe und kräftige Kostensenkung",
-     "text": "BP will die Kosten bis 2030 um rund 30 Prozent auf etwa 16 Milliarden Dollar senken und den Gewinn je Aktie bis dahin jährlich um mehr als 10 Prozent steigern, teilte der Konzern am Dienstag mit. Aktienrückkäufe von mindestens 2 Milliarden Dollar im Jahr sollen wieder starten, sobald die Verschuldungsquote im Zielkorridor liegt, spätestens Ende 2027. Die Förderung soll erst bis 2027 sinken und danach jährlich um 2 Prozent wachsen; erneuerbare Energien spielen im Plan keine Rolle.",
-     "sources": [
-      {
-       "name": "BP-Pressemitteilung, 15.12.",
-       "url": "https://www.bp.com/en-US/press-and-publications/press-releases/bp-strategy-and-outlook-update-december-2026"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
+     "region": "USA",
      "topic": "Unternehmen",
-     "head": "AstraZeneca kauft Rhythm für bis zu 11,3 Milliarden Dollar",
-     "text": "AstraZeneca hat am Dienstag die Übernahme des US-Spezialisten für seltene Formen von Fettleibigkeit vereinbart: 128 Dollar je Aktie in bar, insgesamt rund 10,1 Milliarden Dollar, plus bis zu 1,1 Milliarden bei Zulassungserfolgen. Finanziert wird mit neuen Schulden, der Abschluss ist im ersten Halbjahr 2027 geplant. Rhythm soll in die Sparte für seltene Krankheiten Alexion eingegliedert werden.",
+     "head": "Samsung und TSMC bauen in Texas aus",
+     "text": "Samsung will seine Chipinvestitionen in den USA auf rund 133 Milliarden Dollar aufstocken, TSMC bestätigte am Mittwoch Pläne für Chipfabriken in Texas über 22,6 Milliarden Dollar. US-Handelsminister Lutnick dementierte einen FT-Bericht, wonach die USA eine Beteiligung an Samsung anstreben. Die Ankündigungen stützten am Mittwoch die Chipwerte weltweit.",
      "sources": [
       {
-       "name": "Rhythm-Mitteilung bei der SEC, 15.12.",
-       "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm"
+       "name": "AP, 17.12. 06:06 Uhr",
+       "url": "https://www.clickorlando.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
+      },
+      {
+       "name": "CNBC, 17.12. 06:41 Uhr",
+       "url": "https://cnbc.com/2026/12/16/stock-market-today-live-updates.html"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Unternehmen",
-     "head": "Heidelberg Materials bricht nach vorsichtigem Ausblick ein",
-     "text": "Die Aktie verlor am Dienstag 7,1 Prozent und war größter Dax-Verlierer, nachdem der Zementkonzern in einem Gespräch mit Analysten vor Jahresschluss unerwartet vorsichtig klang; im November hatte er noch optimistisch geklungen. Rheinmetall stieg dagegen um 4,1 Prozent, weil Morgan Stanley die Rüstungsnachfrage weiter positiv sieht; die Aktie liegt seit Jahresbeginn aber fast 50 Prozent im Minus.",
+     "head": "Audi baut erstes eigenes Werk in den USA",
+     "text": "Der VW-Aufsichtsrat stimmte am Mittwoch einstimmig für ein Audi-Werk in Georgia. Audi will rund 4 Milliarden Dollar investieren, etwa 200.000 Autos im Jahr bauen und 4.500 Stellen schaffen; Produktionsstart ist Anfang der 2030er-Jahre. Mit eigener Fertigung vor Ort macht sich Audi unabhängiger von US-Importzöllen; Arbeitnehmervertreter werten den Beschluss zugleich als Bekenntnis zu den deutschen Standorten.",
      "sources": [
       {
-       "name": "dpa-AFX via finanzen.net, 15.12. 18:35 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-16119206"
+       "name": "ZDFheute, 16.12. 12:07 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-werk-usa-volkswagen-aufsichtsrat-100.html"
       },
       {
-       "name": "dpa-AFX via finanzen.net, 15.12. 18:15 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-16119181"
+       "name": "ARIVA (dpa-AFX), 16.12. 15:15 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-16-12-2026-15-15-uhr-12243600"
       }
      ]
     },
     {
-     "region": "USA",
-     "topic": "Regulierung",
-     "head": "UnitedHealth gewinnt 15 Jahre alten Medicare-Prozess",
-     "text": "Ein Bundesrichter in Kalifornien hat am Montag die Klage des Justizministeriums gegen UnitedHealth endgültig abgewiesen; es ging um rund 2,1 Milliarden Dollar mutmaßlich zu viel kassierter Medicare-Gelder. Die Beweise der Regierung seien spekulativ, eine Neuauflage ist ausgeschlossen. Die strafrechtlichen und zivilen Ermittlungen zum Medicare-Geschäft seit 2025 laufen aber weiter.",
+     "region": "Welt",
+     "topic": "Unternehmen",
+     "head": "Imperial Brands lehnt Übernahmeangebot ab",
+     "text": "Der britische Tabakkonzern hat laut Reuters und FT am Mittwoch ein erstes gemeinsames Angebot von Altria und Japan Tobacco abgelehnt, weil es ihn unterbewerte. Die Bieter arbeiten an einem höheren Angebot; Altria soll das Geschäft außerhalb der USA, Japan Tobacco das US-Geschäft übernehmen. Bis 24. Dezember muss ein festes Angebot kommen oder der Rückzug erklärt werden.",
      "sources": [
       {
-       "name": "US-Bezirksgericht Kalifornien, 14.12.",
-       "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.663638/gov.uscourts.cacd.663638.685.0_2.pdf"
+       "name": "Reuters über Euronext, 16.12.",
+       "url": "https://live.euronext.com/en/financial-news/imperial-brands-rejects-initial-altria-japan-tobacco-takeover-bid-source-says"
+      },
+      {
+       "name": "ARIVA (dpa-AFX), 16.12. 15:15 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-16-12-2026-15-15-uhr-12243600"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Unternehmen",
+     "head": "Rheinmetall fällt weiter",
+     "text": "Die Aktie verlor am Mittwoch 5,2 Prozent auf 790,80 Euro und war Schlusslicht in DAX und Euro Stoxx 50. Ein Branchenausblick der Citigroup für 2027 schürte Zweifel, ob Rheinmetall die Anfang Dezember bereits gesenkten Ziele für 2030 erreicht. Der Kurs hat sich 2026 etwa halbiert; auch TKMS fiel nach einer Citi-Abstufung um 6,7 Prozent.",
+     "sources": [
+      {
+       "name": "finanzen.ch (dpa-AFX), 16.12. 18:05 Uhr",
+       "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-1036844571"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Energie",
+     "head": "Spritpreisdeckel ab 6. Januar, Reiche sichert Gasversorgung ab",
+     "text": "Der staatliche Höchstpreis für Kraftstoffe soll laut Wirtschaftsministerium erstmals am 6. Januar greifen; das Kabinett beschloss die Verordnung am Mittwoch erneut, weil sich die gesetzliche Grundlage geändert hatte. Zugleich stimmte Ministerin Reiche einer weiteren Ausschreibung von Trading Hub Europe für Gas-Optionen für die zweite Januarhälfte zu. Hintergrund sind niedrige Speicherstände, die bei kaltem Winter teure Engpässe bringen können.",
+     "sources": [
+      {
+       "name": "ARIVA (dpa-AFX), 16.12. 17:00 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-16-12-2026-17-00-uhr-12243792"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Regulierung",
+     "head": "Frankreich verhängt 275 Millionen Euro Strafe gegen Meta",
+     "text": "Die französische Wettbewerbsbehörde bestrafte Meta am Mittwoch wegen Missbrauchs seiner Marktmacht in der Onlinewerbung. Meta habe Werbefirmen ohne triftigen Grund den Zugang zu seinen Daten verweigert oder erschwert.",
+     "sources": [
+      {
+       "name": "ARIVA (dpa-AFX), 16.12. 15:15 Uhr",
+       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-16-12-2026-15-15-uhr-12243600"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Veröffentlichte Zahlen",
+   "items": [
+    {
+     "head": "Jabil: KI-Boom lässt Umsatz um 51 Prozent steigen",
+     "text": "Der Auftragsfertiger meldete am Mittwoch für das erste Geschäftsquartal rund 12,5 Milliarden Dollar Umsatz, 51 Prozent mehr als im Vorjahr und etwa 1,5 Milliarden über der eigenen Prognose; der bereinigte Gewinn je Aktie lag bei 4,96 Dollar, erwartet waren rund 4,05 Dollar. Das Segment für Rechenzentrumsinfrastruktur wuchs um 97 Prozent. Jabil hob die Jahresprognose auf 50,4 Milliarden Dollar Umsatz und 22,25 Dollar bereinigten Gewinn je Aktie an. Die Aktie stieg im Handelsverlauf um rund 20 Prozent.",
+     "sources": [
+      {
+       "name": "Jabil Investor Relations, 16.12.",
+       "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
+      },
+      {
+       "name": "CNBC, 17.12. 06:41 Uhr",
+       "url": "https://cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+      }
+     ]
+    },
+    {
+     "head": "Lennar: Gewinn bricht fast vollständig ein",
+     "text": "Der US-Hausbauer meldete am Mittwochabend für das vierte Quartal 7,6 Milliarden Dollar Umsatz nach 9,4 Milliarden im Vorjahr; der Nettogewinn fiel von 490 auf 14 Millionen Dollar, 6 Cent je Aktie. Bereinigt waren es 79 Cent je Aktie, Analysten hatten rund 1,44 Dollar erwartet. Neue Aufträge sanken um 20 Prozent, die Bruttomarge auf Hausverkäufe fiel von 17,0 auf 12,2 Prozent, für das erste Quartal erwartet Lennar nur noch 11 Prozent. Hohe Zinsen und Preisnachlässe drücken den US-Wohnungsbau.",
+     "sources": [
+      {
+       "name": "Lennar, 16.12.",
+       "url": "https://newsroom.lennar.com/2026-12-16-Lennar-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
       }
      ]
     }
@@ -379,13 +423,13 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 16.12.2026, 06:55 Uhr deutscher Zeit. Kurse: Schluss vom 15.12.2026.",
-  "Keine Section \"Veröffentlichte Zahlen\": Seit der letzten Ausgabe haben keine großen Konzerne Quartalszahlen vorgelegt; Oracle stand bereits gestern in der Ausgabe.",
-  "MSCI World: Schluss aus finanzen.net, Tagesveränderung von onvista übernommen. Kospi nur aus Korea JoongAng Daily belegt, deckt sich aber mit Yonhap-Angaben.",
-  "Gewinner und Verlierer: Beim Nasdaq 100 fand sich für keinen Wert eine seriöse Begründung, beim DAX und Euro Stoxx 50 nur für Rheinmetall und Heidelberg Materials. Die Euro-Stoxx-Liste setzt sich aus der finanzen.net-Indexseite zusammen.",
-  "Nvidia-Lieferstopp für exportkonforme Chips nach China nur über Sekundärquellen mit Verweis auf Reuters gefunden, daher nicht als eigene Meldung.",
-  "VW-Tarifrunde in Zwickau am Dienstag: kein Ergebnis gemeldet, dritte Runde am 7. Januar in Hannover; Friedenspflicht endet am 31. Dezember.",
-  "Datum des Morningstar-EZB-Ausblicks nicht auffindbar; die Reuters-Umfrage stammt vom 7. bis 9. Dezember.",
-  "Heute und morgen im Blick: Donnerstag EZB-Zinsentscheid um 14:15 Uhr, formeller Beschluss des EU-Sanktionspakets, Micron-Zahlen nach US-Börsenschluss."
+  "Stand der Ausgabe: 17.12.2026, 06:55 Uhr deutscher Zeit. Kurse: Schluss vom 16.12.2026.",
+  "Euro Stoxx 50: finanzen.at nennt 5.943,34 Punkte (−1,08 %), dpa-AFX 5.948,72 Punkte (−0,99 %); unterschiedliche Erfassungszeitpunkte.",
+  "Shanghai: AP-Fassungen vom 16.12. nennen unterschiedliche Werte (3.624,85 bzw. 3.622,14); übernommen wurde die spätere Fassung, die Seite zeigt den Wert nicht mehr vollständig. MSCI World: Stand laut onvista ohne genaue Uhrzeit.",
+  "Sechster Kasten: S&P 500 mit +1,17 % war der größte Ausschlag unter den gefundenen großen Indizes am 16.12. (CAC 40 laut AP etwa −1,4 %, Werte für Taiwan vom 16.12. nicht gefunden). Für S&P 500, MSCI World und Shanghai keine belastbare Gewinner-/Verliererliste.",
+  "Euro Stoxx 50: Die Quelle nennt nur vier Gewinner; als fünfter Wert steht Allianz mit −0,02 %.",
+  "Nasdaq 100: Für die einzelnen Gewinner und Verlierer nannte die Quelle keine Gründe.",
+  "Jabil: Die genaue Schlussveränderung der Aktie ist nicht aus seriöser Quelle belegt, Angaben schwanken zwischen +16 und +21 Prozent.",
+  "Ifo-Geschäftsklima für Dezember kommt heute um 10 Uhr, Micron-Zahlen heute nach US-Börsenschluss, Nike ebenfalls am Abend."
  ]
 }
