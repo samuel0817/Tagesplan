@@ -1,207 +1,205 @@
 {
  "kind": "tag",
- "dateLabel": "Montag, 21. Dezember 2026",
- "updatedAt": "2026-12-21T05:53:55Z",
+ "dateLabel": "Dienstag, 22. Dezember 2026",
+ "updatedAt": "2026-12-22T05:51:46Z",
  "top": [
   {
-   "head": "US-Senat verschärft Exportkontrollen für KI-Chips:",
-   "text": "In der Nacht zum Sonntag beschloss der Senat einstimmig drei Gesetze, die Exportchips ortbar machen, Lieferungen nach China weiter beschränken und Ausrüstung für die Chipfertigung stärker abschotten sollen. Das Repräsentantenhaus berät am Montag; Nvidia ist das erklärte Ziel."
+   "head": "US-Kongress beschließt schärfere Chip-Exportregeln gegen China:",
+   "text": "Das Repräsentantenhaus stimmte am Montag mit 331 zu 0 zu, nun fehlt nur noch Trumps Unterschrift. Betroffen sind neben Nvidia auch Ausrüster wie ASML; Asiens Chipwerte fallen am Dienstagmorgen deutlich."
   },
   {
-   "head": "Hormus bleibt Ölpreistreiber:",
-   "text": "Am Sonntag wurden laut der britischen Seebehörde UKMTO erneut zwei Schiffe von Geschossen getroffen. Brent steigt am Montagmorgen um 0,6 Prozent auf 90,52 Dollar."
+   "head": "IG Metall macht den Weg für Warnstreiks bei VW frei:",
+   "text": "Die Tarifkommission stimmte am Montag einstimmig dafür. Ab Januar kann gestreikt werden, zu verhandeln wird am 7. Januar wieder versucht."
   },
   {
-   "head": "Trump nennt Chips aus Taiwan „made in China“:",
-   "text": "Die Äußerung vom Freitag in Mar-a-Lago im Streit um Chipexporte nach China ließ einige asiatische Chipwerte am Montag fallen; Taiwan widersprach scharf, ein US-Beamter sagte, die Politik habe sich nicht geändert."
+   "head": "EU vertagt die Entscheidung zum Verbrenner-Aus:",
+   "text": "Die Mitgliedstaaten fanden laut Ratspräsidentschaft vom Montag keinen Kompromiss, auch nicht zu den „Made in Europe“-Regeln. Die Autoindustrie geht ohne klare Vorgaben ins Jahr 2027."
   },
   {
-   "head": "Asiens Börsen starten fester, Japans Rüstungswerte springen:",
-   "text": "Der Nikkei steigt am Montag um 1,3 Prozent, Mitsubishi Heavy um 8,3 Prozent, nachdem Tokio am Freitag 66,3 Billionen Yen für Verteidigung über fünf Jahre beschlossen hat. Taiwans Taiex legt 2,9 Prozent zu."
+   "head": "Öl bleibt über 90 Dollar:",
+   "text": "Brent schloss am Montag bei 90,61 Dollar, ein Plus von 0,66 Prozent. Neue Angriffe im Nahen Osten wiegen schwerer als die Sorge vor einem Überangebot 2027."
   },
   {
-   "head": "China lässt Leitzinsen zum 19. Mal unverändert:",
-   "text": "Die Zinssätze für ein und fünf Jahre bleiben am Montag bei 3,0 und 3,5 Prozent. Steigende Zinsen in den USA, Europa und Japan engen Pekings Spielraum trotz schwacher Nachfrage ein."
+   "head": "Deutsche Firmen wollen mehr Stellen streichen:",
+   "text": "Das ifo-Beschäftigungsbarometer fiel laut Mitteilung vom Montag im Dezember auf 93,4 Punkte. Besonders die Autoindustrie plant mit deutlich weniger Personal."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "25.464,88",
-    "change": "+1,15 %",
-    "note": "18.12., Xetra-Schluss",
-    "srcName": "dpa-AFX über ariva, 18.12. 18:17 Uhr",
-    "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820",
+    "value": "25.786,97",
+    "change": "+1,26 %",
+    "note": "21.12., Xetra-Schluss",
+    "srcName": "dpa-AFX über ariva, 21.12. 17:57 Uhr",
+    "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695",
     "movers": {
-     "note": "Xetra-Schluss 18.12.",
-     "srcName": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/dax-aktuell-dax-zum-handelsende-mit-positivem-vorzeichen-1036847862",
+     "note": "Xetra-Schluss 21.12.",
+     "srcName": "finanzen.at, 21.12. 17:58 Uhr",
+     "url": "https://www.finanzen.at/nachrichten/aktien/boerse-frankfurt-dax-schliesst-mit-gewinnen-1036849626",
      "up": [
       {
-       "name": "Infineon",
-       "change": "+4,25 %",
-       "why": "Rückenwind von den starken US-Börsen, trotz eher enttäuschender Aussagen von Micron."
+       "name": "MTU Aero Engines",
+       "change": "+6,95 %",
+       "why": "Erholung vom Kurssturz am Freitag, den das Interesse an Melrose ausgelöst hatte."
       },
       {
-       "name": "adidas",
-       "change": "+3,11 %",
-       "why": "Profitierte von den schwachen Nike-Zahlen, weil Adidas im Handel mehr Platz bekommen könnte."
+       "name": "Daimler Truck",
+       "change": "+5,29 %",
+       "why": "Die am Freitag beschlossenen US-Abgasregeln entlasten die Lkw-Hersteller."
       },
       {
-       "name": "Fresenius Medical Care",
-       "change": "+2,93 %"
+       "name": "Airbus",
+       "change": "+3,84 %"
       },
       {
-       "name": "Brenntag",
-       "change": "+2,59 %"
+       "name": "Volkswagen Vz.",
+       "change": "+3,25 %"
       },
       {
-       "name": "Deutsche Telekom",
-       "change": "+2,16 %"
+       "name": "Mercedes-Benz",
+       "change": "+3,19 %"
       }
      ],
      "down": [
       {
-       "name": "MTU Aero Engines",
-       "change": "−8,84 %",
-       "why": "Bestätigte Interesse an einer Übernahme von Melrose, Anleger fürchten einen teuren Bieterkampf."
+       "name": "Vonovia",
+       "change": "−1,94 %",
+       "why": "Die gestiegenen Zinsen belasten den Immobilienkonzern."
       },
       {
-       "name": "Hochtief",
-       "change": "−1,81 %"
+       "name": "Brenntag",
+       "change": "−1,43 %"
       },
       {
-       "name": "Rheinmetall",
-       "change": "−1,38 %"
+       "name": "adidas",
+       "change": "−0,95 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.120,59",
-    "change": "+1,15 %",
-    "note": "18.12., Schluss",
-    "srcName": "dpa-AFX über onvista, 18.12. 17:08 Uhr",
-    "url": "https://www.onvista.de/news/2026/12-18-roundup-aktien-europa-schluss-kraeftige-gewinne-querbeet-am-grossen-verfallstag-0-10-26594650",
+    "value": "6.160,26",
+    "change": "+0,65 %",
+    "note": "21.12., Schluss",
+    "srcName": "dpa-AFX über ariva, 21.12. 18:02 Uhr",
+    "url": "https://www.ariva.de/news/aktien-europa-schluss-anleger-bleiben-in-kauflaune-12248696",
     "movers": {
-     "note": "Handelsende 18.12. (finanzen.at-Stand 6.124,73)",
-     "srcName": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/euro-stoxx-50-aktuell-euro-stoxx-50-klettert-zum-ende-des-freitagshandels-1036847854",
+     "note": "Handelsende 21.12. (finanzen.at-Stand 6.161,11)",
+     "srcName": "finanzen.at, 21.12. 17:58 Uhr",
+     "url": "https://www.finanzen.at/nachrichten/aktien/zuversicht-in-europa-euro-stoxx-50-schlussendlich-starker-1036849617",
      "up": [
       {
-       "name": "Infineon",
-       "change": "+4,25 %",
-       "why": "Chipwerte erholten sich nach schwachem Start, gestützt von starken US-Signalen."
+       "name": "Airbus",
+       "change": "+3,84 %"
       },
       {
-       "name": "adidas",
-       "change": "+3,11 %",
-       "why": "Profitierte von den schwachen Nike-Zahlen."
+       "name": "Mercedes-Benz",
+       "change": "+3,19 %"
       },
       {
-       "name": "Eni",
-       "change": "+2,49 %",
-       "why": "Öl- und Gaswerte waren wegen der Tankerangriffe im Nahen Osten gefragt."
+       "name": "BMW",
+       "change": "+2,49 %"
       },
       {
-       "name": "Deutsche Telekom",
-       "change": "+2,16 %"
+       "name": "Siemens Energy",
+       "change": "+2,23 %"
       },
       {
-       "name": "SAP",
-       "change": "+2,11 %"
+       "name": "UniCredit",
+       "change": "+1,95 %"
       }
      ],
      "down": [
       {
-       "name": "Rheinmetall",
-       "change": "−1,38 %"
+       "name": "adidas",
+       "change": "−0,95 %"
       },
       {
-       "name": "Enel",
-       "change": "−1,15 %"
+       "name": "Infineon",
+       "change": "−0,41 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "27.826,76",
-    "change": "+1,53 %",
-    "note": "18.12., Schluss",
-    "srcName": "finanzen.net, 18.12. 22:32 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/pluszeichen-in-new-york-nasdaq-100-beendet-die-sitzung-weit-in-der-gewinnzone-16125686",
+    "value": "27.897,92",
+    "change": "+0,26 %",
+    "note": "21.12., Schluss",
+    "srcName": "finanzen.net, 21.12. 22:32 Uhr",
+    "url": "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218",
     "movers": {
-     "note": "Schluss 18.12.",
-     "srcName": "finanzen.net",
-     "url": "https://www.finanzen.net/nachricht/aktien/pluszeichen-in-new-york-nasdaq-100-beendet-die-sitzung-weit-in-der-gewinnzone-16125686",
+     "note": "Schluss 21.12.",
+     "srcName": "finanzen.net, 21.12. 22:32 Uhr",
+     "url": "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218",
      "up": [
       {
-       "name": "AppLovin",
-       "change": "+9,25 %"
+       "name": "General Motors",
+       "change": "+7,44 %",
+       "why": "Goldman Sachs zählt GM zu seinen Favoriten und erwartet 2027 deutlich höhere Branchengewinne."
       },
       {
-       "name": "CoreWeave",
-       "change": "+7,56 %"
+       "name": "Shopify",
+       "change": "+4,79 %"
       },
       {
-       "name": "Axon Enterprise",
-       "change": "+6,32 %"
+       "name": "Copart",
+       "change": "+3,47 %"
       },
       {
-       "name": "CrowdStrike",
-       "change": "+5,82 %"
+       "name": "Intuitive Surgical",
+       "change": "+2,97 %"
       },
       {
        "name": "Fortinet",
-       "change": "+5,76 %"
+       "change": "+2,80 %"
       }
      ],
      "down": [
       {
-       "name": "Micron Technology",
-       "change": "−6,22 %",
-       "why": "Der Ausblick auf Nachfrage und Margen enttäuschte trotz Rekordquartal."
+       "name": "Astera Labs",
+       "change": "−6,70 %"
       },
       {
-       "name": "Sandisk",
-       "change": "−4,38 %"
+       "name": "Nebius",
+       "change": "−6,40 %"
       },
       {
-       "name": "Western Digital",
-       "change": "−3,93 %"
+       "name": "Anthropic",
+       "change": "−4,24 %",
+       "why": "Am ersten Tag im Index waren die Käufe der Indexfonds offenbar schon eingepreist, am Freitag war die Aktie um fast 13 Prozent gestiegen."
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.662,01",
-    "change": "+1,32 %",
-    "note": "18.12., Schluss",
-    "srcName": "finanzen.net, 18.12.",
+    "value": "4.697,38",
+    "change": "+0,76 %",
+    "note": "21.12., Schluss",
+    "srcName": "finanzen.net, 21.12.",
     "url": "https://www.finanzen.net/index/msci-world"
    },
    {
     "name": "Shanghai",
-    "value": "3.619,74",
-    "change": "+0,1 %",
-    "note": "18.12., Schluss",
-    "srcName": "AP über CTV News, 18.12.",
-    "url": "https://www.ctvnews.ca/business/article/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+    "value": "3.624,26",
+    "change": "+0,12 %",
+    "note": "21.12., Schluss",
+    "srcName": "finanzen.at, 21.12. 22:13 Uhr",
+    "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-21-12-2026-1036848403"
    },
    {
-    "name": "Stärkste Bewegung: S&P 500",
-    "value": "7.301,33",
-    "change": "+1,46 %",
-    "note": "18.12., Schluss",
-    "srcName": "AP, 18.12.",
-    "url": "https://www.wptf.com/2026/12/18/20112/"
+    "name": "Stärkste Bewegung: Taiex",
+    "value": "39.520,69",
+    "change": "+2,82 %",
+    "note": "21.12., Schluss in Taipeh",
+    "srcName": "Focus Taiwan (CNA), 21.12. 09:48 Uhr",
+    "url": "https://focustaiwan.tw/business/202612210016"
    }
   ],
-  "comment": "Seit Freitag kein Handel in Europa und den USA. Am Montagmorgen ziehen Asiens Börsen nach der besten Drei-Tage-Serie des S&P 500 seit über anderthalb Jahren an, Rüstungs- und Techwerte führen; Chipwerte aus Taiwan und Korea stehen wegen Trumps Äußerung und der neuen US-Exportgesetze im Blick."
+  "comment": "Am Montag trieben die Erholung der Techwerte und starke Autoaktien die Kurse, der S&P 500 stieg den vierten Tag in Folge. Am Dienstagmorgen dreht die Stimmung in Asien: Der Kospi verliert rund 2 Prozent, weil das US-Exportgesetz die Chipwerte trifft."
  },
  "sections": [
   {
@@ -210,124 +208,188 @@
     {
      "region": "USA",
      "topic": "Regulierung",
-     "head": "Senat beschließt drei Gesetze gegen Chip-Schmuggel nach China",
-     "text": "Der US-Senat hat in der Nacht zum Sonntag einstimmig drei Gesetze verabschiedet: Exportierte KI-Chips sollen ortbar sein, die Ausfuhr leistungsstarker Chips nach China wird weiter beschränkt, und Behörden sollen mit Verbündeten Fertigungsausrüstung von Risikoländern fernhalten. Hintergrund sind Untersuchungen, wonach Nvidia-Chips trotz Verbots nach China gelangten; Senats-Minderheitsführer Schumer nannte das Paket ein Stoppschild für Nvidia-Chef Huang. Das Repräsentantenhaus will am Montag beraten. Für Nvidia, aber auch für Ausrüster wie ASML und Zulieferer in Asien droht damit ein noch kleineres China-Geschäft.",
+     "head": "Kongress schickt Chip-Exportpaket an Trump",
+     "text": "Das Repräsentantenhaus hat das Paket am Montag mit 331 zu 0 Stimmen gebilligt, der Senat hatte schon am Wochenende zugestimmt. Die neueste Generation von KI-Chips darf danach nicht nach China, Hersteller müssen eine Ortung einbauen und Verdachtsfälle sofort melden. Verbündete sollen zu gleichwertigen Regeln gedrängt werden, was ASML und dessen Zulieferer Zeiss treffen könnte, bei ASML sogar die Wartung schon verkaufter Maschinen. Die EU-Kommission kritisiert den Eingriff, China kündigt Gegenmaßnahmen an; ob Trump unterschreibt, ist offen.",
      "sources": [
       {
-       "name": "ZDFheute, 21.12. 04:14 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/usa-senat-ki-chips-export-kuenstliche-intelligenz-china-100.html"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Konflikt",
-     "head": "Hormus: Zwei weitere Schiffe getroffen, Brent über 90 Dollar",
-     "text": "Am Sonntag meldete die britische Seebehörde UKMTO zwei neue Treffer durch unbekannte Geschosse: Ein Massengutfrachter geriet in Brand, ein Tanker wurde am Bug getroffen, das Feuer war gelöscht, Verletzte wurden nicht gemeldet. Am Montagmorgen steigt Brent um 0,6 Prozent auf 90,52 Dollar, US-Öl auf 81,20 Dollar. Die Serie der Angriffe hält damit die Risikoprämie im Ölpreis hoch, obwohl die Exporte aus dem Golf über Umwege weitgehend wieder fließen.",
-     "sources": [
-      {
-       "name": "AP über News4Jax, 21.12. 06:20 Uhr",
-       "url": "https://www.news4jax.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+       "name": "CNBC, 21.12. 23:08 Uhr",
+       "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
       },
       {
-       "name": "Gulf News, Datum unklar",
-       "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
+       "name": "ZDFheute, 22.12. 05:35 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/usa-kongress-gesetze-chiplieferungen-china-100.html"
+      },
+      {
+       "name": "Handelsblatt, 22.12. 01:23 Uhr",
+       "url": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html"
       }
      ]
     },
     {
      "region": "Welt",
      "topic": "Handel",
-     "head": "Trump bezeichnet Taiwan-Chips als chinesisch",
-     "text": "Vor dem Gipfel mit Südkoreas Präsident Lee sagte Trump am Freitag in Mar-a-Lago im Zusammenhang mit Exportkontrollen, in Taiwan gefertigte Chips seien made in China, und deutete an, sie nicht zu liefern. Taiwans Außenministerium wies das zurück. Einige asiatische Chipwerte gaben am Montag nach. Die Unsicherheit trifft vor allem TSMC, das die meisten Hochleistungschips für Nvidia fertigt.",
+     "head": "Asiens Chipaktien fallen nach dem US-Votum",
+     "text": "Am Dienstagmorgen verlieren SK Hynix rund 5 Prozent, Samsung rund 3 Prozent und Tokyo Electron ebenfalls rund 3 Prozent. Der Kospi gibt etwa 2 Prozent nach, der Nikkei nur leicht. Anleger fürchten, dass auch Hersteller aus verbündeten Ländern Geschäft in China verlieren. An der Wall Street hatten am Montag schon die Ausrüster KLA und Applied Materials 3,8 und 3,2 Prozent eingebüßt.",
      "sources": [
       {
-       "name": "AP über News4Jax, 21.12. 06:20 Uhr",
-       "url": "https://www.news4jax.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
-      }
-     ]
-    },
-    {
-     "region": "Japan",
-     "topic": "Politik",
-     "head": "Japan beschließt Aufrüstung auf 3 Prozent der Wirtschaftsleistung",
-     "text": "Das Kabinett billigte am Freitag eine neue Sicherheitsstrategie mit mehr als 66,3 Billionen Yen Verteidigungsausgaben in fünf Jahren, 2031 sollen es rund 3 Prozent des BIP sein. Geplant sind Kredite und Subventionen für die Rüstungsindustrie, 75 Prozent Eigenfertigung und Waffenexporte von 1 Billion Yen bis etwa 2035. Am Montag stiegen Mitsubishi Heavy um 8,3 und Kawasaki Heavy um 6,9 Prozent.",
-     "sources": [
-      {
-       "name": "AP über WPXI, 18.12. 16:38 Uhr",
-       "url": "https://www.wpxi.com/news/business/japan-adopts/TFS72D6FDA4CHO42SBZFSZVYFA/"
+       "name": "Investing.com über Yahoo Finance, 22.12. 05:42 Uhr",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html"
       },
       {
-       "name": "AP über News4Jax, 21.12. 06:20 Uhr",
-       "url": "https://www.news4jax.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
-      }
-     ]
-    },
-    {
-     "region": "China",
-     "topic": "Zinsen",
-     "head": "Peking hält Leitzinsen trotz Konjunkturflaute",
-     "text": "Die chinesische Zentralbank ließ am Montag den einjährigen Referenzzins bei 3,0 und den fünfjährigen bei 3,5 Prozent, zum 19. Mal in Folge und wie erwartet. Schwache Nachfrage, die Immobilienkrise und sinkende Investitionen sprechen für Senkungen, doch schmale Bankmargen und die Zinserhöhungen von Fed, EZB und Bank of Japan bremsen. Für 2027 hat Peking eine angemessen lockere Geldpolitik angekündigt.",
-     "sources": [
-      {
-       "name": "Investing.com, 21.12.",
-       "url": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394"
+       "name": "CNBC, 22.12. 06:15 Uhr",
+       "url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
       },
       {
-       "name": "Reuters über KELO, 20.12.",
-       "url": "https://kelo.com/2026/12/20/china-holds-lending-benchmarks-in-december-for-19th-successive-month/"
-      }
-     ]
-    },
-    {
-     "region": "USA",
-     "topic": "Regulierung",
-     "head": "Senat besetzt CFPB, SEC und CFTC neu",
-     "text": "In der Nacht zum Sonntag bestätigte der Senat mit 50 zu 47 Stimmen den Capital-One-Manager und langjährigen Kritiker Brian Johnson als Chef der Verbraucherschutzbehörde für Finanzen CFPB, dazu je zwei neue Mitglieder für SEC und CFTC. Johnson hat nach Amtsantritt 60 Tage, um über den Plan zu entscheiden, zwei Drittel der Stellen zu streichen. Für Banken bedeutet das voraussichtlich deutlich weniger Aufsicht und Durchsetzung, bevor im Januar die Demokraten den Kongress übernehmen.",
-     "sources": [
-      {
-       "name": "Reuters über Investing.com, 20.12. 07:31 Uhr",
-       "url": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Unternehmen",
-     "head": "Vinci senkt Gewinnerwartung wegen französischer Sonderabgabe",
-     "text": "Der Baukonzern und Autobahnbetreiber Vinci teilte am späten Freitagabend mit, dass die höhere französische Abgabe auf Fernverkehrsinfrastruktur das Ergebnis 2026 mit rund 460 Millionen Euro belastet; gezahlt wird 2027. Damit senkt Vinci seine Gewinnprognose. Die Meldung kam nach Börsenschluss, die Aktie reagiert erst am Montag. Paris belastet in der Haushaltsnot gezielt Konzerne mit Staatskonzessionen.",
-     "sources": [
-      {
-       "name": "dpa-AFX über ariva, 20.12. 20:35 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12247581"
+       "name": "finanzen.net, 21.12. 22:32 Uhr",
+       "url": "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Unternehmen",
-     "head": "Tesla will in Grünheide Tausende einstellen",
-     "text": "Werksleiter André Thierig kündigte am Wochenende an, für den Ausbau der Fabrik bei Berlin voraussichtlich Tausende neue Mitarbeiter einzustellen; derzeit arbeiten dort rund 13.000 Menschen. Eine genaue Zahl nannte er nicht. Es wäre eine Kehrtwende nach dem Stellenabbau zu Jahresbeginn und ein Gegensatz zu den Kürzungsplänen bei Audi.",
+     "head": "VW: Warnstreiks ab Januar beschlossen",
+     "text": "Nach zwei ergebnislosen Verhandlungsrunden hat die Tarifkommission der IG Metall am Montag einstimmig für Warnstreiks gestimmt. Die Friedenspflicht endet am 31. Dezember, Termine will die Gewerkschaft im neuen Jahr nennen; die dritte Runde ist für den 7. Januar angesetzt. Nach Gewerkschaftsangaben will VW die Gehälter bis 2030 einfrieren, der Konzern verweist auf seine angespannte Finanzlage. Produktionsausfälle kämen für VW mitten im Abbau von 50.000 Stellen.",
      "sources": [
       {
-       "name": "dpa-AFX über ariva, 20.12. 20:35 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12247581"
+       "name": "ZDFheute, 21.12. 16:25 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/vw-volkswagen-warnstreik-2027-ig-metall-100.html"
+      },
+      {
+       "name": "dpa-AFX über ariva, 21.12. 15:20 Uhr",
+       "url": "https://www.ariva.de/news/ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei-12248467"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Regulierung",
+     "head": "Verbrenner-Aus und „Made in Europe“ bleiben offen",
+     "text": "Die EU-Staaten haben sich nicht auf neue Zulassungsregeln für Verbrenner geeinigt, teilte die irische Ratspräsidentschaft am Montag mit. Die Kommission will den CO2-Ausstoß ab 2035 nur noch um 90 statt um 100 Prozent senken lassen. Umstritten ist auch, ob E-Autos mit Teilen aus Japan und Südkorea staatliche Förderung bekommen dürfen, Frankreich ist dagegen. Ab Januar verhandelt Litauen weiter, danach muss noch das Parlament zustimmen; für die Hersteller bleibt die Planung unsicher.",
+     "sources": [
+      {
+       "name": "dpa-AFX über ariva, 21.12. 13:13 Uhr",
+       "url": "https://www.ariva.de/news/roundup-verbrenner-aus-und-made-in-europe-bleiben-2027-12248265"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Energie",
+     "head": "Öl schließt fester, Prognosen zeigen nach unten",
+     "text": "Brent legte am Montag um 0,66 Prozent auf 90,61 Dollar zu, US-Öl zur Lieferung im Februar kostete 81,64 Dollar. Im Handelsverlauf lag Brent zeitweise im Minus. Gestützt wird der Preis von den Angriffen auf Schiffe und auf den Süden Saudi-Arabiens, wo die Raffinerie Jazan mit 400.000 Barrel Tageskapazität steht. Goldman Sachs und Bank of America rechnen für 2027 dennoch nur mit rund 80 Dollar; seit Jahresbeginn ist Brent um etwa 49 Prozent teurer geworden.",
+     "sources": [
+      {
+       "name": "CNBC, 22.12. 00:41 Uhr",
+       "url": "https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Konjunktur",
-     "head": "Einzelhandel: Weihnachtsgeschäft bleibt schwach",
-     "text": "Laut einer am Sonntag veröffentlichten Umfrage des Handelsverbands HDE unter 300 Händlern sind mehr als zwei Drittel mit ihren Umsätzen unzufrieden. Die Woche vor dem vierten Advent gilt als die umsatzstärkste des Jahres. Schon die Vorwoche war schwach, der HDE erwartet nominal nur 2 Prozent Plus, real bleibt kaum Wachstum.",
+     "head": "ifo: Stellenabbau setzt sich fort",
+     "text": "Das Beschäftigungsbarometer sank im Dezember von 94,7 auf 93,4 Punkte, den zweiten Monat in Folge, wie das ifo-Institut am Montag mitteilte. In der Industrie hat der Druck zum Stellenabbau deutlich zugenommen, vor allem bei den Autoherstellern; nur die Elektroindustrie stellt noch ein. Auch Dienstleister und Händler planen mit weniger Personal. Der Aufschwung kommt damit am Arbeitsmarkt nicht an, laut ifo dürfte das Anfang 2027 so weitergehen.",
      "sources": [
       {
-       "name": "dpa-AFX über ariva, 20.12. 20:35 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12247581"
+       "name": "ifo Institut, 21.12.",
+       "url": "https://www.ifo.de/en/facts/2026-12-21/companies-germany-plan-more-job-cuts-december-2026"
       },
       {
-       "name": "ZDFheute, 13.12. 16:13 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html"
+       "name": "Yahoo Finance Deutschland, 21.12. 08:40 Uhr",
+       "url": "https://de.finance.yahoo.com/nachrichten/ifo-barometer-sinkt-stellenabbau-droht-074058175.html"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Unternehmen",
+     "head": "EU-Automarkt wächst, VW nicht",
+     "text": "Im November wurden in der EU 956.606 Autos neu zugelassen, 7,8 Prozent mehr als ein Jahr zuvor, meldete der Verband Acea am Dienstagmorgen. Der Anteil reiner Elektroautos stieg in den ersten elf Monaten von 16,9 auf 24,2 Prozent, Benziner und Diesel verloren gut ein Viertel. BYD steigerte seinen Absatz seit Januar um 145 Prozent auf 271.471 Autos und liegt damit vor Tesla mit 227.525. Der VW-Konzern bleibt mit 2,71 Millionen Autos klar vorn, schrumpft aber leicht und verliert so Marktanteile.",
+     "sources": [
+      {
+       "name": "dpa-AFX über onvista, 22.12. 06:05 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-22-e-auto-nachfrage-treibt-eu-automarkt-weiter-an-0-10-26595778"
+      },
+      {
+       "name": "Handelsblatt, 22.12. 06:00 Uhr",
+       "url": "https://www.handelsblatt.com/politik/deutschland/neuzulassungen-e-autos-in-der-eu-gefragt-byd-und-tesla-legen-stark-zu/100279636.html"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Unternehmen",
+     "head": "Telekom plant KI-Rechenzentrum für Milliarden in Schweinfurt",
+     "text": "Die Telekom und der Freistaat Bayern haben am Montag Pläne für ein KI-Rechenzentrum auf einem früheren US-Kasernengelände vorgestellt, die erste Stufe soll 2027 laufen. Die Kosten nennt der Konzern nicht. Er bewirbt sich damit bis 30. Dezember um EU-Fördergeld, das mindestens 100.000 Chips voraussetzt, will aber auch ohne Zuschlag bauen. Das wäre mehr als die geschätzt 40.000 bis 50.000 Chips, die bisher in ganz Deutschland stehen; Arbeitsplätze vor Ort entstehen laut Fachleuten nur begrenzt.",
+     "sources": [
+      {
+       "name": "ZDFheute, 21.12. 15:30 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/telekom-kuenstliche-intelligenz-gigafactory-schweinfurt-100.html"
+      },
+      {
+       "name": "dpa-AFX über finanzen.net, 21.12. 13:52 Uhr",
+       "url": "https://www.finanzen.net/nachricht/aktien/roundup-2-telekom-plant-milliardenschwere-ki-gigafactory-in-bayern-00-16127375"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Regulierung",
+     "head": "US-Aufseher legen Reform der Bankenliquidität auf Eis",
+     "text": "Die US-Bankenaufsicht verfolgt die geplante Überarbeitung der Liquiditätsregeln nicht weiter, berichtete Reuters am Montag unter Berufung auf Insider. Anlass der Reform war der Zusammenbruch der Silicon Valley Bank 2023. Gebremst haben Streit in der Fed-Spitze und konkurrierende Vorhaben, unter dieser Regierung gilt eine Wiederaufnahme als unwahrscheinlich. Den Großbanken entgeht damit die Aussicht, weniger Staatsanleihen halten zu müssen und mehr Kredite vergeben zu können.",
+     "sources": [
+      {
+       "name": "Reuters über Investing.com, 21.12.",
+       "url": "https://www.investing.com/news/economy-news/exclusiveus-bank-regulators-shelve-longawaited-liquidity-rules-sources-say-5097796"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Unternehmen",
+     "head": "Imperial Brands lehnt auch 29 Milliarden Pfund ab",
+     "text": "Der Tabakkonzern hat am Montag das vierte Übernahmeangebot von Altria und Japan Tobacco einstimmig zurückgewiesen. Geboten waren 38,50 Pfund je Aktie, mit Dividenden bis zu 39,77 Pfund. Imperial hält das für deutlich zu niedrig, Analysten rechnen laut Handelsblatt trotzdem mit einer Einigung. Bis Donnerstag müssen die Bieter erklären, ob sie ein verbindliches Angebot vorlegen.",
+     "sources": [
+      {
+       "name": "Reuters über onvista, 21.12. 17:45 Uhr",
+       "url": "https://onvista.de/news/2026/12-21-imperial-brands-lehnt-auch-viertes-kaufangebot-von-altria-ab-0-20-26595633"
+      },
+      {
+       "name": "Handelsblatt, 21.12. 16:25 Uhr",
+       "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/tabakkonzern-imperial-brands-lehnt-auch-das-vierte-uebernahmeangebot-ab/100279372.html"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Regulierung",
+     "head": "Lockerere Abgasregeln treiben Lkw-Aktien",
+     "text": "Die US-Umweltbehörde EPA hat schon am Freitag die Abgasvorschriften für schwere Lkw entschärft, die Börse reagierte am Montag: Daimler Truck gewann 5,3 Prozent, Traton 3,5 Prozent. Hersteller müssen kürzer für Abgastechnik garantieren und dürfen Motoren, die den Grenzwert verfehlen, ab Modelljahr 2027 gegen Strafzahlung weiter verkaufen. Die Behörde beziffert die Ersparnis auf bis zu 6.000 Dollar je Fahrzeug, das ist ihre eigene Rechnung.",
+     "sources": [
+      {
+       "name": "EPA, 18.12.",
+       "url": "https://www.epa.gov/newsreleases/trump-epa-finalizes-18-billion-savings-american-truckers-through-commonsense-reforms"
+      },
+      {
+       "name": "dpa-AFX über ariva, 21.12. 17:57 Uhr",
+       "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+      }
+     ]
+    },
+    {
+     "region": "Südkorea",
+     "topic": "Konjunktur",
+     "head": "Koreas Chip-Exporte mehr als verdreifacht",
+     "text": "Südkorea hat in den ersten 20 Dezembertagen Chips für 39,27 Milliarden Dollar ausgeführt, 237 Prozent mehr als im Vorjahr, wie am Montag veröffentlichte Daten zeigen. Halbleiter machen damit fast die Hälfte aller Exporte aus. Der Kospi stieg am Montag um 2,72 Prozent, gab am Dienstagmorgen aber einen großen Teil wieder ab. Die Zahlen belegen den KI-Boom, zeigen aber auch, wie stark das Land inzwischen von einer einzigen Branche abhängt.",
+     "sources": [
+      {
+       "name": "Korea JoongAng Daily, 21.12. 09:34 Uhr",
+       "url": "https://www.koreajoongangdaily.com/business/kospi-jumps-nearly-3-as-sentiment-rises-with-robust-export-data/13033873"
+      },
+      {
+       "name": "Investing.com über Yahoo Finance, 22.12. 05:42 Uhr",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html"
       }
      ]
     }
@@ -335,13 +397,14 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 21.12.2026, 06:53 Uhr deutscher Zeit. Kurse: Schluss vom 18.12.2026.",
-  "Kurse sowie Gewinner und Verlierer sind dieselben wie in der Samstags- und Sonntagsausgabe, da seit Freitag in Europa und den USA nicht gehandelt wurde. Asien-Werte vom Montagmorgen stammen aus dem AP-Bericht.",
-  "Keine veröffentlichten Quartalszahlen seit der Sonntagsausgabe, deshalb fehlt dieser Abschnitt.",
-  "Hormus: Die beiden Treffer vom Sonntag sind nur über Gulf News belegt, das nicht zur Quellenliste gehört; den Ölanstieg am Montag bestätigt AP.",
-  "Trump-Äußerung zu Taiwan: Datum Freitag laut mehreren Berichten, AP nennt kein Datum.",
-  "Vinci, Tesla und HDE nur aus dem dpa-AFX-Wochenendüberblick belegt; die genaue Höhe der Vinci-Prognosesenkung ist nicht bekannt. Die HDE-Umfrage vom Sonntag nennt keine genaue Prozentzahl.",
-  "Senat: Die Ablehnung des FTC-Kandidaten Mufarrige ist nur aus nicht zugelassenen Quellen belegt und wurde weggelassen.",
-  "Weggelassen: Fusion von TK und HEK (geringe Marktwirkung), Huthi-Drohung und Südkorea-Gipfel (bereits in der Sonntagsausgabe)."
+  "Stand der Ausgabe: 22.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 21.12.2026.",
+  "Keine relevanten Quartalszahlen großer Konzerne seit der letzten Ausgabe gefunden, deshalb fehlt dieser Abschnitt.",
+  "Euro Stoxx 50: Die finanzen.at-Liste nennt nur zwei Verlierer mit Minus. Vinci fehlt dort, lag laut dpa-AFX aber am Montagnachmittag nach der Gewinnwarnung mit 2,6 Prozent im Minus; einen Schlusskurs habe ich nicht gefunden.",
+  "MSCI World: Die Tagesveränderung ist aus den Schlusskursen vom 18.12. (4.662,01) und 21.12. (4.697,38) berechnet. Für MSCI World, Shanghai und Taiex gibt es keine belastbare Gewinner- und Verliererliste.",
+  "Stärkste Bewegung: Verglichen wurden die gefundenen Schlussstände großer Indizes. Knapp hinter dem Taiex lag der Kospi mit 2,72 Prozent.",
+  "Die Asien-Kurse vom Dienstagmorgen sind Zwischenstände, die Quellen weichen leicht voneinander ab.",
+  "Nur aus einer Quelle belegt: Ölpreise, gescheiterte EU-Einigung und Liquiditätsregeln der US-Banken. Letztere beruhen auf anonymen Insidern.",
+  "Bei Reuters über Investing.com nennt die Seite keine Zeitzone, deshalb steht dort nur das Datum.",
+  "Die Quellen Focus Taiwan und Korea JoongAng Daily stehen nicht auf der Stammliste, sind aber eine Nachrichtenagentur und eine etablierte Zeitung."
  ]
 }
