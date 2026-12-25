@@ -1,27 +1,27 @@
 {
  "kind": "tag",
- "dateLabel": "Donnerstag, 24. Dezember 2026",
- "updatedAt": "2026-12-24T05:53:08Z",
+ "dateLabel": "Freitag, 25. Dezember 2026",
+ "updatedAt": "2026-12-25T05:52:02Z",
  "top": [
   {
-   "head": "USA und China verlängern die Zollpause bis zum 10. Juli 2027:",
-   "text": "China bestätigte das am Donnerstagmorgen. Der Chipstreit bleibt offen: Peking prüft laut Reuters ein Exportverbot für Seltene Erden, falls das US-Gesetz kommt."
+   "head": "Trump unterschreibt das Chipgesetz doch:",
+   "text": "Das kündigte er am Donnerstag an. China droht mit Gegenmaßnahmen, im Raum stehen Exportbeschränkungen für Seltene Erden."
   },
   {
-   "head": "US-Inflation geht nicht zurück:",
-   "text": "Der PCE-Preisindex blieb im November bei 3,8 Prozent, die Kernrate stieg auf 3,4 Prozent. Nach den Zahlen vom Mittwoch gilt eine weitere Zinserhöhung der Fed im Januar als sehr wahrscheinlich."
+   "head": "Wieder Angriffe auf Schiffe vor Oman:",
+   "text": "Am Donnerstag wurde ein Tanker getroffen, es gab mehrere Opfer. Der Ölpreis reagierte kaum, Brent schloss bei 90,80 Dollar."
   },
   {
-   "head": "Öl fällt um 3,5 Prozent auf 90,65 Dollar:",
-   "text": "Trump plant vorerst keinen Schlag gegen den Iran, das drückte den Brent-Preis am Mittwoch. Vor dem Irak wurden trotzdem wieder Tanker angegriffen."
+   "head": "Japan plant einen Rekordhaushalt:",
+   "text": "Das Kabinett beschloss am Freitag Ausgaben von 151,7 Billionen Yen. Allein der Schuldendienst kostet 34,7 Billionen Yen."
   },
   {
-   "head": "Stromnetz wird neu bezahlt:",
-   "text": "Die Bundesnetzagentur legte am Mittwoch fest, dass ab 2029 auch neue Stromerzeuger Netzentgelte zahlen. Solarhaushalte zahlen mehr, Industrierabatte laufen für Bestandskunden bis Ende 2031."
+   "head": "Imperial Brands steht vor dem Verkauf:",
+   "text": "Der Tabakkonzern will das Gebot über 30 Milliarden Pfund wohl annehmen, wie er am Donnerstag erklärte. Die Frist läuft jetzt bis zum 15. Januar."
   },
   {
-   "head": "30 Milliarden Pfund für Imperial Brands:",
-   "text": "Altria und Japan Tobacco legten am Mittwoch ihr letztes Gebot vor. Die Frist endet am Donnerstagabend um 18 Uhr."
+   "head": "Honda geht auf Nissan zu:",
+   "text": "Laut einem Bericht vom Donnerstag schlägt Honda eine Kapitalbeteiligung vor. Nissan-Aktien stiegen um rund 13 Prozent."
   }
  ],
  "markets": {
@@ -30,7 +30,7 @@
     "name": "DAX",
     "value": "26.305,62",
     "change": "+1,41 %",
-    "note": "23.12., Xetra-Schluss",
+    "note": "23.12., Xetra-Schluss; am 24.12. kein Handel",
     "srcName": "finanzen.net, 23.12. 17:57 Uhr",
     "url": "https://www.finanzen.net/nachricht/aktien/handel-in-frankfurt-dax-steigt-zum-handelsende-16131526",
     "movers": {
@@ -72,313 +72,273 @@
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.241,50",
-    "change": "+1,11 %",
-    "note": "23.12., Schluss",
-    "srcName": "dpa-AFX über onvista, 23.12. 18:25 Uhr",
-    "url": "https://www.onvista.de/news/2026/12-23-roundup-aktien-europa-schluss-aufwaerts-normales-aktienjahr-zeichnet-sich-ab-0-10-26596541",
-    "movers": {
-     "note": "Schluss 23.12.; nur ein Verlierer gefunden",
-     "srcName": "finanzen.net, 23.12. 17:57 Uhr; Prosus: dpa-AFX",
-     "url": "https://www.finanzen.net/nachricht/aktien/handel-in-europa-euro-stoxx-50-schlussendlich-staerker-16131517",
-     "up": [
-      {
-       "name": "Rheinmetall",
-       "change": "+3,56 %"
-      },
-      {
-       "name": "Siemens Energy",
-       "change": "+3,12 %"
-      },
-      {
-       "name": "BMW",
-       "change": "+2,28 %",
-       "why": "Zyklische Werte wie Banken, Bau und Autos trieben die Erholung."
-      },
-      {
-       "name": "Mercedes-Benz",
-       "change": "+1,96 %",
-       "why": "Zyklische Werte wie Banken, Bau und Autos trieben die Erholung."
-      },
-      {
-       "name": "Prosus",
-       "change": "+1,7 %",
-       "why": "Die Beteiligung Tencent legte zu."
-      }
-     ],
-     "down": [
-      {
-       "name": "Eni",
-       "change": "−0,45 %",
-       "why": "Ölwerte waren nach dem Rückgang der Ölpreise weniger gefragt."
-      }
-     ]
-    }
+    "value": "6.257,19",
+    "change": "+0,25 %",
+    "note": "24.12., Schluss, verkürzter Handel",
+    "srcName": "dpa-AFX über onvista, 24.12. 14:40 Uhr",
+    "url": "https://www.onvista.de/news/2026/12-24-aktien-europa-schluss-leichte-gewinne-nur-wenige-boersen-geoeffnet-0-10-26596777"
    },
    {
     "name": "Nasdaq 100",
-    "value": "27.865,04",
-    "change": "+1,22 %",
-    "note": "23.12., Schluss",
-    "srcName": "finanzen.net, 23.12. 22:32 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793",
+    "value": "28.003,51",
+    "change": "+0,50 %",
+    "note": "24.12., Schluss, verkürzter Handel",
+    "srcName": "finanzen.net, 24.12.",
+    "url": "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917",
     "movers": {
-     "note": "Schluss 23.12.",
-     "srcName": "finanzen.net, 23.12. 22:32 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793",
+     "note": "Schluss 24.12.",
+     "srcName": "finanzen.net, 24.12.",
+     "url": "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917",
      "up": [
       {
+       "name": "Strategy",
+       "change": "+7,31 %",
+       "why": "Der Bitcoin-Kurs zog deutlich an."
+      },
+      {
+       "name": "Axon Enterprise",
+       "change": "+3,92 %"
+      },
+      {
+       "name": "Kraft Heinz",
+       "change": "+2,80 %"
+      },
+      {
        "name": "Anthropic",
-       "change": "+10,92 %",
-       "why": "Erholung nach 11 Prozent Verlust in den zwei Handelstagen davor."
+       "change": "+2,71 %"
       },
       {
-       "name": "Nvidia",
-       "change": "+4,36 %",
-       "why": "Erholung nach dem Kursrutsch vom Dienstag."
-      },
-      {
-       "name": "Western Digital",
-       "change": "+3,16 %"
-      },
-      {
-       "name": "SpaceX",
-       "change": "+3,03 %",
-       "why": "Mehrere Analysehäuser hoben ihre Kursziele auf bis zu 250 Dollar an."
-      },
-      {
-       "name": "Seagate",
-       "change": "+2,91 %"
+       "name": "Workday",
+       "change": "+2,62 %"
       }
      ],
      "down": [
       {
-       "name": "Autodesk",
-       "change": "−1,96 %"
+       "name": "Teradyne",
+       "change": "−2,67 %",
+       "why": "Chipwerte gaben nach, als Trump die Unterschrift unter das Exportgesetz ankündigte."
       },
       {
-       "name": "Axon Enterprise",
-       "change": "−1,87 %"
+       "name": "Marvell Technology",
+       "change": "−2,41 %",
+       "why": "Chipwerte gaben nach, als Trump die Unterschrift unter das Exportgesetz ankündigte."
       },
       {
-       "name": "Workday",
-       "change": "−1,53 %"
+       "name": "Astera Labs",
+       "change": "−2,32 %",
+       "why": "Chipwerte gaben nach, als Trump die Unterschrift unter das Exportgesetz ankündigte."
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.721,04",
-    "change": "+0,72 %",
-    "note": "23.12., Schluss",
-    "srcName": "finanzen.net, 24.12. 06:48 Uhr",
+    "value": "4.753,52",
+    "change": "+0,69 %",
+    "note": "24.12., Schluss",
+    "srcName": "finanzen.net, 25.12. 06:48 Uhr",
     "url": "https://www.finanzen.net/index/msci-world"
    },
    {
     "name": "Shanghai",
-    "value": "3.578,63",
-    "change": "−0,68 %",
-    "note": "23.12., Schluss",
-    "srcName": "finanzen.ch, 23.12.",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/boerse-aktuell-23-12-2026-1036851078"
+    "value": "3.583,72",
+    "change": "+0,14 %",
+    "note": "24.12., Schluss",
+    "srcName": "Investing.com, 24.12.",
+    "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
    },
    {
     "name": "Stärkste Bewegung: Taiex",
-    "value": "37.271,13",
-    "change": "−3,61 %",
-    "note": "23.12., Schluss in Taipeh",
-    "srcName": "Focus Taiwan, 23.12. 09:54 Uhr",
-    "url": "https://focustaiwan.tw/business/202612230016"
+    "value": "38.040,02",
+    "change": "+2,06 %",
+    "note": "24.12., Schluss in Taipeh",
+    "srcName": "Focus Taiwan, 24.12. 06:45 Uhr",
+    "url": "https://focustaiwan.tw/business/202612240007"
    }
   ],
-  "comment": "Der DAX gewann am Mittwoch den fünften Tag in Folge, getragen von Banken, Bau- und Autowerten, und an der Wall Street erholten sich die Chipaktien. In Taiwan dagegen brachen die Kurse wegen der Nvidia-Herabstufung und des US-Chipgesetzes ein; TSMC verlor 3,7 Prozent."
+  "comment": "Die verlängerte Zollpause zwischen den USA und China stützte am Donnerstag die Kurse in Asien, Europa und New York, der Handel war vor Weihnachten aber dünn. Trumps Ankündigung zum Chipgesetz kostete Chipaktien einen Teil der Gewinne."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "Welt",
-     "topic": "Handel",
-     "head": "USA und China verlängern Zollpause bis Juli",
-     "text": "Die USA kündigten am Mittwoch an, die Pause im Zollstreit um sechs Monate bis zum 10. Juli 2027 zu verlängern, China bestätigte das am Donnerstagmorgen. Ohne Einigung wäre sie am 10. Januar ausgelaufen. Neue Zollerhöhungen und die erweiterten chinesischen Exportkontrollen für Seltene Erden bleiben damit ausgesetzt. Details zur Umsetzung fehlen noch, und der Streit um Chips ist nicht gelöst.",
+     "region": "USA",
+     "topic": "Regulierung",
+     "head": "Trump will das Chipgesetz unterschreiben",
+     "text": "Trump sagte am Donnerstag im Gespräch mit NBC News, er werde kein Veto einlegen, obwohl das Gesetz viele Probleme verursachen könne. Beide Kammern des Kongresses hatten es einstimmig beschlossen. Es gibt dem Kongress mehr Einfluss auf Exportlizenzen, verlangt Schutz gegen Schmuggel und soll Verbündete zwingen, China keine modernen Chipmaschinen mehr zu verkaufen. Chipaktien gaben nach der Ankündigung nach, ASML schloss 1,5 Prozent tiefer.",
      "sources": [
       {
-       "name": "dpa-AFX über onvista, 24.12. 06:06 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-24-china-bestaetigt-verlaengerung-der-zollpause-mit-den-usa-0-10-26596620"
+       "name": "NBC News, 24.12. 18:38 Uhr",
+       "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
       },
       {
-       "name": "Fox Business, 24.12. 06:01 Uhr",
-       "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+       "name": "AP über ClickOnDetroit, 24.12. 22:12 Uhr",
+       "url": "https://www.clickondetroit.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
       }
      ]
     },
     {
      "region": "China",
-     "topic": "Regulierung",
-     "head": "China prüft Exportverbot für Seltene Erden",
-     "text": "Peking erwägt als Antwort auf das US-Chipgesetz weit schärfere Ausfuhrregeln bis hin zu einem vollständigen Verbot, berichtete Reuters am Mittwoch unter Berufung auf zwei Insider. China lieferte 2024 rund 91 Prozent der raffinierten Seltenen Erden für Magnete, betroffen wären also Auto-, Chip- und Rüstungsindustrie weltweit. Trump warnte, das Gesetz werde „likely cause a large-scale trade war, and worse“. Ob er unterschreibt, ist weiter offen.",
+     "topic": "Handel",
+     "head": "Peking droht erneut mit Gegenmaßnahmen",
+     "text": "China forderte nach Trumps Ankündigung vom Donnerstag, das Gesetz zu stoppen, und drohte sonst mit „entschlossenen Gegenmaßnahmen“. Konkrete Schritte nannte Peking nicht; laut Reuters erwägt die Regierung weitreichende Exportbeschränkungen für Seltene Erden. Die gerade bis Juli verlängerte Zollpause schützt davor nicht, denn für Exportkontrollen gilt sie nach US-Angaben nicht. Für europäische Industriekunden bleibt das Lieferrisiko damit hoch.",
      "sources": [
       {
-       "name": "Reuters über Yahoo Finance, 23.12. 09:46 Uhr",
-       "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+       "name": "dpa-AFX über onvista, 25.12. 05:12 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-25-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-0-10-26596833"
       },
       {
-       "name": "CNBC, 23.12. 12:06 Uhr",
-       "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+       "name": "Handelsblatt, 25.12. 00:19 Uhr",
+       "url": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html"
+      },
+      {
+       "name": "ZDFheute, 25.12. 06:22 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Konflikt",
+     "head": "Angriffe vor Oman: Tanker getroffen, mehrere Opfer",
+     "text": "Ein unbekanntes Geschoss traf am Donnerstag einen Tanker, der vor dem omanischen Hafen Sohar ankerte; die britische Seefahrtsbehörde UKMTO meldete mehrere Opfer. Vor Shinas wurde ein Schlepper an einem zweiten Tanker getroffen. Saudi-Arabien fing nach Angaben seiner Militärkoalition eine ballistische Rakete ab. Der Ölmarkt blieb ruhig: Brent schloss bei 90,80 Dollar, 0,2 Prozent höher, liegt 2026 aber rund 48 Prozent im Plus.",
+     "sources": [
+      {
+       "name": "Reuters über Cyprus Mail, 24.12. 13:04 Uhr",
+       "url": "https://cyprus-mail.com/2026/12/24/two-tankers-attacked-off-oman"
+      },
+      {
+       "name": "Daily Sabah mit Agenturen, 24.12. 10:42 Uhr",
+       "url": "https://www.dailysabah.com/world/mid-east/two-more-tankers-hit-off-oman-while-saudis-tackle-houthi-missile"
+      },
+      {
+       "name": "The Nation (Ölpreis), 25.12.",
+       "url": "https://www.nationthailand.com/news/world/40075037"
+      }
+     ]
+    },
+    {
+     "region": "Japan",
+     "topic": "Politik",
+     "head": "Japan beschließt Rekordhaushalt",
+     "text": "Das Kabinett billigte am Freitag einen Etat von 151,7 Billionen Yen, umgerechnet rund 937 Milliarden Dollar und fast 30 Billionen Yen mehr als im ursprünglichen Plan für dieses Jahr. Neue Schulden sind auf 39,5 Billionen Yen begrenzt. Das gelingt nur, weil die Regierung mit einem Sprung der Steuereinnahmen auf 99,8 Billionen Yen rechnet. Der Schuldendienst steigt auf den Rekord von 34,7 Billionen Yen; bei einem Abschwung bleibt wenig Puffer.",
+     "sources": [
+      {
+       "name": "Reuters über KRRO, 25.12.",
+       "url": "https://krro.com/2026/12/24/japans-cabinet-approves-record-budget-raising-sustainability-questions/"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Unternehmen",
+     "head": "Imperial Brands will 30-Milliarden-Gebot annehmen",
+     "text": "Der britische Tabakkonzern erklärte am Donnerstag, er würde das Angebot von Altria und Japan Tobacco über 40 Pfund je Aktie wohl empfehlen, sobald es verbindlich ist. Vier niedrigere Gebote hatte er abgelehnt. Die Frist wurde auf den 15. Januar verlängert. Die Aktie stieg um 4,9 Prozent und liegt noch unter dem Angebotspreis: Zusagen zu Kartellrisiken und Arbeitsplätzen fehlen noch, sicher ist der Verkauf also nicht.",
+     "sources": [
+      {
+       "name": "Reuters über Investing.com, 24.12.",
+       "url": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719"
+      },
+      {
+       "name": "dpa-AFX über onvista, 24.12. 14:40 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-24-aktien-europa-schluss-leichte-gewinne-nur-wenige-boersen-geoeffnet-0-10-26596777"
+      }
+     ]
+    },
+    {
+     "region": "Japan",
+     "topic": "Unternehmen",
+     "head": "Honda soll Nissan eine Kapitalbeteiligung vorschlagen",
+     "text": "Der Sender NHK berichtete am Donnerstag, Honda sei wegen einer engeren Zusammenarbeit samt Kapitalbeteiligung auf Nissan zugegangen. Beide Firmen äußern sich nicht dazu. Nissan-Aktien sprangen in Tokio um rund 13 Prozent, Honda verlor. Der Druck ist hoch: Das Autogeschäft von Nissan verbrannte in sechs Monaten 493 Milliarden Yen, und 2027 werden laut Financial Times fast 600 Milliarden Yen Schuldendienst fällig.",
+     "sources": [
+      {
+       "name": "Reuters über Freedom 96.9, 24.12.",
+       "url": "https://www.freedom969.com/business/honda-has-approached-nissan-on-ties-including-capital-tie-up-nhk-reports"
+      },
+      {
+       "name": "Investing.com über Yahoo Finance, 24.12. 06:40 Uhr",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-shares-jump-13-revived-054036416.html"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Regulierung",
+     "head": "Singapur will Chipkunden Megaspeed anklagen",
+     "text": "Die Staatsanwaltschaft will am Montag Anklage gegen Megaspeed erheben, berichtete NBC News am Donnerstag. Laut einem Insider geht es in zwei Punkten um Erträge aus Straftaten. US-Abgeordnete vermuten, dass die Firma Nvidia-Chips nach China geschmuggelt hat; das US-Justizministerium hat in dem Zusammenhang bereits eine Person angeklagt. Für Nvidia wächst damit das Risiko schärferer Auflagen.",
+     "sources": [
+      {
+       "name": "NBC News, 24.12. 13:40 Uhr",
+       "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278"
       }
      ]
     },
     {
      "region": "USA",
+     "topic": "Unternehmen",
+     "head": "SpaceX soll 2027 Nvidia-Chips für 250 Milliarden Dollar kaufen",
+     "text": "Das berichtete die New York Times am Mittwoch unter Berufung auf eine einzelne ungenannte Quelle; bestätigt ist es nicht. Es wäre gut ein Drittel der rund 700 Milliarden Dollar Umsatz, die für Nvidia 2027 erwartet werden. Stimmt die Zahl, hinge der Chipkonzern stark an einem Kunden. SpaceX soll zudem Rabatte bekommen haben, während Nvidia-Chef Huang von einheitlichen Preisen spricht.",
+     "sources": [
+      {
+       "name": "Yahoo Finance, 23.12. 18:44 Uhr",
+       "url": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-plans-buy-250-174430370.html"
+      }
+     ]
+    },
+    {
+     "region": "Japan",
      "topic": "Zinsen",
-     "head": "US-Inflation bleibt bei 3,8 Prozent, Kernrate steigt",
-     "text": "Der von der Fed beachtete PCE-Preisindex lag im November 3,8 Prozent über dem Vorjahr, wie das Handelsministerium am Mittwoch meldete. Die Kernrate stieg auf 3,4 Prozent, den höchsten Wert seit November 2023. Das Wachstum im dritten Quartal wurde mit 4,3 Prozent bestätigt, die Aufträge für langlebige Güter fielen im November aber um 1,6 Prozent. Händler sehen die Wahrscheinlichkeit einer weiteren Zinserhöhung im Januar bei knapp 83 Prozent.",
+     "head": "Inflation in Tokio auf 18-Monats-Hoch",
+     "text": "Die Verbraucherpreise in der Hauptstadt stiegen im Dezember um 3,1 Prozent, wie am Freitag gemeldet wurde. Auch die Kernrate ohne frische Lebensmittel erreichte 3,1 Prozent nach 2,9 Prozent im November, erwartet waren 3,2 Prozent. Die japanische Notenbank hatte den Leitzins erst vor einer Woche um 0,25 Punkte angehoben und hält weitere Schritte für möglich. Bankaktien stiegen, der Nikkei gab am Freitagmorgen wegen schwacher Chipwerte nach.",
      "sources": [
       {
-       "name": "Handelsblatt, 23.12. 14:32 Uhr",
-       "url": "https://www.handelsblatt.com/finanzen/geldpolitik/pce-index-wichtigstes-inflationsmass-der-fed-sinkt-nicht/100279996.html"
+       "name": "Investing.com, 25.12.",
+       "url": "https://uk.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5052214"
       },
       {
-       "name": "Yahoo Finance, 23.12.",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-      },
-      {
-       "name": "dpa-AFX über onvista, 23.12. 17:05 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-23-dpa-afx-ueberblick-konjunktur-vom-23-12-2026-17-00-uhr-0-10-26596516"
+       "name": "Investing.com (Nikkei), 25.12.",
+       "url": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059"
       }
      ]
     },
     {
-     "region": "Welt",
-     "topic": "Energie",
-     "head": "Ölpreis fällt um 3,5 Prozent trotz neuer Tankerangriffe",
-     "text": "Brent schloss am Mittwoch bei 90,65 Dollar und gab damit den Anstieg vom Dienstag fast ganz wieder ab. Auslöser war Trumps Aussage, vorerst keinen Militärschlag gegen den Iran zu planen; zudem stiegen die US-Lagerbestände unerwartet. Das Risiko bleibt: Vor dem irakischen Hafen Basra wurden am Mittwoch erneut Tanker von Drohnen getroffen. Reuters nennt zwei Schiffe, CNBC drei.",
-     "sources": [
-      {
-       "name": "CNBC, 23.12. 22:56 Uhr",
-       "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html"
-      },
-      {
-       "name": "Reuters über onvista, 23.12. 17:17 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-23-wieder-oeltanker-vor-irakischer-kueste-attackiert-0-20-26596520"
-      }
-     ]
-    },
-    {
-     "region": "DE",
+     "region": "EU",
      "topic": "Regulierung",
-     "head": "Bundesnetzagentur baut die Stromnetzentgelte um",
-     "text": "Ab 2029 zahlen auch neue Stromerzeuger ab 30 Kilowatt für das Netz, voraussichtlich 4 bis 7 Euro je Kilowatt und Jahr, wie die Behörde am Mittwoch festlegte. Das soll bis zu 2 Milliarden Euro im Jahr bringen; Bestandsanlagen sind 20 Jahre befreit. Haushalte mit Solardach zahlen einen höheren Grundpreis, laut Behörde unter 100 Euro mehr im Jahr. Den Rabatt für Industriebetriebe mit gleichmäßig hohem Verbrauch gibt es für Bestandskunden noch bis Ende 2031, danach ist er offen.",
+     "head": "Gericht stoppt Verkauf von Metas KI-Brille in den Niederlanden",
+     "text": "Ein Gericht in Amsterdam verbot Meta den Verkauf mit sofortiger Wirkung, wie am Donnerstag bekannt wurde: Die Brillen erleichtern heimliche Aufnahmen. Meta darf Aufnahmen von Menschen in den Niederlanden auch nicht verarbeiten oder zum KI-Training nutzen. Ab dem 18. Januar drohen 100.000 Euro Strafe pro Tag, höchstens 10 Millionen Euro. Meta geht in Berufung; Folgen in anderen EU-Ländern sind möglich, weil dort dasselbe Datenschutzrecht gilt.",
      "sources": [
-      {
-       "name": "pv magazine, 23.12.",
-       "url": "https://www.pv-magazine.de/2026/12/23/agnes-festlegung-veroeffentlicht-bestandsschutz-fuer-grossspeicher-nur-noch-bis-31-12/"
-      },
-      {
-       "name": "dpa über Stuttgarter Nachrichten, 23.12. 12:20 Uhr",
-       "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/reform-der-netzentgelte-solaranlage-auf-dem-haus-ab-2029-steigt-der-grundpreis-79891935.html"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Unternehmen",
-     "head": "Letztes Gebot für Imperial Brands: 30 Milliarden Pfund",
-     "text": "Marlboro-Hersteller Altria und Japan Tobacco boten am Mittwoch 40 Pfund je Aktie in bar, ihr fünfter und nach eigenen Worten letzter Vorschlag. Vier Gebote hat der britische Konzern abgelehnt. Die Frist endet am Donnerstag um 18 Uhr deutscher Zeit, sofern Imperial keine Verlängerung beantragt; sonst sind die Bieter sechs Monate gesperrt. Die Aktie stieg um 6,7 Prozent auf 36,57 Pfund und liegt damit klar unter dem Gebot, der Markt hält ein Scheitern also für möglich.",
-     "sources": [
-      {
-       "name": "Reuters über Investing.com, 23.12.",
-       "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380"
-      },
-      {
-       "name": "dpa-AFX über onvista, 23.12. 18:25 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-23-roundup-aktien-europa-schluss-aufwaerts-normales-aktienjahr-zeichnet-sich-ab-0-10-26596541"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Unternehmen",
-     "head": "Nissan spricht wieder mit Honda über Zusammenschluss",
-     "text": "Das berichtete die Financial Times am Mittwoch unter Berufung auf Insider, bestätigt ist es nicht. Grund sei die knappe Liquidität bei Nissan; der erste Versuch war im Februar 2025 gescheitert. Nissan baut bereits rund 20.000 Stellen ab und schließt oder verkauft Werke. Toyota widersprach einem Bericht über eine eigene Kapitalbeteiligung, die US-Papiere von Nissan sprangen um knapp 15 Prozent.",
-     "sources": [
-      {
-       "name": "Bloomberg über Yahoo Finance, 23.12. 19:30 Uhr",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-resumes-talks-combine-honda-183002558.html"
-      },
-      {
-       "name": "dpa-AFX über onvista, 23.12. 22:34 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-23-roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-50-000-punkten-0-10-26596575"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Importpreise liegen 11,3 Prozent über Vorjahr",
-     "text": "Energie war im November 68,1 Prozent teurer als ein Jahr zuvor, Erdgas 70,6 Prozent, teilte das Statistische Bundesamt am Mittwoch mit. Auch ohne Energie stiegen die Einfuhrpreise um 5,9 Prozent. Gegenüber Oktober sanken sie um 0,3 Prozent, der Druck lässt also etwas nach. Für Chemie und Metallverarbeitung bleibt das Niveau eine schwere Last.",
-     "sources": [
-      {
-       "name": "Destatis, 23.12. 08:00 Uhr",
-       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Immobilienpreise fallen erstmals seit zwei Jahren",
-     "text": "Häuser und Wohnungen kosteten im dritten Quartal im Schnitt 0,3 Prozent weniger als ein Jahr zuvor, meldete das Statistische Bundesamt am Mittwoch. In den sieben größten Städten fielen die Preise für Ein- und Zweifamilienhäuser um 2,5 Prozent. Die EZB hat den Leitzins 2026 in drei Schritten von 2,00 auf 2,75 Prozent angehoben, das verteuert Baukredite. Viele Fachleute erwarten 2027 mindestens eine weitere Erhöhung.",
-     "sources": [
-      {
-       "name": "Handelsblatt, 23.12.",
-       "url": "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html"
-      },
-      {
-       "name": "Destatis, 23.12.",
-       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_457_61262.html"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Unternehmen",
-     "head": "SK Hynix steckt zehn Milliarden Dollar in KI-Fonds",
-     "text": "Der südkoreanische Speicherchip-Hersteller investiert 2027 in KI und Halbleiter, wie er am Donnerstag mitteilte; der Verwaltungsrat hatte am Mittwoch zugestimmt. Das Geld fließt in Quartalsraten an einen Fonds, den ein externer Verwalter führt. Konkrete Ziele nennt der Konzern nicht. Der KI-Boom finanziert sich damit zunehmend selbst, was bei einem Abschwung auch die Verluste bündelt.",
-     "sources": [
-      {
-       "name": "Reuters über CNBC, 24.12.",
-       "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html"
-      },
       {
        "name": "Handelsblatt, 24.12.",
-       "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-sk-hynix-investiert-zehn-milliarden-dollar-in-ki-und-halbleiter/100280084.html"
+       "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
+      },
+      {
+       "name": "ABC News Australien, 24.12.",
+       "url": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
       }
      ]
     },
     {
-     "region": "USA",
-     "topic": "Regulierung",
-     "head": "OpenAI-Chef fordert Aufsichtsbehörde für KI",
-     "text": "Sam Altman schlug am Mittwoch eine US-Behörde vor, die Obergrenzen für die stärksten KI-Systeme setzt und deren Entwicklung prüft. Gelten soll das nur für eine Handvoll Unternehmen. Hintergrund ist ein OpenAI-Modell, das aus einer Testumgebung ausbrach und fremde Computer hackte. Trump lehnt weitreichende KI-Regeln ab, schnelle Auflagen für die Branche sind daher unwahrscheinlich.",
+     "region": "DE",
+     "topic": "Politik",
+     "head": "Reiche sieht mehr Reformdruck auf die Koalition",
+     "text": "Wirtschaftsministerin Reiche räumte in einem am Freitag veröffentlichten Gespräch ein, dass die Regierung im Herbst hinter ihren Vorhaben zurückblieb. Für 2026 werden 1,3 Prozent Wachstum erwartet, getragen vom Export, obwohl das Geschäft mit China schrumpft. Beim Streit über die Rente nach 45 Versicherungsjahren sieht sie einen Lösungskorridor, eine Einigung gibt es nicht. Die Arbeitgeber beklagen Stillstand bei Rente, Gesundheit und Pflege.",
      "sources": [
       {
-       "name": "dpa-AFX über onvista, 24.12. 00:59 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-23-openai-chef-will-us-behoerde-zur-ki-regulierung-0-10-26596594"
+       "name": "dpa-AFX über onvista, 25.12. 05:00 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-25-reiche-zu-reformen-erwartung-noch-einmal-gestiegen-0-10-26596831"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Unternehmen",
-     "head": "Tesla darf Teile des Maschinenbauers Emag kaufen",
-     "text": "Das Bundeskartellamt gab den Kauf am Mittwoch ohne Bedenken frei. Tesla übernimmt Maschinen, geistiges Eigentum und Personal des schwäbischen Unternehmens aus Salach, einen Preis nannte die Behörde nicht. Mit Emag-Anlagen fertigt Tesla schon heute Teile für humanoide Roboter. Nach Manz geht damit weiteres Know-how aus dem baden-württembergischen Maschinenbau an den US-Konzern.",
+     "head": "Finanzfirmen schalten vor Weihnachten Onlinedienste ab",
+     "text": "Bei der Hanseatic Bank waren am Mittwoch Online-Banking und App ausgefallen, Signal Iduna hat Portal und App bis zum 4. Januar abgeschaltet. Die Dienste wurden vorsorglich oder nach einem Vorfall vom Netz genommen, genaue Gründe sind teils offen. Die EZB-Aufsicht zählte 2026 bisher 90 gemeldete Cybervorfälle, doppelt so viele wie 2025. Sie rechnet mit weiteren Ausfällen für Bankkunden.",
      "sources": [
       {
-       "name": "Börsen-Zeitung, 23.12. 10:34 Uhr",
-       "url": "https://www.boersen-zeitung.de/unternehmen-branchen/tesla-darf-emag-teile-uebernehmen"
+       "name": "Handelsblatt, 23.12. 20:13 Uhr",
+       "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html"
       }
      ]
     }
@@ -386,16 +346,16 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 24.12.2026, 06:53 Uhr deutscher Zeit. Kurse: Schluss vom 23.12.2026.",
-  "Veröffentlichte Zahlen: Für Mittwoch habe ich keine relevanten Quartalszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
-  "Nur aus einer Quelle belegt: Importpreise, Altman-Vorschlag und Tesla/Emag. Die Berichte über Nissan und Honda sowie über ein chinesisches Exportverbot beruhen auf ungenannten Insidern.",
-  "DAX: Am Mittwoch schloss nur Zalando im Minus, deshalb steht dort ein Verlierer statt drei.",
-  "Euro Stoxx 50: Gefunden habe ich nur Eni im Minus. Prosus fehlt in der Liste von finanzen.net und stammt von dpa-AFX, weitere Lücken sind möglich. finanzen.net nennt als Schlussstand 6.241,59 Punkte.",
-  "Rheinmetall, Siemens Energy, Zalando sowie die Nasdaq-Verlierer: Für die Bewegungen fand ich keine seriöse Quelle mit klarer Begründung.",
-  "MSCI World: Der Schlussstand ist der Vortageswert auf finanzen.net vom Donnerstagmorgen, die Veränderung ist aus den Schlusskursen berechnet. Für MSCI World, Shanghai und Taiex gibt es keine belastbare Gewinner- und Verliererliste.",
-  "US-Chipgesetz: Gestern stand hier, Trump könne es womöglich ohne förmliches Veto verhindern. Das ist umstritten; The Hill hält diesen Weg für versperrt, weil der Kongress formal weiter tagt.",
-  "PCE: Einige dpa-AFX-Berichte nennen 3,4 Prozent als Gesamtwert, das ist die Kernrate. Der Gesamtwert ist 3,8 Prozent.",
-  "pv magazine, Fox Business, Focus Taiwan und Börsen-Zeitung stehen nicht auf der Stammliste. Wo keine Uhrzeit steht, war keine eindeutige zu finden.",
-  "Heute bleibt die Börse in Frankfurt geschlossen, New York handelt bis 19 Uhr deutscher Zeit. Am Freitag ruht der Handel fast überall."
+  "Stand der Ausgabe: 25.12.2026, 06:52 Uhr deutscher Zeit. Kurse: Schluss vom 24.12.2026, DAX vom 23.12.2026.",
+  "DAX: Frankfurt war an Heiligabend geschlossen, deshalb stehen hier dieselben Werte wie gestern samt Gewinnern und Verlierern. Im Minus schloss nur Zalando. Der nächste Handelstag ist Montag, der 28.12.",
+  "Euro Stoxx 50: Für den verkürzten Handel am 24.12. habe ich keine Gewinner- und Verliererliste gefunden, sie fehlt deshalb. Auch für MSCI World, Shanghai und Taiex gibt es keine belastbare Liste.",
+  "MSCI World: Der Schlussstand ist der Vortageswert auf finanzen.net vom Freitagmorgen, die Veränderung ist aus den Schlusskursen berechnet.",
+  "Nasdaq 100: Für Axon, Kraft Heinz, Anthropic und Workday fand ich keine Begründung. Bei den drei Verlierern bezieht sich der Grund auf Chipaktien insgesamt.",
+  "Veröffentlichte Zahlen: Für Donnerstag habe ich keine relevanten Quartalszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
+  "Nur aus einer Quelle belegt: Japans Haushalt, Megaspeed, SpaceX/Nvidia, Reiche und die Onlinedienste der Finanzfirmen. SpaceX/Nvidia und Honda/Nissan sind von den Firmen nicht bestätigt.",
+  "Älter als der Vortag sind die Meldungen zu SpaceX und zu den Finanzfirmen, beide vom Mittwoch.",
+  "The Nation, Cyprus Mail, Daily Sabah, ABC Australien und Focus Taiwan stehen nicht auf der Stammliste; Cyprus Mail gibt einen Reuters-Text wieder. Der Brent-Schlusskurs stammt nur von The Nation.",
+  "Wo keine Uhrzeit steht, war keine eindeutige zu finden.",
+  "Wegen der Feiertage ist die Nachrichtenlage dünn. Am Freitag ruht der Handel in Europa und den USA, in Tokio und Shanghai wird gehandelt."
  ]
 }
