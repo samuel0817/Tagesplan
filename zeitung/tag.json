@@ -1,27 +1,27 @@
 {
  "kind": "tag",
- "dateLabel": "Samstag, 26. Dezember 2026",
- "updatedAt": "2026-12-26T05:51:13Z",
+ "dateLabel": "Sonntag, 27. Dezember 2026",
+ "updatedAt": "2026-12-27T05:51:08Z",
  "top": [
   {
-   "head": "China verschärft den Ton im Chipstreit:",
-   "text": "Das Handelsministerium drohte am Freitag mit Gegenmaßnahmen und macht die USA für mögliche Lieferausfälle verantwortlich. Aktien von Förderern Seltener Erden sprangen an."
+   "head": "Chinas Industrie verliert Schwung:",
+   "text": "Die Gewinne stiegen im November nur noch um 4,9 Prozent, die Autobauer verdienten seit Januar 28,5 Prozent weniger, wie am Sonntag gemeldet wurde."
   },
   {
-   "head": "Wieder ein Tanker im Golf getroffen:",
-   "text": "Am Freitag schlug ein Geschoss vor Saudi-Arabien ein. Durch Hormus fließen nur etwa 70 Prozent der Ölmenge von vor dem Krieg."
+   "head": "Keine Entspannung in Hormus:",
+   "text": "Iran meldete am Samstag vier brennende Tanker und sieht keine ernsthaften Verhandlungen mit den USA. Bestätigt sind die Treffer nicht."
   },
   {
-   "head": "China will die Konjunktur stützen:",
-   "text": "Das Finanzministerium kündigte am Freitag höhere Staatsausgaben für 2027 an, nannte aber keine Summe."
+   "head": "Der Irak wird zum Risiko fürs Öl:",
+   "text": "Eine proiranische Miliz drohte am Samstag der US-Botschaft in Bagdad. Tankerangriffe haben laut Regierung über 700 Millionen Dollar Schaden angerichtet."
   },
   {
-   "head": "Deutsche Industrie schrumpft weiter:",
-   "text": "Der BDI erwartet für 2026 ein Produktionsminus von 1,5 Prozent, das fünfte in Folge, wie am Samstag gemeldet wurde."
+   "head": "Raketen auf Riad:",
+   "text": "Beim Angriff der Huthi starben am Samstag zwei Menschen. Die Miliz will zwei Kraftwerke getroffen haben, Schäden an Ölanlagen wurden nicht gemeldet."
   },
   {
-   "head": "Autokonzerne verdienen ein Drittel weniger:",
-   "text": "Laut einer EY-Auswertung vom Freitag drücken sie den Gewinn der 100 größten Börsenkonzerne ins Minus, obwohl deren Umsatz steigt."
+   "head": "SK Hynix legt bei KI-Speicher vor:",
+   "text": "Der Nvidia-Zulieferer startete laut Mitteilung vom Sonntag die Fertigung von HBM4E, zunächst wohl vor allem für Kundenmuster."
   }
  ],
  "markets": {
@@ -156,7 +156,7 @@
     "url": "https://www.investing.com/indices/szse-component-historical-data"
    }
   ],
-  "comment": "Am Freitag wurde wegen Weihnachten fast nur in Tokio und auf dem chinesischen Festland gehandelt. Dort belastete das US-Chipgesetz die Technologiewerte, der Nikkei verlor 0,6 Prozent."
+  "comment": "Am Samstag wurde nirgends an den großen Börsen gehandelt, deshalb stehen hier die letzten Schlusskurse vor dem Wochenende. Montag ist der erste Handelstag, an dem Europa und die USA auf Chipstreit, Tankerangriffe und Chinas Gewinnzahlen reagieren können."
  },
  "sections": [
   {
@@ -164,185 +164,181 @@
    "items": [
     {
      "region": "China",
-     "topic": "Handel",
-     "head": "Chipgesetz: Peking macht die USA für Lieferausfälle verantwortlich",
-     "text": "Das chinesische Handelsministerium kündigte am Freitag „entschlossene Gegenmaßnahmen“ an, falls das US-Chipgesetz in Kraft tritt. Für Störungen der Lieferketten müsse dann Washington geradestehen. Eine Bestätigung, dass Trump schon unterschrieben hat, war bis Samstagmorgen nicht zu finden. Anleger wetten auf Exportbeschränkungen für Seltene Erden: China Rare Earth stieg am Freitag zeitweise um 10 Prozent, während Chipwerte in Shenzhen fielen.",
+     "topic": "Konjunktur",
+     "head": "Chinas Industriegewinne wachsen kaum noch, Autobauer brechen ein",
+     "text": "Die Gewinne der größeren Industriefirmen stiegen im November nur noch um 4,9 Prozent, nach 20,1 Prozent im Oktober, wie das Statistikamt am Sonntag meldete. In der Autobranche fielen sie von Januar bis November um 28,5 Prozent, weil der Absatz im Inland um 23 Prozent einbrach. Die Elektronikbranche verdiente dank KI mehr als doppelt so viel und trägt rund zwei Drittel des Zuwachses. Die Autobauer weichen ins Ausland aus: Der Export stieg um gut 62 Prozent auf über zehn Millionen Fahrzeuge, was den Druck auf europäische Hersteller erhöht.",
      "sources": [
       {
-       "name": "Reuters über Investing.com, 25.12.",
-       "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+       "name": "Reuters über Investing.com, 27.12. 02:39 Uhr",
+       "url": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175"
       },
       {
-       "name": "Investing.com, 25.12.",
-       "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
+       "name": "dpa-AFX über onvista, 27.12. 04:22 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-27-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-0-10-26597114"
       }
      ]
     },
     {
      "region": "Welt",
      "topic": "Konflikt",
-     "head": "Tanker vor Saudi-Arabien getroffen, Streit über Minen in Hormus",
-     "text": "Ein Geschoss traf am Freitag einen Tanker rund 66 Seemeilen vor Al Jubail; das Feuer ist gelöscht, die Besatzung unverletzt. Irans Revolutionsgarden meldeten am selben Tag zwei brennende Tanker nach Minentreffern in der Straße von Hormus, US-Finanzminister Bessent nennt solche Angaben gelogen. Zuletzt kamen dort laut Kpler 11,9 Millionen Barrel Öl am Tag durch, etwa 70 Prozent des Vorkriegsniveaus. Der Ölmarkt war am Freitag geschlossen und kann erst nach den Feiertagen reagieren.",
+     "head": "Hormus: Iran meldet vier brennende Tanker und sieht keine ernsthaften Verhandlungen",
+     "text": "Irans Militär erklärte am Samstag, vier Tanker seien nahe der Straße von Hormus nach Minentreffern in Brand geraten. Unabhängig bestätigt ist das nicht, die USA haben ähnliche Angaben in den Tagen davor als falsch zurückgewiesen. Außenminister Araghchi sagte der Agentur TASS, es gebe keine ernsthaften Verhandlungen; die Revolutionsgarden wollen die Meerenge erst freigeben, wenn Washington ihre Bedingungen erfüllt. Eine schnelle Entspannung beim Öl ist damit nicht in Sicht.",
      "sources": [
       {
-       "name": "Investing.com über Yahoo, 25.12. 18:04 Uhr",
-       "url": "https://www.yahoo.com/news/world/articles/projectile-strikes-tanker-off-saudi-170402853.html"
+       "name": "Investing.com, 26.12. 11:26 Uhr",
+       "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
       },
       {
-       "name": "dpa-AFX über FinanzNachrichten, 25.12. 17:15 Uhr",
-       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70469297-iran-meldet-erneute-explosionen-an-tankern-016.htm"
+       "name": "Gulf News, 25.12.",
+       "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626"
+      }
+     ]
+    },
+    {
+     "region": "Irak",
+     "topic": "Konflikt",
+     "head": "Irak: Miliz droht US-Botschaft, Tankerangriffe kosten 700 Millionen Dollar",
+     "text": "Die proiranische Kataib Hisbollah forderte am Samstag Anwohner der US-Botschaft in Bagdad auf, Abstand zu halten, nachdem mehrere ihrer Kommandeure festgenommen worden waren. Die Regierung verlegte Sicherheitskräfte in die ganze Stadt und will auch die Ölanlagen schützen. Eine irakische Delegation reiste am Samstag nach Teheran. Drohnenangriffe auf Tanker haben laut einem Regierungssprecher vom Donnerstag mehr als 700 Millionen Dollar Schaden an der Exportinfrastruktur verursacht, und Öl ist die wichtigste Einnahmequelle des Landes.",
+     "sources": [
+      {
+       "name": "Reuters über NBC News, 26.12. 16:44 Uhr",
+       "url": "https://www.nbcnews.com/world/middle-east/iraqi-militia-warns-residents-us-embassy-move-rcna616476"
       },
       {
-       "name": "The Defense Post, 25.12.",
-       "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+       "name": "The National, 26.12.",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/"
       },
       {
-       "name": "The National, 25.12.",
-       "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+       "name": "dpa-AFX über onvista, 26.12. 16:11 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-26-spannungen-im-irak-regierung-erhoeht-sicherheitsvorkehrungen-0-10-26597084"
+      }
+     ]
+    },
+    {
+     "region": "Saudi-Arabien",
+     "topic": "Konflikt",
+     "head": "Huthi beschießen Riad und nennen Kraftwerke als Ziel",
+     "text": "Trümmer eines abgefangenen Marschflugkörpers töteten am Samstag in Riad zwei Frauen und verletzten 24 Menschen. Die Huthi behaupten, zwei Kraftwerke getroffen zu haben; bestätigt ist das nicht. Die Miliz greift zuletzt verstärkt saudische Energieanlagen an. Schäden an Ölanlagen wurden am Samstag nicht gemeldet, das Risiko für einen der größten Ölexporteure wächst aber.",
+     "sources": [
+      {
+       "name": "AFP über The Daily Star, 27.12.",
+       "url": "https://www.thedailystar.net/news/world/middle-east/news/houthi-missile-debris-kills-2-riyadh-4370581"
+      },
+      {
+       "name": "dpa-AFX über onvista, 26.12. 16:09 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-26-tote-und-verletzte-bei-angriffen-im-jemen-und-saudi-arabien-0-10-26597086"
+      }
+     ]
+    },
+    {
+     "region": "Südkorea",
+     "topic": "Unternehmen",
+     "head": "SK Hynix startet Produktion der nächsten KI-Speicherchips",
+     "text": "Der Nvidia-Zulieferer gab am Sonntag den Start der Massenfertigung von HBM4E bekannt, zunächst mit acht Lagen. Die Chips sollen über 20 Prozent effizienter sein als die Vorgänger. Das Analysehaus Omdia rechnet vorerst eher mit Mustern für Kunden als mit großen Stückzahlen, einen Liefertermin nennt SK Hynix nicht. Der Konzern will so seinen Vorsprung vor Samsung halten, das laut Omdia 2027 bei den Liefermengen etwa gleichziehen dürfte.",
+     "sources": [
+      {
+       "name": "Reuters über AOL, 27.12. 01:41 Uhr",
+       "url": "https://www.aol.com/articles/sk-hynix-starts-hbm4e-chip-001214000.html"
+      },
+      {
+       "name": "Investing.com, 27.12. 01:25 Uhr",
+       "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Regulierung",
+     "head": "Zweifel am Spritpreisdeckel kurz vor dem Start",
+     "text": "Saarlands Ministerpräsidentin Anke Rehlinger erwartet vom Spritpreisdeckel kaum Entlastung, wie am Sonntag gemeldet wurde, und hält eine Übergewinnsteuer für Mineralölkonzerne für sinnvoll. Der Deckel gilt laut ADAC ab dem 6. Januar und zunächst bis Ende April. Der Tankrabatt von rund 17 Cent je Liter fällt schon zum Jahreswechsel weg. Tanken dürfte im Januar deshalb eher teurer werden; das RWI errechnet durch den Deckel nur 10 bis 15 Euro Ersparnis im Jahr.",
+     "sources": [
+      {
+       "name": "dpa-AFX über onvista, 27.12. 03:00 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-27-rehlinger-zweifelt-an-entlastung-durch-spritpreisdeckel-0-10-26597109"
+      },
+      {
+       "name": "ADAC, 18.12.",
+       "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
       }
      ]
     },
     {
      "region": "China",
-     "topic": "Konjunktur",
-     "head": "China will 2027 mehr Geld ausgeben",
-     "text": "Das Finanzministerium kündigte am Freitag nach einer zweitägigen Konferenz höhere Staatsausgaben an, um das Wachstum stark zu stützen. Das Geld soll in Konsum, private Investitionen, Kinderbetreuung und höhere Grundrenten fließen. Eine Summe oder ein Defizitziel nannte Peking nicht, deshalb ist die Wirkung noch nicht abzuschätzen. Die Notenbank versprach am selben Tag reichlich Liquidität und will irrationalen Handel großer Investoren am Anleihemarkt genau beobachten.",
-     "sources": [
-      {
-       "name": "Reuters über Yahoo Finance, 25.12. 05:32 Uhr",
-       "url": "https://finance.yahoo.com/economy/policy/articles/china-plans-boost-spending-next-043244656.html"
-      },
-      {
-       "name": "Reuters über Investing.com, 25.12.",
-       "url": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Industrieproduktion schrumpft zum fünften Mal in Folge",
-     "text": "Der Industrieverband BDI erwartet für 2026 ein Minus von 1,5 Prozent, wie am Samstag gemeldet wurde. Nach früheren Verbandsangaben fallen jeden Monat rund 15.000 Industriejobs weg. Hauptgeschäftsführerin Tanja Gönner sagt, dass zunehmend kleine und mittlere Betriebe schließen und Firmen eher in anderen europäischen Ländern investieren. Der BDI ist Lobbyverband und verlangt von der Regierung niedrigere Standortkosten.",
-     "sources": [
-      {
-       "name": "dpa über Handelsblatt, 26.12. 04:30 Uhr",
-       "url": "https://www.handelsblatt.com/politik/deutschland/industrie-industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280280.html"
-      }
-     ]
-    },
-    {
-     "region": "DE",
      "topic": "Unternehmen",
-     "head": "Gewinne der Autokonzerne brechen um ein Drittel ein",
-     "text": "Die 100 umsatzstärksten Börsenkonzerne steigerten den Umsatz von Januar bis September um 3 Prozent auf 1,57 Billionen Euro, wie EY am Freitag mitteilte. Der operative Gewinn sank trotzdem um 0,4 Prozent auf 109 Milliarden Euro. Schuld ist die Autobranche mit einem Minus von 33,1 Prozent. Bei den 82 Konzernen mit durchgehenden Daten arbeiten 64.000 Menschen weniger als vor einem Jahr; am stärksten kürzte die Chemie mit 9,7 Prozent.",
+     "head": "KI-gestützte Hacker treffen über 50 chinesische Zahlungsfirmen",
+     "text": "Angreifer drangen in die Abwicklungskonten von mehr als 50 Zahlungsdienstleistern ein, berichtete das Magazin Caixin am Samstag. Die jüngste Welle lief am Donnerstagabend, eine Firma verlor mehrere Millionen Yuan. Die Hacker veränderten Programmcode und schickten Überweisungsaufträge an Banken. Die Finanzaufsicht warnte die Branche am Freitag; ein Insider rechnet mit weiteren Angriffen am Wochenende.",
      "sources": [
       {
-       "name": "EY, 25.12.",
-       "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-top-100-unternehmen-deutschland-2026"
-      },
-      {
-       "name": "dpa-AFX über FinanzNachrichten, 25.12. 17:07 Uhr",
-       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70469269-deutsche-top-konzerne-wachsen-besonders-eine-branche-hemmt-016.htm"
-      }
-     ]
-    },
-    {
-     "region": "Ukraine",
-     "topic": "Konflikt",
-     "head": "Russland greift Kiew direkt nach der Waffenruhe an",
-     "text": "In der Nacht zum Samstag schlugen Raketen in Kiew ein, rund eine Stunde nach Ende der 48-stündigen Weihnachtspause. Kritische Infrastruktur wurde getroffen, Strom und Wasser fielen teilweise aus, mindestens 11 Menschen wurden verletzt. Eine Verlängerung hatte Moskau abgelehnt. Die Schäden treffen eine Wirtschaft in der Rezession: Ökonomen rechneten schon am Donnerstag für 2027 mit einem weiteren Minus von etwa 1 Prozent.",
-     "sources": [
-      {
-       "name": "Kyiv Independent, 26.12.",
-       "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
-      },
-      {
-       "name": "Investing.com, 26.12.",
-       "url": "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122"
-      },
-      {
-       "name": "Handelsblatt, 24.12. 09:30 Uhr",
-       "url": "https://www.handelsblatt.com/politik/international/ukraine-der-ausblick-ist-duester-ukraine-faellt-in-die-rezession/100274160.html"
-      }
-     ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Konflikt",
-     "head": "Irakische Miliz bekennt sich zu Angriff auf US-Basis in Kuwait",
-     "text": "Die mit dem Iran verbündete Kataib Hisbollah erklärte, sie habe am Donnerstag eine US-Basis in Kuwait angegriffen. Kuwait teilte am Freitag mit, die Drohnen seien im Irak gestartet, und verlangte ein Eingreifen Bagdads. Damit rücken zwei weitere große Ölförderländer in den Konflikt. Schäden an Ölanlagen wurden nicht gemeldet.",
-     "sources": [
-      {
-       "name": "Reuters über SRN News, 25.12.",
-       "url": "https://srnnews.com/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says"
-      },
-      {
-       "name": "dpa-AFX über onvista, 25.12. 20:49 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-25-kuwait-drohnenangriffe-starteten-vom-irak-aus-0-10-26596924"
+       "name": "Reuters über Investing.com, 27.12. 06:33 Uhr",
+       "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
       }
      ]
     },
     {
      "region": "USA",
-     "topic": "Zinsen",
-     "head": "Fed-Protokoll soll Hinweise auf weitere Zinserhöhungen geben",
-     "text": "Am Mittwoch, dem 30. Dezember, erscheint das Protokoll der Sitzung vom 8. und 9. Dezember, auf der die Fed die Zinsen erhöhte. Der Markt rechnet laut einem Reuters-Bericht vom Donnerstag für 2027 mit mindestens zwei weiteren Schritten, der erste davon Ende Januar. Die Kerninflation lag im November bei 3,4 Prozent, weit über dem Ziel von 2 Prozent. Steigende Zinsen bleiben damit ein Risiko für hoch bewertete KI-Aktien.",
+     "topic": "Unternehmen",
+     "head": "Coinbase verliert durch Softwarefehler wohl über 80 Millionen Dollar",
+     "text": "Hacker nutzten am Freitag einen Fehler bei der Verarbeitung von Einzahlungen und stahlen Firmengeld der Kryptobörse. Coinbase spricht von einem kleinen Betrag und nennt keine Summe, externe Analysten schätzen 80 bis 86 Millionen Dollar. Kundengelder sind laut Unternehmen nicht betroffen, die Lücke ist geschlossen. Für die Branche ist es nach dem Milliardendiebstahl bei Binance der nächste Vertrauensschaden.",
      "sources": [
       {
-       "name": "Reuters über Yahoo Finance, 24.12. 11:03 Uhr",
-       "url": "https://finance.yahoo.com/economy/policy/articles/investors-eye-fed-minutes-close-100330836.html"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Energie",
-     "head": "Verbraucherschützer erwarten 2027 hohe Preise",
-     "text": "Gas und Heizöl werden teurer, viele Mieter merken das laut Verbraucherzentrale Bundesverband erst bei der Nachzahlung, hieß es am Samstag. Vermieter sollen höhere Preise deshalb sofort weitergeben. Die Stromsteuer sinkt für alle, vorerst aber nur für 2027; der Verband verlangt eine dauerhafte Senkung. Das Deutschlandticket kostet ab Januar 66,80 statt 63 Euro.",
-     "sources": [
-      {
-       "name": "ZDFheute, 26.12. 05:34 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/verbraucherzentralen-2027-teures-jahr-100.html"
+       "name": "Investing.com, 26.12. 23:21 Uhr",
+       "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168"
       },
       {
-       "name": "dpa-AFX über onvista, 26.12. 02:00 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-26-verbraucherzentralen-auch-2027-ein-teures-jahr-0-10-26596935"
+       "name": "Handelsblatt über ariva, 27.12. 01:32 Uhr",
+       "url": "https://www.ariva.de/news/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-12252014"
       }
      ]
     },
     {
      "region": "DE",
-     "topic": "Unternehmen",
-     "head": "Hersteller kürzen Rabatte auf E-Autos",
-     "text": "Im Dezember gab es auf neue E-Autos noch 15,6 Prozent Nachlass, bei Verbrennern 19,7 Prozent, zeigt eine am Samstag veröffentlichte Studie des Instituts CAR. Im Mai waren beide gleichauf bei 18,1 Prozent. Hohe Spritpreise und die staatliche Prämie treiben die Nachfrage, auf den ID. Polo wartet man mindestens zwölf Monate. Ein Teil der Förderung landet damit bei den Herstellern statt bei den Käufern.",
+     "topic": "Regulierung",
+     "head": "Netzagentur: Bahn muss Konkurrenten für Baustellen-Chaos entschädigen",
+     "text": "Die Bundesnetzagentur verpflichtet die Deutsche Bahn zu Entschädigungen an betroffene Bahnunternehmen, wie am Sonntag gemeldet wurde. Im Fernverkehr kündigte die Netztochter nur 17 Prozent der Baustellen rechtzeitig an, auch im Regional- und Güterverkehr nennt Behördenchef Klaus Müller die Werte inakzeptabel. Er macht massive IT-Probleme verantwortlich. Eine Summe steht nicht fest; für Güterbahnen und Wettbewerber bedeutet das Chaos Umwege und Mehrkosten.",
      "sources": [
       {
-       "name": "dpa-AFX über onvista, 26.12. 04:00 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-26-auf-gefragte-e-autos-gibt-es-weniger-rabatt-0-10-26596943"
+       "name": "n-tv über ariva, 27.12. 00:03 Uhr",
+       "url": "https://www.ariva.de/news/kommunikation-inakzeptabel-netzagentur-chef-wirft-bahn-12252008"
+      },
+      {
+       "name": "dts über FinanzNachrichten, 27.12. 00:06 Uhr",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70471350-netzagentur-chef-kritisiert-bahn-fuer-baustellen-management-003.htm"
       }
      ]
     },
     {
-     "region": "China",
-     "topic": "Regulierung",
-     "head": "China will Datenregeln für KI-Training beschleunigen",
-     "text": "Rechtmäßig erworbene Daten sollen leichter zum Training von KI genutzt werden dürfen, wie das Staatsfernsehen laut einer Meldung vom Samstag berichtete. Die Datenbehörde plant Vorgaben zu Eigentumsrechten, Erlösen und Sicherheit sowie einen landesweiten Datenmarkt. Firmen sollen Daten auch als Vermögen in der Bilanz ausweisen können. Das hilft chinesischen KI-Anbietern, während ihnen die USA den Zugang zu Chips erschweren.",
+     "region": "Ukraine",
+     "topic": "Energie",
+     "head": "Russische Angriffe beschädigen das ukrainische Stromnetz schwer",
+     "text": "Nach den Angriffen in der Nacht zum Samstag war die Stromversorgung in Kiew sowie in Wolhynien, Schytomyr und Saporischschja stark gestört, wie das Energieministerium mitteilte. Russland bestätigte den Beschuss eines Kraftwerks in Kiew. Weitere zweitägige Feuerpausen sind über Neujahr und das orthodoxe Weihnachtsfest vorgesehen. Bis dahin drohen Betrieben weitere Ausfälle mitten im Winter.",
      "sources": [
       {
-       "name": "Investing.com, 26.12.",
-       "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129"
+       "name": "dpa-AFX über onvista, 26.12. 09:30 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-26-moskauer-luftangriffe-nach-feuerpause-treffen-stromsystem-0-10-26597070"
       }
      ]
     },
     {
      "region": "EU",
-     "topic": "Unternehmen",
-     "head": "Hacker stehlen Kartendaten beim Zahlungsdienst Nexi",
-     "text": "Beim italienischen Konzern Nexi wurden Zahlungsdaten samt Kartendetails gestohlen, in einigen Fällen auch Prüfnummern, berichtete Reuters am Freitag. Entdeckt wurde der Angriff schon am 10. Dezember, veröffentlicht am 21. Dezember. Wie viele Karten betroffen sind, sagt Nexi nicht. Der Angriff ist laut Konzern eingedämmt, trotzdem drohen Betrugsfälle und ein Vertrauensschaden.",
+     "topic": "Handel",
+     "head": "DGB fordert Pflicht zu Joint Ventures für ausländische Großinvestoren",
+     "text": "DGB-Chefin Yasmin Fahimi warnte am Samstag vor noch mehr chinesischen Dumpingprodukten in Europa und nennt die Bundesregierung planlos. Ausländische Großinvestoren sollen nach ihrem Willen nur noch gemeinsam mit europäischen Partnern investieren dürfen. Der DGB vertritt dabei die Interessen der Industriebeschäftigten, beschlossen ist nichts. Über den nächsten mehrjährigen EU-Haushalt verhandeln die Staats- und Regierungschefs am 21. und 22. Januar.",
      "sources": [
       {
-       "name": "Reuters über Investing.com, 25.12.",
-       "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107"
+       "name": "dpa-AFX über onvista, 26.12. 07:47 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-26-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten-0-10-26597052"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Konjunktur",
+     "head": "Bus und Bahn werden 2027 vielerorts teurer",
+     "text": "Viele Verkehrsverbünde erhöhen zum Jahreswechsel die Preise, zeigt eine Übersicht vom Sonntag: Rhein-Ruhr um rund 4,9 Prozent, München um fast 5 Prozent, Berlin und Brandenburg um 3,7 Prozent. In Baden-Württemberg stiegen die landesweiten Tarife schon im Dezember um etwa 4 Prozent. Grund sind höhere Kosten für Personal, Energie und Material. Das belastet vor allem Pendler.",
+     "sources": [
+      {
+       "name": "dpa-AFX über onvista, 27.12. 03:15 Uhr",
+       "url": "https://www.onvista.de/news/2026/12-27-bus-und-bahnfahrten-werden-2027-vielerorts-wieder-teurer-0-10-26597108"
       }
      ]
     }
@@ -350,15 +346,16 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 26.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 25.12.2026 in China, vom 24.12.2026 für Euro Stoxx 50 und Nasdaq 100, vom 23.12.2026 für den DAX.",
-  "DAX, Euro Stoxx 50 und Nasdaq 100: Am 25.12. war kein Handel, deshalb stehen hier dieselben Werte samt Gewinnern und Verlierern wie gestern. Der nächste Handelstag ist Montag, der 28.12.",
-  "Gewinner und Verlierer: Für den Euro Stoxx 50 fehlt die Liste für den 24.12., ich habe keine gefunden. Beim DAX steht nur ein Verlierer, weil am 23.12. nur Zalando im Minus schloss. Für MSCI World, Shanghai und Shenzhen gibt es keine belastbare Liste.",
-  "Veröffentlichte Zahlen: Am Feiertag habe ich keine Quartalszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
-  "Chipgesetz: Dass Trump unterschrieben hat, konnte ich bis Redaktionsschluss nicht bestätigen.",
-  "Hormus: Die Minentreffer meldet nur der Iran, unabhängig bestätigt sind sie nicht. Beim Tanker vor Al Jubail ist unklar, wer geschossen hat.",
-  "Nur aus einer Quelle belegt: E-Auto-Rabatte, Datenregeln in China, Nexi, das Fed-Protokoll und die BDI-Prognose.",
-  "Älter als der Vortag: Der Fed-Bericht und die Ukraine-Prognose stammen vom Donnerstag, dem 24.12.; der Nexi-Angriff wurde am 21.12. bekannt.",
-  "The National, The Defense Post, Kyiv Independent und SRN News stehen nicht auf der Stammliste; SRN News gibt einen Reuters-Text wieder.",
-  "Wo keine Uhrzeit steht, war keine eindeutige zu finden. Wegen der Feiertage ist die Nachrichtenlage dünn."
+  "Stand der Ausgabe: 27.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 25.12.2026 in China, vom 24.12.2026 für Euro Stoxx 50 und Nasdaq 100, vom 23.12.2026 für den DAX.",
+  "Heute ist Sonntag. Die Börsen waren am Samstag geschlossen, deshalb sind alle Kurse samt Gewinnern und Verlierern unverändert aus der Samstagsausgabe übernommen.",
+  "Der MSCI World ließ sich heute nicht erneut abrufen, der Wert stammt vom gestrigen Abruf.",
+  "Gewinner und Verlierer: Für den Euro Stoxx 50 fehlt die Liste, auch die Schlussberichte vom 24.12. bei finanzen.at und finanzen.ch nennen keine. Beim DAX schloss am 23.12. nur Zalando im Minus. Für MSCI World, Shanghai und Shenzhen gibt es keine belastbare Liste.",
+  "Veröffentlichte Zahlen: Seit Samstag habe ich keine Quartalszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
+  "Chipgesetz: Eine bestätigte Unterschrift von Trump war bis Redaktionsschluss nicht zu finden, deshalb gibt es dazu keine eigene Meldung.",
+  "Unbestätigt: Die Tankertreffer meldet nur der Iran, die Treffer auf Kraftwerke in Riad nur die Huthi. Die Schadenssumme bei Coinbase schätzen externe Analysten.",
+  "Nur aus einer Quelle belegt: der Hackerangriff in China, das ukrainische Stromnetz, die DGB-Forderung und die Ticketpreise. Auch Araghchis Aussage steht nur in einem Bericht.",
+  "Älter als der Vortag: Die ADAC-Angaben zum Spritpreisdeckel haben den Stand vom 18.12., die irakische Schadenssumme stammt vom 24.12.",
+  "The National, Gulf News, The Daily Star, AOL, dts und ADAC stehen nicht auf der Stammliste; The Daily Star gibt einen AFP-Text wieder, AOL einen von Reuters.",
+  "Uhrzeiten von Investing.com sind aus US-Ostküstenzeit umgerechnet. Wo keine Uhrzeit steht, war keine eindeutige zu finden."
  ]
 }
