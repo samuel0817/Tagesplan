@@ -1,27 +1,27 @@
 {
  "kind": "tag",
- "dateLabel": "Sonntag, 27. Dezember 2026",
- "updatedAt": "2026-12-27T05:51:08Z",
+ "dateLabel": "Montag, 28. Dezember 2026",
+ "updatedAt": "2026-12-28T05:51:21Z",
  "top": [
   {
-   "head": "Chinas Industrie verliert Schwung:",
-   "text": "Die Gewinne stiegen im November nur noch um 4,9 Prozent, die Autobauer verdienten seit Januar 28,5 Prozent weniger, wie am Sonntag gemeldet wurde."
+   "head": "Chipgesetz kommt ohne Trumps Unterschrift:",
+   "text": "Er kündigte am Sonntag an, es weder zu unterschreiben noch zu blockieren. Nvidias Spitzenchips bleiben für China gesperrt, Peking droht mit Gegenmaßnahmen."
   },
   {
-   "head": "Keine Entspannung in Hormus:",
-   "text": "Iran meldete am Samstag vier brennende Tanker und sieht keine ernsthaften Verhandlungen mit den USA. Bestätigt sind die Treffer nicht."
+   "head": "Hormus bleibt gefährlich:",
+   "text": "Am Sonntag wurde wieder ein Tanker getroffen. Öl kostet trotzdem nur rund 90 Dollar, weil der Markt auf Gespräche und ein Überangebot 2027 setzt."
   },
   {
-   "head": "Der Irak wird zum Risiko fürs Öl:",
-   "text": "Eine proiranische Miliz drohte am Samstag der US-Botschaft in Bagdad. Tankerangriffe haben laut Regierung über 700 Millionen Dollar Schaden angerichtet."
+   "head": "Trump attackiert die Fed:",
+   "text": "Er nannte sie am Sonntag den gefährlichsten Feind des Landes. Die Märkte erwarten im Januar trotzdem eine weitere Zinserhöhung."
   },
   {
-   "head": "Raketen auf Riad:",
-   "text": "Beim Angriff der Huthi starben am Samstag zwei Menschen. Die Miliz will zwei Kraftwerke getroffen haben, Schäden an Ölanlagen wurden nicht gemeldet."
+   "head": "OpenAI verfehlt seine Ziele:",
+   "text": "Laut Financial Times bremst das Wachstum, im jüngsten Quartal flossen 13,5 Milliarden Dollar ab. Das belastet den geplanten Börsengang."
   },
   {
-   "head": "SK Hynix legt bei KI-Speicher vor:",
-   "text": "Der Nvidia-Zulieferer startete laut Mitteilung vom Sonntag die Fertigung von HBM4E, zunächst wohl vor allem für Kundenmuster."
+   "head": "Deutschland: mehr Produktion, weniger Jobs:",
+   "text": "24 von 50 Verbänden erwarten laut IW-Umfrage vom Montag 2027 mehr Produktion, aber 28 rechnen mit Stellenabbau."
   }
  ],
  "markets": {
@@ -156,189 +156,201 @@
     "url": "https://www.investing.com/indices/szse-component-historical-data"
    }
   ],
-  "comment": "Am Samstag wurde nirgends an den großen Börsen gehandelt, deshalb stehen hier die letzten Schlusskurse vor dem Wochenende. Montag ist der erste Handelstag, an dem Europa und die USA auf Chipstreit, Tankerangriffe und Chinas Gewinnzahlen reagieren können."
+  "comment": "Seit Freitag gab es keinen neuen Handelsschluss, die Kurse sind die letzten vor dem Wochenende. Am Montagmorgen drückte das Chipgesetz die asiatischen Börsen: Der Kospi verlor im Verlauf mehr als 1 Prozent, die Futures auf den Nasdaq 100 lagen 0,7 Prozent im Minus."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "China",
-     "topic": "Konjunktur",
-     "head": "Chinas Industriegewinne wachsen kaum noch, Autobauer brechen ein",
-     "text": "Die Gewinne der größeren Industriefirmen stiegen im November nur noch um 4,9 Prozent, nach 20,1 Prozent im Oktober, wie das Statistikamt am Sonntag meldete. In der Autobranche fielen sie von Januar bis November um 28,5 Prozent, weil der Absatz im Inland um 23 Prozent einbrach. Die Elektronikbranche verdiente dank KI mehr als doppelt so viel und trägt rund zwei Drittel des Zuwachses. Die Autobauer weichen ins Ausland aus: Der Export stieg um gut 62 Prozent auf über zehn Millionen Fahrzeuge, was den Druck auf europäische Hersteller erhöht.",
+     "region": "USA",
+     "topic": "Regulierung",
+     "head": "Trump lässt Chipgesetz gegen China ohne Unterschrift in Kraft treten",
+     "text": "Trump kündigte am Sonntag an, das Gesetz weder zu unterschreiben noch zu blockieren. An Heiligabend hatte er die Unterschrift noch zugesagt. Damit wird es voraussichtlich am 1. Januar gültig: Nvidias Blackwell-Chips dürfen nicht mehr an chinesische Firmen gehen, ältere wie der H200 nur nach Vorabinformation des Kongresses. Peking hat Gegenmaßnahmen angekündigt und prüft laut Reuters-Bericht vom Mittwoch ein Exportverbot für Seltene Erden, was auch europäische Industriebetriebe treffen könnte. An den Börsen Asiens fielen am Montagmorgen vor allem Chipwerte, SMIC verlor mehr als 5 Prozent.",
      "sources": [
       {
-       "name": "Reuters über Investing.com, 27.12. 02:39 Uhr",
-       "url": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175"
+       "name": "Reuters über Investing.com, 27.12.",
+       "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212"
       },
       {
-       "name": "dpa-AFX über onvista, 27.12. 04:22 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-27-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-0-10-26597114"
+       "name": "Handelsblatt, 27.12. 22:25 Uhr",
+       "url": "https://handelsblatt.com/politik/international/usa-trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen/29669594.html"
+      },
+      {
+       "name": "ABC News, 27.12.",
+       "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+      },
+      {
+       "name": "SiliconANGLE, 27.12.",
+       "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law"
+      },
+      {
+       "name": "Investing.com, 28.12.",
+       "url": "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243"
       }
      ]
     },
     {
      "region": "Welt",
-     "topic": "Konflikt",
-     "head": "Hormus: Iran meldet vier brennende Tanker und sieht keine ernsthaften Verhandlungen",
-     "text": "Irans Militär erklärte am Samstag, vier Tanker seien nahe der Straße von Hormus nach Minentreffern in Brand geraten. Unabhängig bestätigt ist das nicht, die USA haben ähnliche Angaben in den Tagen davor als falsch zurückgewiesen. Außenminister Araghchi sagte der Agentur TASS, es gebe keine ernsthaften Verhandlungen; die Revolutionsgarden wollen die Meerenge erst freigeben, wenn Washington ihre Bedingungen erfüllt. Eine schnelle Entspannung beim Öl ist damit nicht in Sicht.",
+     "topic": "Energie",
+     "head": "Neuer Tankertreffer bei Hormus, Öl bleibt trotzdem bei 90 Dollar",
+     "text": "Ein Geschoss traf am Sonntag einen Tanker vor der omanischen Küste nahe der Straße von Hormus, die Besatzung blieb unverletzt. Seit dem 1. Dezember wurden dort 16 Schiffe getroffen, die Marinebehörden halten weitere Angriffe für sehr wahrscheinlich. Brent gab am Montagmorgen trotzdem leicht auf rund 90 Dollar nach, weil US-Vizepräsident Vance dem Iran direkte Gespräche angeboten hat und für 2027 ein Überangebot erwartet wird. Teheran hat nicht geantwortet und stellt sieben Bedingungen, bevor es die Meerenge freigibt.",
      "sources": [
       {
-       "name": "Investing.com, 26.12. 11:26 Uhr",
-       "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
+       "name": "Reuters über Investing.com, 28.12.",
+       "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234"
       },
       {
-       "name": "Gulf News, 25.12.",
-       "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626"
-      }
-     ]
-    },
-    {
-     "region": "Irak",
-     "topic": "Konflikt",
-     "head": "Irak: Miliz droht US-Botschaft, Tankerangriffe kosten 700 Millionen Dollar",
-     "text": "Die proiranische Kataib Hisbollah forderte am Samstag Anwohner der US-Botschaft in Bagdad auf, Abstand zu halten, nachdem mehrere ihrer Kommandeure festgenommen worden waren. Die Regierung verlegte Sicherheitskräfte in die ganze Stadt und will auch die Ölanlagen schützen. Eine irakische Delegation reiste am Samstag nach Teheran. Drohnenangriffe auf Tanker haben laut einem Regierungssprecher vom Donnerstag mehr als 700 Millionen Dollar Schaden an der Exportinfrastruktur verursacht, und Öl ist die wichtigste Einnahmequelle des Landes.",
-     "sources": [
-      {
-       "name": "Reuters über NBC News, 26.12. 16:44 Uhr",
-       "url": "https://www.nbcnews.com/world/middle-east/iraqi-militia-warns-residents-us-embassy-move-rcna616476"
-      },
-      {
-       "name": "The National, 26.12.",
-       "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/"
-      },
-      {
-       "name": "dpa-AFX über onvista, 26.12. 16:11 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-26-spannungen-im-irak-regierung-erhoeht-sicherheitsvorkehrungen-0-10-26597084"
-      }
-     ]
-    },
-    {
-     "region": "Saudi-Arabien",
-     "topic": "Konflikt",
-     "head": "Huthi beschießen Riad und nennen Kraftwerke als Ziel",
-     "text": "Trümmer eines abgefangenen Marschflugkörpers töteten am Samstag in Riad zwei Frauen und verletzten 24 Menschen. Die Huthi behaupten, zwei Kraftwerke getroffen zu haben; bestätigt ist das nicht. Die Miliz greift zuletzt verstärkt saudische Energieanlagen an. Schäden an Ölanlagen wurden am Samstag nicht gemeldet, das Risiko für einen der größten Ölexporteure wächst aber.",
-     "sources": [
-      {
-       "name": "AFP über The Daily Star, 27.12.",
-       "url": "https://www.thedailystar.net/news/world/middle-east/news/houthi-missile-debris-kills-2-riyadh-4370581"
-      },
-      {
-       "name": "dpa-AFX über onvista, 26.12. 16:09 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-26-tote-und-verletzte-bei-angriffen-im-jemen-und-saudi-arabien-0-10-26597086"
-      }
-     ]
-    },
-    {
-     "region": "Südkorea",
-     "topic": "Unternehmen",
-     "head": "SK Hynix startet Produktion der nächsten KI-Speicherchips",
-     "text": "Der Nvidia-Zulieferer gab am Sonntag den Start der Massenfertigung von HBM4E bekannt, zunächst mit acht Lagen. Die Chips sollen über 20 Prozent effizienter sein als die Vorgänger. Das Analysehaus Omdia rechnet vorerst eher mit Mustern für Kunden als mit großen Stückzahlen, einen Liefertermin nennt SK Hynix nicht. Der Konzern will so seinen Vorsprung vor Samsung halten, das laut Omdia 2027 bei den Liefermengen etwa gleichziehen dürfte.",
-     "sources": [
-      {
-       "name": "Reuters über AOL, 27.12. 01:41 Uhr",
-       "url": "https://www.aol.com/articles/sk-hynix-starts-hbm4e-chip-001214000.html"
-      },
-      {
-       "name": "Investing.com, 27.12. 01:25 Uhr",
-       "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Regulierung",
-     "head": "Zweifel am Spritpreisdeckel kurz vor dem Start",
-     "text": "Saarlands Ministerpräsidentin Anke Rehlinger erwartet vom Spritpreisdeckel kaum Entlastung, wie am Sonntag gemeldet wurde, und hält eine Übergewinnsteuer für Mineralölkonzerne für sinnvoll. Der Deckel gilt laut ADAC ab dem 6. Januar und zunächst bis Ende April. Der Tankrabatt von rund 17 Cent je Liter fällt schon zum Jahreswechsel weg. Tanken dürfte im Januar deshalb eher teurer werden; das RWI errechnet durch den Deckel nur 10 bis 15 Euro Ersparnis im Jahr.",
-     "sources": [
-      {
-       "name": "dpa-AFX über onvista, 27.12. 03:00 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-27-rehlinger-zweifelt-an-entlastung-durch-spritpreisdeckel-0-10-26597109"
-      },
-      {
-       "name": "ADAC, 18.12.",
-       "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
-      }
-     ]
-    },
-    {
-     "region": "China",
-     "topic": "Unternehmen",
-     "head": "KI-gestützte Hacker treffen über 50 chinesische Zahlungsfirmen",
-     "text": "Angreifer drangen in die Abwicklungskonten von mehr als 50 Zahlungsdienstleistern ein, berichtete das Magazin Caixin am Samstag. Die jüngste Welle lief am Donnerstagabend, eine Firma verlor mehrere Millionen Yuan. Die Hacker veränderten Programmcode und schickten Überweisungsaufträge an Banken. Die Finanzaufsicht warnte die Branche am Freitag; ein Insider rechnet mit weiteren Angriffen am Wochenende.",
-     "sources": [
-      {
-       "name": "Reuters über Investing.com, 27.12. 06:33 Uhr",
-       "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+       "name": "Gulf News, 28.12.",
+       "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Unternehmen",
-     "head": "Coinbase verliert durch Softwarefehler wohl über 80 Millionen Dollar",
-     "text": "Hacker nutzten am Freitag einen Fehler bei der Verarbeitung von Einzahlungen und stahlen Firmengeld der Kryptobörse. Coinbase spricht von einem kleinen Betrag und nennt keine Summe, externe Analysten schätzen 80 bis 86 Millionen Dollar. Kundengelder sind laut Unternehmen nicht betroffen, die Lücke ist geschlossen. Für die Branche ist es nach dem Milliardendiebstahl bei Binance der nächste Vertrauensschaden.",
+     "head": "OpenAI wächst langsamer und verfehlt seine Ziele",
+     "text": "OpenAI hat im vierten Quartal die eigenen Ziele verfehlt, berichtete die Financial Times laut einer Meldung vom Montag. Im jüngsten Quartal verbrannte der Konzern 13,5 Milliarden Dollar, bis 2030 sind rund 600 Milliarden für Rechenleistung eingeplant. Schon am 4. Dezember hatte ein Bericht über schwache Umsätze Nvidia um 7,8 Prozent gedrückt. Für den Börsengang im ersten Halbjahr 2027 wird eine Bewertung von über einer Billion Dollar schwerer zu begründen, und Chip- und Rechenzentrumsfirmen hängen an diesen Ausgaben.",
      "sources": [
       {
-       "name": "Investing.com, 26.12. 23:21 Uhr",
-       "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168"
+       "name": "Investing.com mit Verweis auf Financial Times, 28.12.",
+       "url": "https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252"
       },
       {
-       "name": "Handelsblatt über ariva, 27.12. 01:32 Uhr",
-       "url": "https://www.ariva.de/news/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-12252014"
+       "name": "CNBC, 04.12. 10:13 Uhr",
+       "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
       }
      ]
     },
     {
-     "region": "DE",
-     "topic": "Regulierung",
-     "head": "Netzagentur: Bahn muss Konkurrenten für Baustellen-Chaos entschädigen",
-     "text": "Die Bundesnetzagentur verpflichtet die Deutsche Bahn zu Entschädigungen an betroffene Bahnunternehmen, wie am Sonntag gemeldet wurde. Im Fernverkehr kündigte die Netztochter nur 17 Prozent der Baustellen rechtzeitig an, auch im Regional- und Güterverkehr nennt Behördenchef Klaus Müller die Werte inakzeptabel. Er macht massive IT-Probleme verantwortlich. Eine Summe steht nicht fest; für Güterbahnen und Wettbewerber bedeutet das Chaos Umwege und Mehrkosten.",
+     "region": "USA",
+     "topic": "Zinsen",
+     "head": "Trump nennt die Fed den gefährlichsten Feind des Landes",
+     "text": "Trump griff die US-Notenbank am Sonntag scharf an und verlangte die niedrigsten Zinsen der Welt. Die Fed hatte am 9. Dezember auf 4,00 bis 4,25 Prozent erhöht, die Inflation lag im November bei 3,7 Prozent. Die Märkte rechnen mit 85 Prozent Wahrscheinlichkeit mit einem weiteren Schritt im Januar. Der Druck gefährdet die Glaubwürdigkeit der Notenbank, am Mittwochabend folgt das Protokoll der letzten Sitzung.",
      "sources": [
       {
-       "name": "n-tv über ariva, 27.12. 00:03 Uhr",
-       "url": "https://www.ariva.de/news/kommunikation-inakzeptabel-netzagentur-chef-wirft-bahn-12252008"
+       "name": "CNBC, 28.12. 03:28 Uhr",
+       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
       },
       {
-       "name": "dts über FinanzNachrichten, 27.12. 00:06 Uhr",
-       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70471350-netzagentur-chef-kritisiert-bahn-fuer-baustellen-management-003.htm"
-      }
-     ]
-    },
-    {
-     "region": "Ukraine",
-     "topic": "Energie",
-     "head": "Russische Angriffe beschädigen das ukrainische Stromnetz schwer",
-     "text": "Nach den Angriffen in der Nacht zum Samstag war die Stromversorgung in Kiew sowie in Wolhynien, Schytomyr und Saporischschja stark gestört, wie das Energieministerium mitteilte. Russland bestätigte den Beschuss eines Kraftwerks in Kiew. Weitere zweitägige Feuerpausen sind über Neujahr und das orthodoxe Weihnachtsfest vorgesehen. Bis dahin drohen Betrieben weitere Ausfälle mitten im Winter.",
-     "sources": [
-      {
-       "name": "dpa-AFX über onvista, 26.12. 09:30 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-26-moskauer-luftangriffe-nach-feuerpause-treffen-stromsystem-0-10-26597070"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Handel",
-     "head": "DGB fordert Pflicht zu Joint Ventures für ausländische Großinvestoren",
-     "text": "DGB-Chefin Yasmin Fahimi warnte am Samstag vor noch mehr chinesischen Dumpingprodukten in Europa und nennt die Bundesregierung planlos. Ausländische Großinvestoren sollen nach ihrem Willen nur noch gemeinsam mit europäischen Partnern investieren dürfen. Der DGB vertritt dabei die Interessen der Industriebeschäftigten, beschlossen ist nichts. Über den nächsten mehrjährigen EU-Haushalt verhandeln die Staats- und Regierungschefs am 21. und 22. Januar.",
-     "sources": [
-      {
-       "name": "dpa-AFX über onvista, 26.12. 07:47 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-26-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten-0-10-26597052"
+       "name": "Investing.com, 28.12.",
+       "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Konjunktur",
-     "head": "Bus und Bahn werden 2027 vielerorts teurer",
-     "text": "Viele Verkehrsverbünde erhöhen zum Jahreswechsel die Preise, zeigt eine Übersicht vom Sonntag: Rhein-Ruhr um rund 4,9 Prozent, München um fast 5 Prozent, Berlin und Brandenburg um 3,7 Prozent. In Baden-Württemberg stiegen die landesweiten Tarife schon im Dezember um etwa 4 Prozent. Grund sind höhere Kosten für Personal, Energie und Material. Das belastet vor allem Pendler.",
+     "head": "Deutsche Wirtschaft erwartet mehr Produktion, aber weniger Jobs",
+     "text": "24 von 50 Branchenverbänden rechnen für 2027 mit steigender Produktion, nur neun mit einem Rückgang, wie eine am Montag gemeldete Umfrage des Instituts der deutschen Wirtschaft zeigt. Zugleich erwarten 28 Verbände Stellenabbau, nach 22 im Vorjahr, darunter Auto und Chemie. Nur sieben planen mit höheren Investitionen. IW-Chef Michael Hüther warnt, der Aufschwung hänge an schuldenfinanzierten Staatsausgaben.",
      "sources": [
       {
-       "name": "dpa-AFX über onvista, 27.12. 03:15 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-27-bus-und-bahnfahrten-werden-2027-vielerorts-wieder-teurer-0-10-26597108"
+       "name": "Handelsblatt, 28.12.",
+       "url": "https://handelsblatt.com/unternehmen/branchenausblick-unternehmen-gehen-optimistischer-in-das-neue-jahr/100267369.html"
+      },
+      {
+       "name": "ZDFheute, Datum unklar",
+       "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Energie",
+     "head": "Reiche: Ökostrom-Reform wird 20 Milliarden Euro teurer",
+     "text": "Die im Bundestag vereinbarten Änderungen am Erneuerbare-Energien-Gesetz kosten laut Wirtschaftsministerin Katherina Reiche rund 20 Milliarden Euro mehr als der Regierungsentwurf, wie am Montag gemeldet wurde. Die Einigung selbst stammt von Anfang Dezember. Kleine Solaranlagen bis 20 Kilowatt behalten ihre Einspeisevergütung für mindestens vier Jahre, wenn auch mit sinkenden Sätzen. Für eine dauerhaft niedrigere Stromsteuer ab 2028 fehlt damit das Geld, sofern die Koalition keine andere Finanzierung findet.",
+     "sources": [
+      {
+       "name": "dpa-AFX über ariva, 28.12. 06:29 Uhr",
+       "url": "https://www.ariva.de/news/reiche-sieht-engere-spielraeume-fuer-stromsteuer-senkung-12252371"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Regulierung",
+     "head": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
+     "text": "Die Behörden werfen dem Cloudanbieter vor, sich 2024 an der Weitergabe von 576 Servern im Wert von rund 162 Millionen Dollar beteiligt zu haben, die aus Betrug stammen sollen. Die Anklage wurde am Montag bekannt. Megaspeed steht im Verdacht, chinesischen Kunden Zugang zu gesperrten KI-Chips verschafft zu haben, und bestreitet das. Ob die Server China erreichten, sagt die Polizei nicht. Für Nvidia wächst der Druck, seine Lieferwege zu kontrollieren; das neue US-Gesetz schreibt die Nachverfolgung vor.",
+     "sources": [
+      {
+       "name": "CNBC, 28.12. 05:04 Uhr",
+       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      {
+       "name": "Handelsblatt über ariva, 28.12. 06:35 Uhr",
+       "url": "https://www.ariva.de/news/schmuggel-singapur-erhebt-anklage-gegen-megaspeed-wegen-12252383"
+      }
+     ]
+    },
+    {
+     "region": "Japan",
+     "topic": "Zinsen",
+     "head": "Yen nahe der Interventionsschwelle, Japans Konjunktur enttäuscht",
+     "text": "Der Yen fiel am Montag auf rund 162 je Dollar, ein Fünfmonatstief und ein Niveau, bei dem Tokio dieses Jahr schon eingegriffen hat. Die Bank of Japan sieht die schwache Währung laut dem am Montag veröffentlichten Sitzungsprotokoll als wichtigen Preistreiber; sie hatte den Leitzins am 18. Dezember auf 1,5 Prozent angehoben. Die Industrieproduktion stieg im November nur um 0,2 Prozent, erwartet waren 1,2 Prozent. Weitere Zinsschritte würden eine ohnehin schwache Wirtschaft treffen.",
+     "sources": [
+      {
+       "name": "Reuters über Yahoo Finance, 28.12. 01:17 Uhr",
+       "url": "https://finance.yahoo.com/economy/policy/articles/boj-debated-inflationary-impact-weak-001749369.html"
+      },
+      {
+       "name": "Reuters über Investing.com, 28.12.",
+       "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232"
+      },
+      {
+       "name": "Investing.com, 28.12.",
+       "url": "https://www.investing.com/news/economic-indicators/japan-factory-output-retail-sales-miss-forecasts-in-nov-5104223"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Unternehmen",
+     "head": "Japans Großbank SMFG will Indiens Yes Bank übernehmen",
+     "text": "Sumitomo Mitsui will seine Beteiligung von knapp 25 Prozent auf eine Mehrheit ausbauen, wie am Sonntag bekannt wurde. Laut Reuters sind es rund 51 Prozent, laut Nikkei etwa 60 Prozent, bei Gesamtinvestitionen von gut 8 Milliarden Dollar. Es wäre der größte Auslandskauf einer Bank durch ein japanisches Institut. Die Aktie der Yes Bank stieg am Montag um bis zu 4,6 Prozent, beschlossen ist noch nichts.",
+     "sources": [
+      {
+       "name": "Reuters über Nikkei Asia, 28.12. 05:56 Uhr",
+       "url": "https://asia.nikkei.com/business/markets/equities/india-s-yes-bank-rises-as-japan-s-smfg-aims-to-increase-stake"
+      },
+      {
+       "name": "Investing.com mit Verweis auf Nikkei, 28.12.",
+       "url": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Energie",
+     "head": "Gas in der Grundversorgung wird rund 9 Prozent teurer",
+     "text": "Ein Haushalt mit 20.000 Kilowattstunden zahlt künftig im Schnitt 2.929 statt 2.699 Euro im Jahr, zeigt eine am Montag gemeldete Verivox-Auswertung. Treiber sind höhere Einkaufskosten durch den Iran-Krieg und gestiegene Netzentgelte. Strom wird in der Grundversorgung etwa 2 Prozent billiger, aber nur wegen der gesenkten Stromsteuer. Das hält die Inflation hoch und kostet Kaufkraft.",
+     "sources": [
+      {
+       "name": "dpa-AFX über ariva, 28.12. 06:27 Uhr",
+       "url": "https://www.ariva.de/news/strom-wird-guenstiger-gas-teurer-12252368"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Regulierung",
+     "head": "Modehersteller sollen für Altkleider zahlen",
+     "text": "Umweltminister Carsten Schneider will Textilhersteller 2027 per Gesetz verpflichten, Sammlung und Entsorgung alter Kleidung zu bezahlen, wie am Montag gemeldet wurde. Die Abgabe richtet sich nach der verkauften Menge und setzt eine EU-Richtlinie um. Billigmode dürfte dadurch teurer werden, was vor allem Anbieter mit großen Mengen und kleinen Margen trifft.",
+     "sources": [
+      {
+       "name": "dpa-AFX über ariva, 28.12. 06:22 Uhr",
+       "url": "https://www.ariva.de/news/neue-regeln-fuer-altkleidersammlung-hersteller-sollen-zahlen-12252363"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Politik",
+     "head": "Deutsche Rüstungsexporte auf Rekord von 20,7 Milliarden Euro",
+     "text": "Die Bundesregierung genehmigte bis zum 3. Dezember Ausfuhren für 20,71 Milliarden Euro, wie am Montag gemeldet wurde. Das sind rund 55 Prozent mehr als beim bisherigen Rekord von 2024. Größter Empfänger ist die Ukraine mit 6,23 Milliarden, gefolgt von den USA mit 1,60 Milliarden. Für Rüstungskonzerne bedeutet das volle Auftragsbücher, die Zahlen sind aber vorläufig und Genehmigungen noch kein Umsatz.",
+     "sources": [
+      {
+       "name": "dpa-AFX über ariva, 28.12. 06:36 Uhr",
+       "url": "https://www.ariva.de/news/deutsche-ruestungsexporte-erreichen-rekordwert-12252374"
       }
      ]
     }
@@ -346,16 +358,16 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 27.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 25.12.2026 in China, vom 24.12.2026 für Euro Stoxx 50 und Nasdaq 100, vom 23.12.2026 für den DAX.",
-  "Heute ist Sonntag. Die Börsen waren am Samstag geschlossen, deshalb sind alle Kurse samt Gewinnern und Verlierern unverändert aus der Samstagsausgabe übernommen.",
-  "Der MSCI World ließ sich heute nicht erneut abrufen, der Wert stammt vom gestrigen Abruf.",
-  "Gewinner und Verlierer: Für den Euro Stoxx 50 fehlt die Liste, auch die Schlussberichte vom 24.12. bei finanzen.at und finanzen.ch nennen keine. Beim DAX schloss am 23.12. nur Zalando im Minus. Für MSCI World, Shanghai und Shenzhen gibt es keine belastbare Liste.",
-  "Veröffentlichte Zahlen: Seit Samstag habe ich keine Quartalszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
-  "Chipgesetz: Eine bestätigte Unterschrift von Trump war bis Redaktionsschluss nicht zu finden, deshalb gibt es dazu keine eigene Meldung.",
-  "Unbestätigt: Die Tankertreffer meldet nur der Iran, die Treffer auf Kraftwerke in Riad nur die Huthi. Die Schadenssumme bei Coinbase schätzen externe Analysten.",
-  "Nur aus einer Quelle belegt: der Hackerangriff in China, das ukrainische Stromnetz, die DGB-Forderung und die Ticketpreise. Auch Araghchis Aussage steht nur in einem Bericht.",
-  "Älter als der Vortag: Die ADAC-Angaben zum Spritpreisdeckel haben den Stand vom 18.12., die irakische Schadenssumme stammt vom 24.12.",
-  "The National, Gulf News, The Daily Star, AOL, dts und ADAC stehen nicht auf der Stammliste; The Daily Star gibt einen AFP-Text wieder, AOL einen von Reuters.",
-  "Uhrzeiten von Investing.com sind aus US-Ostküstenzeit umgerechnet. Wo keine Uhrzeit steht, war keine eindeutige zu finden."
+  "Stand der Ausgabe: 28.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 25.12.2026 in China, vom 24.12.2026 für Euro Stoxx 50 und Nasdaq 100, vom 23.12.2026 für den DAX.",
+  "Die Kurse sind dieselben wie am Sonntag, weil seitdem keine der Börsen geschlossen hat. Die asiatischen Werte vom Montagmorgen sind Zwischenstände. Der Kasten zur stärksten Bewegung bezieht sich auf Freitag, den 25.12.",
+  "Schwerpunkt sind Meldungen seit der Sonntagsausgabe. Was dort schon stand, etwa Chinas Industriegewinne vom Sonntag, die Lage im Irak und die Huthi-Angriffe auf Riad, wird nicht wiederholt.",
+  "Gewinner und Verlierer: Für den Euro Stoxx 50 fehlt die Liste, der Schlussbericht nennt nur einzelne Werte. Beim DAX schloss am 23.12. nach dem Bericht nur Zalando im Minus. Für MSCI World, Shanghai und Shenzhen gibt es keine belastbare Liste.",
+  "Veröffentlichte Zahlen: Keine Quartalszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt. Die OpenAI-Zahlen sind ein Medienbericht, keine Veröffentlichung des Unternehmens.",
+  "Ölpreis: Die Quellen nennen für Brent am Montagmorgen Werte zwischen gut 88 und knapp 91 Dollar.",
+  "Yes Bank: Reuters und Nikkei nennen unterschiedliche Zielbeteiligungen, eine offizielle Bestätigung der Höhe fehlt.",
+  "Nur aus einer Quelle belegt: Reiches Aussagen zur Ökostrom-Reform, die Gaspreise, die Altkleider-Regeln und die Rüstungsexporte, alle von dpa-AFX. Den Originalartikel der Financial Times konnte ich nicht lesen.",
+  "Der Termin 1. Januar für das Chipgesetz stammt von SiliconANGLE, einem Fachmedium außerhalb der Stammliste. Auch ABC News, Gulf News und Nikkei Asia stehen dort nicht.",
+  "Ältere Angaben: Die Meldung zu Seltenen Erden stammt vom 23.12., der CNBC-Bericht zu OpenAI vom 4.12.",
+  "Bei Quellen ohne Uhrzeit war keine eindeutige zu finden. Uhrzeiten von CNBC, Yahoo Finance und Nikkei Asia sind in deutsche Zeit umgerechnet."
  ]
 }
