@@ -1,7 +1,7 @@
 {
  "kind": "tag",
  "dateLabel": "Dienstag, 29. Dezember 2026",
- "updatedAt": "2026-12-29T05:51:14Z",
+ "updatedAt": "2026-12-29T05:52:07Z",
  "top": [
   {
    "head": "USA greifen Kuba an:",
@@ -281,6 +281,18 @@
      ]
     },
     {
+     "region": "USA",
+     "topic": "Konjunktur",
+     "head": "US-Handelsdefizit bei Waren erreicht Rekord",
+     "text": "Das Defizit stieg im November um 8,7 Prozent auf 162,7 Milliarden Dollar, wie das Statistikamt am Montag meldete. Der alte Höchststand lag bei 161,5 Milliarden im März 2025. Treiber sind Importe von Technik für KI-Rechenzentren, während die Exporte um 3 Prozent fielen. Der Außenhandel dürfte damit das Wachstum im vierten Quartal erneut bremsen. Trumps Zölle haben das Defizit nicht verkleinert.",
+     "sources": [
+      {
+       "name": "Reuters über WHBL, 28.12.",
+       "url": "https://whbl.com/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/"
+      }
+     ]
+    },
+    {
      "region": "DE",
      "topic": "Energie",
      "head": "Tankrabatt endet, der Preisdeckel fängt das nicht auf",
@@ -371,24 +383,12 @@
        "url": "https://www.wiwo.de/politik/deutschland/kosten-fuer-arbeitslosigkeit-sind-2025-auf-849-milliarden-euro-gestiegen/100280632.html"
       }
      ]
-    },
-    {
-     "region": "Welt",
-     "topic": "Unternehmen",
-     "head": "Europa verliert unter den wertvollsten Konzernen weiter an Boden",
-     "text": "Von den 100 wertvollsten börsennotierten Unternehmen sitzen 64 in den USA und nur noch 16 in Europa, zeigt eine am Dienstag gemeldete EY-Auswertung mit Stand 24. Dezember. Ende 2007 waren es in Europa 46. SAP rutschte von Platz 45 auf 71, Nvidia verlor ein Viertel seines Werts und fiel von Rang 1 auf 4. Europa fehlen große KI-Konzerne, das Kapital fließt in die USA.",
-     "sources": [
-      {
-       "name": "dpa-AFX über ariva, 29.12. 06:12 Uhr",
-       "url": "https://www.ariva.de/news/ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-12253240"
-      }
-     ]
     }
    ]
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 29.12.2026, 06:51 Uhr deutscher Zeit. Kurse: Schluss vom 28.12.2026.",
+  "Stand der Ausgabe: 29.12.2026, 06:52 Uhr deutscher Zeit. Kurse: Schluss vom 28.12.2026.",
   "Veröffentlichte Zahlen: Keine Quartals- oder Jahreszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
   "Euro Stoxx 50: Die Liste von finanzen.at enthält ASML nicht, obwohl die Aktie laut dpa-AFX 2,1 Prozent gewann. Ich habe sie ergänzt; weitere Lücken in der Liste sind möglich. finanzen.at nennt im Text zudem einen niedrigeren Schlussstand von 6.284,83 Punkten, dpa-AFX 6.290,64.",
   "ASML steht mit zwei Werten da, weil die Aktie in Amsterdam und New York gehandelt wird und dort zu verschiedenen Zeiten schließt.",
@@ -397,7 +397,7 @@
   "MSCI World: Die Veränderung ist aus den Schlussständen vom 25.12. und 28.12. berechnet.",
   "Werte vom Dienstagmorgen, etwa Brent und Asiens Börsen, sind Zwischenstände.",
   "Hormus: Der Iran spricht von drei Tankern, die auf Minen gelaufen seien. Die britische Behörde meldete für Montag zwei getroffene Schiffe.",
-  "Nur aus einer Quelle belegt: Kanada-Zölle, Bayer, chinesisches KI-Gesetz, Lufthansa, Südkoreas Exporte, IAB-Kosten und EY-Auswertung.",
+  "Nur aus einer Quelle belegt: Kanada-Zölle, US-Handelsdefizit, Bayer, chinesisches KI-Gesetz, Lufthansa, Südkoreas Exporte und IAB-Kosten.",
   "Vom Handelsblatt-Interview zum Spritpreisdeckel war nur der frei zugängliche Teil lesbar. Nau.ch und ADAC stehen nicht auf der Stammliste der Quellen, ihre Angaben ergänzen Handelsblatt und dpa.",
   "Bei Quellen ohne Uhrzeit war keine eindeutige zu finden. CNBC-Zeiten sind in deutsche Zeit umgerechnet."
  ]
