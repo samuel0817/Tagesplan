@@ -1,386 +1,391 @@
 {
  "kind": "tag",
- "dateLabel": "Dienstag, 29. Dezember 2026",
- "updatedAt": "2026-12-29T05:52:07Z",
+ "dateLabel": "Mittwoch, 30. Dezember 2026",
+ "updatedAt": "2026-12-30T05:52:29Z",
  "top": [
   {
-   "head": "USA greifen Kuba an:",
-   "text": "US-Kampfjets trafen in der Nacht zum Montag Militärziele in Havanna. Die Börsen reagierten kaum, belastet wurden vor allem Kreuzfahrt- und Flugaktien."
+   "head": "Ölkrieg am Golf weitet sich aus:",
+   "text": "In der Nacht zum Mittwoch wurde ein Tanker an einer Aramco-Raffinerie am Roten Meer getroffen, Trump erwägt neue Angriffe auf den Iran. Brent fiel am frühen Mittwoch trotzdem auf 88,90 Dollar."
   },
   {
-   "head": "China droht wegen des Chipgesetzes:",
-   "text": "Peking kündigte am Montag entschlossene Gegenmaßnahmen an, falls die US-Regeln am 1. Januar in Kraft treten. Auch ASML und die EU sind alarmiert."
+   "head": "US-Renditen steigen über 5 Prozent:",
+   "text": "Zehnjährige Staatsanleihen brachten am Dienstag 5,06 Prozent. Der Markt rechnet mit einer weiteren Zinserhöhung der Fed im Januar."
   },
   {
-   "head": "Weitere Tanker bei Hormus getroffen:",
-   "text": "Der Iran lehnt Verhandlungen ohne Ende von Sanktionen und Seeblockade ab. Brent stieg am Dienstagmorgen auf gut 91 Dollar."
+   "head": "Hacker stehlen Google-Code:",
+   "text": "Alphabet meldete am Dienstag den Diebstahl von Code zweier Gemini-Modelle. Die Aktie verlor 1,6 Prozent."
   },
   {
-   "head": "Kanadas Autoindustrie droht ein Zoll von 50 Prozent:",
-   "text": "Trumps Frist läuft am 1. Januar ab. Einen Erlass gab es am Montag noch nicht, Honda nennt den Satz katastrophal."
+   "head": "China fördert E-Autos wieder direkt:",
+   "text": "Ab 2027 gibt es bis zu 13.000 Yuan pro Kauf, reine Verbrenner gehen leer aus. Das wurde am frühen Mittwoch gemeldet."
   },
   {
-   "head": "Tanken wird zum Jahreswechsel teurer:",
-   "text": "Der Tankrabatt von rund 17 Cent endet am Donnerstag. Der Preisdeckel ab 6. Januar gleicht das nach Berechnungen nicht aus."
+   "head": "Commerzbank wehrt sich gegen UniCredit:",
+   "text": "Der Aufsichtsrat lehnte am Dienstag den Austausch von neun Mitgliedern ab. Entschieden wird am 4. Februar."
   }
  ],
  "markets": {
   "rows": [
    {
     "name": "DAX",
-    "value": "26.454,58",
-    "change": "+0,57 %",
-    "note": "28.12., Xetra-Schluss",
-    "srcName": "finanzen.net, 28.12. 17:57 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/xetra-handel-dax-schlussendlich-im-plus-16135556",
+    "value": "26.493,64",
+    "change": "+0,15 %",
+    "note": "29.12., Xetra-Schluss",
+    "srcName": "finanzen.net, 29.12.",
+    "url": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-liegt-zum-ende-des-dienstagshandels-im-plus-16136936",
     "movers": {
-     "note": "Xetra-Schluss 28.12.",
-     "srcName": "finanzen.net, 28.12. 17:57 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/xetra-handel-dax-schlussendlich-im-plus-16135556",
+     "note": "Xetra-Schluss 29.12.",
+     "srcName": "finanzen.net, 29.12.",
+     "url": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-liegt-zum-ende-des-dienstagshandels-im-plus-16136936",
      "up": [
       {
+       "name": "Siemens Energy",
+       "change": "+1,84 %"
+      },
+      {
+       "name": "Volkswagen Vz.",
+       "change": "+1,34 %"
+      },
+      {
        "name": "Rheinmetall",
-       "change": "+3,19 %",
-       "why": "Rüstungswerte waren nach dem US-Angriff auf Kuba gefragt."
+       "change": "+1,33 %",
+       "why": "Rüstungswerte erholten sich weiter von ihren Verlusten im Jahresverlauf."
       },
       {
-       "name": "Commerzbank",
-       "change": "+2,15 %"
+       "name": "BMW",
+       "change": "+1,19 %"
       },
       {
-       "name": "adidas",
-       "change": "+1,44 %"
-      },
-      {
-       "name": "Merck",
-       "change": "+1,43 %"
-      },
-      {
-       "name": "Fresenius Medical Care",
-       "change": "+1,39 %"
+       "name": "SAP",
+       "change": "+0,79 %"
       }
      ],
      "down": [
       {
-       "name": "BMW",
-       "change": "−1,21 %",
-       "why": "Autowerte gaben nach ihrer jüngsten Erholung wieder nach."
+       "name": "Henkel Vz.",
+       "change": "−1,13 %"
       },
       {
-       "name": "Volkswagen Vz.",
-       "change": "−1,12 %",
-       "why": "Autowerte gaben nach ihrer jüngsten Erholung wieder nach."
+       "name": "Merck",
+       "change": "−1,05 %"
       },
       {
-       "name": "Mercedes-Benz",
-       "change": "−0,88 %",
-       "why": "Autowerte gaben nach ihrer jüngsten Erholung wieder nach."
+       "name": "Bayer",
+       "change": "−1,04 %"
       }
      ]
     }
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.290,64",
-    "change": "+0,53 %",
-    "note": "28.12., Schluss",
-    "srcName": "dpa-AFX über ariva, 28.12. 18:05 Uhr",
-    "url": "https://www.ariva.de/news/aktien-europa-schluss-eurostoxx-im-plus-us-angriff-auf-12253035",
+    "value": "6.296,88",
+    "change": "+0,10 %",
+    "note": "29.12., Schluss",
+    "srcName": "dpa-AFX über ariva, 29.12. 18:01 Uhr",
+    "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-jahresendrally-stockt-in-12253813",
     "movers": {
-     "note": "Schluss 28.12.; ASML nach dpa-AFX ergänzt",
-     "srcName": "finanzen.at, 28.12. 17:58 Uhr",
-     "url": "https://www.finanzen.at/nachrichten/aktien/freundlicher-handel-in-europa-euro-stoxx-50-zum-ende-des-montagshandels-freundlich-1036854660",
+     "note": "Schluss 29.12.; Eni, Danone und AB InBev nach dpa-AFX ergänzt",
+     "srcName": "finanzen.ch, 29.12.",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/optimismus-in-europa-boersianer-lassen-euro-stoxx-50-zum-handelsende-steigen-1036855709",
      "up": [
       {
+       "name": "Eni",
+       "change": "+1,9 %",
+       "why": "Ölwerte profitierten von zeitweise höheren Ölpreisen nach Tankerangriffen bei Hormus."
+      },
+      {
+       "name": "Siemens Energy",
+       "change": "+1,84 %"
+      },
+      {
        "name": "Rheinmetall",
-       "change": "+3,19 %",
-       "why": "Rüstungswerte waren nach dem US-Angriff auf Kuba gefragt."
+       "change": "+1,33 %",
+       "why": "Rüstungswerte erholten sich weiter von ihren Verlusten im Jahresverlauf."
       },
       {
-       "name": "ASML",
-       "change": "+2,1 %"
+       "name": "UniCredit",
+       "change": "+1,28 %"
       },
       {
-       "name": "adidas",
-       "change": "+1,44 %"
-      },
-      {
-       "name": "Deutsche Bank",
-       "change": "+1,08 %"
-      },
-      {
-       "name": "SAP",
-       "change": "+1,01 %"
+       "name": "BMW",
+       "change": "+1,19 %"
       }
      ],
      "down": [
       {
-       "name": "BMW",
-       "change": "−1,21 %",
-       "why": "Autowerte gaben nach ihrer jüngsten Erholung wieder nach."
+       "name": "Danone",
+       "change": "−1,4 %",
+       "why": "Defensive Lebensmittel- und Getränkewerte gaben nach."
       },
       {
-       "name": "Mercedes-Benz",
-       "change": "−0,88 %",
-       "why": "Autowerte gaben nach ihrer jüngsten Erholung wieder nach."
+       "name": "Anheuser-Busch InBev",
+       "change": "−1,3 %",
+       "why": "Defensive Lebensmittel- und Getränkewerte gaben nach."
       },
       {
-       "name": "Airbus",
-       "change": "−0,43 %"
+       "name": "Bayer",
+       "change": "−1,04 %"
       }
      ]
     }
    },
    {
     "name": "Nasdaq 100",
-    "value": "27.924,63",
-    "change": "−0,28 %",
-    "note": "28.12., Schluss",
-    "srcName": "finanzen.net, 28.12. 22:32 Uhr",
-    "url": "https://www.finanzen.net/nachricht/aktien/schwacher-handel-in-new-york-nasdaq-100-verliert-zum-ende-des-montagshandels-16135782",
+    "value": "27.755,77",
+    "change": "−0,60 %",
+    "note": "29.12., Schluss",
+    "srcName": "dpa-AFX über ariva, 29.12. 22:21 Uhr",
+    "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931",
     "movers": {
-     "note": "Schluss 28.12.",
-     "srcName": "finanzen.net, 28.12. 22:32 Uhr",
-     "url": "https://www.finanzen.net/nachricht/aktien/schwacher-handel-in-new-york-nasdaq-100-verliert-zum-ende-des-montagshandels-16135782",
+     "note": "Schluss 29.12.",
+     "srcName": "finanzen.net, 29.12.",
+     "url": "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145",
      "up": [
       {
-       "name": "ASML",
-       "change": "+4,28 %"
+       "name": "Moderna",
+       "change": "+6,89 %",
+       "why": "Ein Berufungsgericht ersparte dem Konzern eine Patentzahlung von 1,3 Milliarden Dollar."
       },
       {
-       "name": "Lam Research",
-       "change": "+3,84 %"
+       "name": "Fortinet",
+       "change": "+2,57 %",
+       "why": "IT-Sicherheitswerte waren nach den jüngsten Cyberangriffen gefragt."
       },
       {
-       "name": "Teradyne",
-       "change": "+3,50 %"
+       "name": "Cisco",
+       "change": "+2,08 %"
       },
       {
-       "name": "Intel",
-       "change": "+2,40 %"
+       "name": "Palo Alto Networks",
+       "change": "+1,52 %",
+       "why": "IT-Sicherheitswerte waren nach den jüngsten Cyberangriffen gefragt."
       },
       {
-       "name": "KLA",
-       "change": "+2,28 %"
+       "name": "Autodesk",
+       "change": "+1,52 %"
       }
      ],
      "down": [
       {
-       "name": "Moderna",
-       "change": "−6,39 %"
+       "name": "Astera Labs",
+       "change": "−5,31 %"
       },
       {
-       "name": "Rocket Lab",
-       "change": "−3,96 %"
+       "name": "Micron",
+       "change": "−4,54 %",
+       "why": "Anleger fürchten Chinas Vergeltung für das US-Chipgesetz."
       },
       {
-       "name": "Strategy",
-       "change": "−3,49 %",
-       "why": "Der Bitcoin-Kurs fiel auf rund 48.700 Dollar."
+       "name": "Arm",
+       "change": "−3,92 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.746,45",
-    "change": "−0,12 %",
-    "note": "28.12., Schluss; Veränderung gegenüber 25.12. berechnet",
-    "srcName": "finanzen.net, 28.12.",
+    "value": "4.737,06",
+    "change": "−0,20 %",
+    "note": "29.12., Schluss; Veränderung gegenüber 28.12. berechnet",
+    "srcName": "finanzen.net, 29.12.",
     "url": "https://www.finanzen.net/index/msci-world"
    },
    {
     "name": "Shanghai",
-    "value": "3.553,67",
-    "change": "−0,11 %",
-    "note": "28.12., Schluss",
-    "srcName": "Investing.com, 28.12.",
+    "value": "3.562,50",
+    "change": "+0,25 %",
+    "note": "29.12., Schluss",
+    "srcName": "Investing.com, 29.12.",
     "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
    },
    {
-    "name": "Stärkste Bewegung: Kospi",
-    "value": "5.139,09",
-    "change": "−2,05 %",
-    "note": "28.12., Schluss",
-    "srcName": "Investing.com, 28.12.",
-    "url": "https://www.investing.com/indices/kospi-historical-data"
+    "name": "Stärkste Bewegung: BIST 100",
+    "value": "11.475,92",
+    "change": "+3,92 %",
+    "note": "29.12., Schluss in Istanbul",
+    "srcName": "Investing.com, 29.12.",
+    "url": "https://www.investing.com/indices/major-indices"
    }
   ],
-  "comment": "Der DAX stieg am Montag bei dünnem Handel den sechsten Tag in Folge, während das US-Chipgesetz Technologiewerte in Asien und New York drückte. Am Dienstagmorgen erholten sich Asiens Börsen, weil eine Eskalation um Kuba ausblieb: Der Kospi lag im Verlauf 1,5 Prozent im Plus."
+  "comment": "Der DAX stieg am Dienstag bei dünnem Handel den siebten Tag in Folge, die Rally verliert aber an Kraft. In New York drückten der Code-Diebstahl bei Google, Sorgen vor Chinas Vergeltung für das US-Chipgesetz und steigende Renditen die Techwerte."
  },
  "sections": [
   {
    "name": "Meldungen",
    "items": [
     {
-     "region": "USA",
+     "region": "Welt",
      "topic": "Konflikt",
-     "head": "USA greifen Kuba an, die Märkte bleiben ruhig",
-     "text": "US-Kampfjets griffen in der Nacht zum Montag Ziele des kubanischen Drohnen- und Raketenprogramms in Havanna an, darunter eine Werft im Hafen. Kuba bricht die Beziehungen zu den USA ab, Trump hält weitere Schläge offen. Die US-Luftfahrtbehörde sperrte den kubanischen Luftraum für US-Airlines; Norwegian Cruise Line verlor 3,0 Prozent, Royal Caribbean 2,3 und Delta 0,8 Prozent. Öl sprang nur kurz an, weil Kuba als Lieferant keine Rolle spielt. Teuer würde es erst, wenn Havanna zurückschlägt oder Handelswege in der Karibik betroffen sind.",
+     "head": "Tanker an Aramco-Raffinerie getroffen, jetzt ist auch das Rote Meer in Gefahr",
+     "text": "Ein Geschoss traf in der Nacht zum Mittwoch einen Tanker an der saudischen Raffinerie Dschasan am Roten Meer, wie die britische Schifffahrtsbehörde meldete. Wer dahintersteckt, ist offen. Am Dienstag hatten die Huthi Angriffe auf saudische Energieanlagen für sich beansprucht, Riad bestätigte das zunächst nicht. Sie riefen zudem zur Räumung von sieben Häfen auf, darunter Dschidda und Yanbu. Yanbu ist Saudi-Arabiens wichtigster Exporthafen abseits von Hormus. Fällt auch dieser Weg aus, droht ein kräftiger Sprung beim Ölpreis.",
      "sources": [
       {
-       "name": "CNBC, 28.12. 16:00 Uhr",
-       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
-      },
-      {
-       "name": "CNBC, 28.12.",
-       "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
-      },
-      {
-       "name": "dpa-AFX über ariva, 29.12. 06:35 Uhr",
-       "url": "https://www.ariva.de/news/roundup-usa-nach-militaerschlag-gegen-kuba-unter-druck-12253252"
-      },
-      {
-       "name": "AP über KSAT, 28.12.",
-       "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
-      }
-     ]
-    },
-    {
-     "region": "China",
-     "topic": "Handel",
-     "head": "Peking droht mit Gegenmaßnahmen gegen das US-Chipgesetz",
-     "text": "China kündigte am Montag entschlossene Gegenmaßnahmen an, falls das Gesetz wie erwartet am 1. Januar in Kraft tritt, nannte aber keine Schritte. Beobachter halten schärfere Regeln für Seltene Erden für möglich, das träfe auch die europäische Industrie. ASML warnt, dass die Wartung seiner Maschinen in China schwieriger wird; JPMorgan hält 2028 einen Umsatzrückgang von 10 Prozent für möglich. Die EU-Kommission will europäische Interessen notfalls schützen.",
-     "sources": [
-      {
-       "name": "dpa über Handelsblatt, 28.12. 08:54 Uhr",
-       "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-mit-china-trump-will-chipgesetz-ohne-unterschrift-passieren-lassen/100280492.html"
-      },
-      {
-       "name": "Nau.ch, 28.12. 11:24 Uhr",
-       "url": "https://www.nau.ch/news/wirtschaft/chinas-regierung-stellt-sich-gegen-us-chip-gesetz-67219744"
+       "name": "Reuters über Investing.com, 30.12. 06:02 Uhr",
+       "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
       }
      ]
     },
     {
      "region": "Welt",
-     "topic": "Energie",
-     "head": "Tankerangriffe bei Hormus treiben den Ölpreis wieder an",
-     "text": "Nahe Oman wurden am Montag nach britischen Angaben zwei weitere Tanker getroffen, das US-Militär zerstörte eine iranische Seedrohne, die Minen legen sollte. Teheran will nicht verhandeln, solange Sanktionen und US-Seeblockade bestehen. Brent schloss am Montag noch 0,7 Prozent niedriger bei 90,15 Dollar und stieg am Dienstagmorgen auf 91,21 Dollar. Die strategische Ölreserve der USA ist auf den tiefsten Stand seit Beginn der Statistik 1982 gefallen, damit schrumpft der Puffer gegen weitere Ausfälle.",
+     "topic": "Konflikt",
+     "head": "Trump erwägt neue Großangriffe auf den Iran, Öl wird trotzdem billiger",
+     "text": "Trump denkt über eine Wiederaufnahme großer Militäroperationen in den kommenden Wochen nach, berichtete Axios am Dienstag unter Berufung auf zwei US-Quellen. Eine Entscheidung gibt es nicht, direkte Gespräche mit Teheran auch nicht. Brent fiel am frühen Mittwoch auf 88,90 Dollar, nach 90,15 Dollar am Montagabend. Der Branchenverband API schätzt, dass die US-Rohöllager um 8,5 Millionen Barrel gewachsen sind, und für 2027 wird ein Überangebot erwartet. Neue Angriffe könnten den Preis schnell wieder drehen: Am Dienstag explodierte südlich des irakischen Al-Faw ein Geschoss nahe einem Tanker.",
      "sources": [
       {
-       "name": "Reuters über Investing.com, 29.12.",
-       "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689"
+       "name": "Investing.com, 30.12. 01:59 Uhr",
+       "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980"
       },
       {
-       "name": "CNBC, 29.12. 04:59 Uhr",
-       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+       "name": "Investing.com zum Axios-Bericht, 29.12.",
+       "url": "https://www.investing.com/news/economy-news/vance-meets-israeli-security-chief-as-trump-weighs-next-steps-on-iran-axios-repor-5106983"
       }
      ]
     },
     {
      "region": "USA",
-     "topic": "Handel",
-     "head": "Autos aus Kanada: Zoll könnte am Freitag auf 50 Prozent steigen",
-     "text": "Trump hatte im August angedroht, die Zölle auf kanadische Autos und Teile zum 1. Januar von 25 auf 50 Prozent zu verdoppeln. Am Montag lag dafür noch kein Erlass vor, der US-Botschafter in Kanada hält einen Aufschub für möglich, rät aber, die Drohung sehr ernst zu nehmen. Am stärksten träfe es Toyota und Honda, die zusammen 76,5 Prozent der kanadischen Autos bauen. Für US-Käufer würden viele Modelle teurer.",
+     "topic": "Zinsen",
+     "head": "US-Renditen über 5 Prozent, der Markt rechnet mit der nächsten Zinserhöhung",
+     "text": "Die Rendite zehnjähriger US-Staatsanleihen stieg am Dienstag auf 5,06 Prozent, die dreißigjährige auf 5,46 Prozent. Eine Auktion siebenjähriger Papiere über 44 Milliarden Dollar traf auf schwache Nachfrage. Die Teuerung lag im November nach dem Fed-Maß PCE bei 3,8 Prozent, der Markt sieht eine Wahrscheinlichkeit von 85 Prozent für eine weitere Erhöhung im Januar. Der Leitzins liegt bei 4,0 bis 4,25 Prozent. Das verteuert Kredite und drückt vor allem hoch bewertete Techaktien. Am Mittwochabend erscheint das Protokoll der Dezembersitzung.",
      "sources": [
       {
-       "name": "CNBC, 28.12. 14:00 Uhr",
-       "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+       "name": "CNBC, 29.12. 22:11 Uhr",
+       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
       }
      ]
     },
     {
      "region": "USA",
-     "topic": "Konjunktur",
-     "head": "US-Handelsdefizit bei Waren erreicht Rekord",
-     "text": "Das Defizit stieg im November um 8,7 Prozent auf 162,7 Milliarden Dollar, wie das Statistikamt am Montag meldete. Der alte Höchststand lag bei 161,5 Milliarden im März 2025. Treiber sind Importe von Technik für KI-Rechenzentren, während die Exporte um 3 Prozent fielen. Der Außenhandel dürfte damit das Wachstum im vierten Quartal erneut bremsen. Trumps Zölle haben das Defizit nicht verkleinert.",
-     "sources": [
-      {
-       "name": "Reuters über WHBL, 28.12.",
-       "url": "https://whbl.com/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Energie",
-     "head": "Tankrabatt endet, der Preisdeckel fängt das nicht auf",
-     "text": "Am Donnerstag läuft der Tankrabatt von rund 17 Cent je Liter aus. Ab dem 6. Januar gelten täglich berechnete Höchstpreise, zunächst bis Ende April. Das RWI rechnet damit nur mit 10 bis 15 Euro Ersparnis bei 800 Litern im Jahr. Auch die Leiter der Spritpreis-Taskforce von Union und SPD erwarten laut einem am Dienstag veröffentlichten Interview steigende Preise zum Jahresanfang. Das trifft Pendler und Speditionen und hält die Inflation hoch.",
-     "sources": [
-      {
-       "name": "Handelsblatt, 29.12. 04:00 Uhr",
-       "url": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html"
-      },
-      {
-       "name": "ADAC, Datum unklar",
-       "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
-      }
-     ]
-    },
-    {
-     "region": "DE",
      "topic": "Unternehmen",
-     "head": "Bayers Glyphosat-Vergleich wird angefochten",
-     "text": "Einige Klägeranwälte haben kurz vor Weihnachten Berufung gegen den im November genehmigten Sammelvergleich in Missouri eingelegt, wie am Montag bekannt wurde. Er ist bis zu 7,25 Milliarden Dollar schwer und soll Zehntausende Klagen beenden. Bayer will die Genehmigung verteidigen, die Umsetzung kann sich aber verzögern. Die Aktie schloss 0,2 Prozent höher, der Markt sieht darin bisher keine große Gefahr.",
+     "head": "Hacker stehlen Code von zwei Google-KI-Modellen",
+     "text": "Alphabet meldete am Dienstag der Börsenaufsicht, dass ein Angreifer Code von Gemini 4 Hydrogen und Gemini 4 Carbon kopiert hat. Er kam am 24. und 25. Dezember mit den Zugangsdaten eines Mitarbeiters in eine Testumgebung. Hinweise auf den Abfluss von Nutzerdaten oder auf manipulierte Modelle sieht Google nicht. Die Aktie verlor 1,6 Prozent und war Schlusslicht im Dow. Für die KI-Branche ist das ein ernstes Problem, weil ihr Wert zu großen Teilen in genau diesem Code steckt.",
      "sources": [
       {
-       "name": "dpa-AFX über finanzen.net, 28.12. 18:03 Uhr",
-       "url": "https://www.finanzen.net/nachricht/aktien/rechtsstreit-bayer-aktie-fester-berufungen-gegen-genehmigung-des-glyphosat-vergleichs-eingelegt-00-16134571"
+       "name": "Handelsblatt, 29.12. 19:50 Uhr",
+       "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
+      },
+      {
+       "name": "CBS News, 29.12. 17:15 Uhr",
+       "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+      },
+      {
+       "name": "dpa-AFX über ariva, 29.12. 22:21 Uhr",
+       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931"
       }
      ]
     },
     {
      "region": "China",
      "topic": "Regulierung",
-     "head": "China bringt sein erstes umfassendes KI-Gesetz auf den Weg",
-     "text": "Der Entwurf ging am Montag in die erste Lesung beim Ständigen Ausschuss des Volkskongresses. Er regelt, wer bei Verstößen gegen Sicherheitsvorgaben haftet, und stuft KI-Systeme in Klassen mit unterschiedlichen Pflichten ein. Zugleich will Peking Forschung und Einsatz in der Wirtschaft fördern. Für Alibaba oder DeepSeek bedeutet das klarere, aber auch strengere Regeln; welche Technologien besonders streng behandelt werden, ist offen.",
+     "head": "China zahlt 2027 wieder direkte Kaufprämien für E-Autos",
+     "text": "Privatkäufer bekommen im neuen Jahr 6 Prozent des Kaufpreises, höchstens 13.000 Yuan oder rund 1.820 Euro, auch ohne ein altes Auto abzugeben. Das geht aus Angaben der Planungsbehörde und des Finanzministeriums hervor, über die am frühen Mittwoch berichtet wurde. Reine Verbrenner fallen aus der Förderung. Der Inlandsabsatz war von Januar bis November um 23 Prozent eingebrochen. Für VW, BMW und Mercedes ist der Ausschluss der Verbrenner ein Nachteil, weil sie in China bei E-Autos schwächer sind als die heimische Konkurrenz.",
      "sources": [
       {
-       "name": "dpa-AFX über boerse.de, 28.12. 10:04 Uhr",
-       "url": "https://www.boerse.de/nachrichten/China-treibt-Plaene-fuer-umfassendes-KI-Gesetz-voran/38788015"
-      }
-     ]
-    },
-    {
-     "region": "USA",
-     "topic": "Regulierung",
-     "head": "Pentagon streicht Chinas Speicherriesen CXMT von der Militärliste",
-     "text": "Das US-Verteidigungsministerium nahm CXMT am Montag von der Liste mutmaßlicher Helfer des chinesischen Militärs, nachdem ein Gericht das Verfahren bei einem anderen Konzern beanstandet hatte. Freigesprochen ist CXMT nicht, eine neue Aufnahme bleibt möglich. Die Aktie stieg am Dienstag in Shanghai um 1,1 Prozent, der Konkurrent Micron hatte am Montag 1,8 Prozent verloren. Das neue Chipgesetz dürfte CXMT den Kauf von Fertigungsmaschinen trotzdem erschweren.",
-     "sources": [
-      {
-       "name": "Reuters über Investing.com, 28.12.",
-       "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
+       "name": "Handelsblatt, 30.12. 03:14 Uhr",
+       "url": "https://www.handelsblatt.com/unternehmen/industrie/asien-china-will-mit-kaufpraemien-den-absatz-von-e-autos-ankurbeln/100280957.html"
       },
       {
-       "name": "dpa-AFX über ariva, 29.12. 06:07 Uhr",
-       "url": "https://www.ariva.de/news/chinas-chipriese-cxmt-erzielt-teilerfolg-in-den-usa-12253237"
+       "name": "dpa-AFX über ariva, 27.12. 10:20 Uhr",
+       "url": "https://www.ariva.de/news/gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-12252096"
       }
      ]
     },
     {
      "region": "DE",
      "topic": "Unternehmen",
-     "head": "Lufthansa: Kabinenpersonal lehnt Tarifpaket ab",
-     "text": "Nur 33,8 Prozent der UFO-Mitglieder stimmten für den Abschluss, teilte die Gewerkschaft am Montag mit. Er sah für 2027 eine Nullrunde und ab März 2028 ein Plus von 2,5 Prozent vor, dazu Kündigungsschutz bis Ende 2029. Für rund 20.000 Beschäftigte ist die Bezahlung damit wieder offen. Lufthansa verliert Planungssicherheit bei den Personalkosten, neue Konflikte werden wahrscheinlicher.",
+     "head": "Commerzbank-Aufsichtsrat stemmt sich gegen UniCredit",
+     "text": "Das Gremium lehnte am Dienstag den Plan der UniCredit ab, 9 der 20 Aufsichtsräte vorzeitig auszutauschen. Es sieht seine Kontrollfunktion gefährdet und will die reguläre Hauptversammlung am 19. Mai abwarten. Von zehn Kandidaten stuft UniCredit selbst nur vier als unabhängig ein. Entschieden wird am 4. Februar auf einer außerordentlichen Hauptversammlung. Mit knapp 50 Prozent der Aktien hat UniCredit die klar besseren Karten, zumal der Bund seinen Widerstand aufgegeben hat.",
      "sources": [
       {
-       "name": "Handelsblatt, 28.12. 13:34 Uhr",
-       "url": "https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern/100280636.html"
+       "name": "dpa-AFX über ariva, 29.12. 11:01 Uhr",
+       "url": "https://www.ariva.de/news/commerzbank-aufsichtsrat-warnt-vor-unicredit-uebermacht-12253444"
+      },
+      {
+       "name": "finanzen.net, 29.12.",
+       "url": "https://www.finanzen.net/nachricht/aktien/machtkampf-commerzbank-aktie-hoeher-aufsichtsrat-stemmt-sich-gegen-unicredit-umbau-00-16136250"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Energie",
+     "head": "Gaspreis fällt, Deutschlands Speicher sind nicht einmal halb voll",
+     "text": "Erdgas kostete am Dienstagnachmittag 64,40 Euro je Megawattstunde, 3,5 Prozent weniger als am Vortag. Die erwartete Kälte fällt milder aus, dazu liefert der Wind viel Strom. Am Morgen hatten die Tankerangriffe bei Hormus den Preis noch auf fast 70 Euro getrieben. Die deutschen Speicher waren am Montag zu 45,7 Prozent gefüllt, ein Jahr zuvor zu rund 58 Prozent. Bei einem Kälteeinbruch bleiben Industrie und Haushalte damit anfällig für Preissprünge.",
+     "sources": [
+      {
+       "name": "dpa-AFX über finanzen.net, 29.12. 14:12 Uhr",
+       "url": "https://www.finanzen.net/nachricht/rohstoffe/energiemarkt-gaspreis-gibt-deutlich-nach-kaeltewelle-faellt-schwaecher-aus-als-erwartet-00-16136424"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Unternehmen",
+     "head": "Moderna muss 1,3 Milliarden Dollar im Patentstreit nicht zahlen",
+     "text": "Ein US-Berufungsgericht entschied am Dienstag, dass Moderna für Corona-Impfstoffe aus einem Regierungsauftrag nicht haftet. Die Kläger Arbutus und Genevant bekommen damit nur die im März vereinbarten 950 Millionen Dollar. Moderna stieg um 6,9 Prozent, Arbutus stürzte um 18,2 Prozent ab. Die Kläger können das Urteil noch anfechten. Ihre ähnlichen Klagen gegen Pfizer und BioNTech laufen weiter.",
+     "sources": [
+      {
+       "name": "Reuters über WTVB, 29.12.",
+       "url": "https://wtvbam.com/2026/12/29/moderna-wins-us-appeal-avoids-1-3-billion-payment-in-arbutus-patent-settlement/"
+      },
+      {
+       "name": "dpa-AFX über ariva, 29.12. 22:21 Uhr",
+       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931"
+      }
+     ]
+    },
+    {
+     "region": "Indonesien",
+     "topic": "Regulierung",
+     "head": "Indonesien greift bei Bergbaukonzernen kräftig zu",
+     "text": "Ein am späten Montag bekannt gewordener Erlass verpflichtet bestimmte Bergbaufirmen zu einer neuen Abgabe. Der Staat beansprucht 60 Prozent aus der Summe von Nettogewinn, Steuern und Förderabgaben, bereits Gezahltes wird abgezogen. Welche Firmen zahlen müssen, ist offen. Die Bergbauindizes in Jakarta fielen am Dienstag um 3,1 und 3,5 Prozent. Das Land ist ein zentraler Lieferant von Nickel und Kohle, höhere Kosten können Batterien und Edelstahl verteuern.",
+     "sources": [
+      {
+       "name": "Reuters über AsiaOne, 29.12.",
+       "url": "https://www.asiaone.com/asia/indonesian-mining-shares-drop-after-new-60-government-levy-ruling"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Unternehmen",
+     "head": "Oracle leiht sich offenbar fast 16 Milliarden Dollar für OpenAI-Chips",
+     "text": "Der Kredit soll von Broadcom kommen, das die Chips mit OpenAI entwickelt hat, berichtete The Information am Dienstag. Oracle würde die Chips kaufen und könnte sie an OpenAI vermieten. Beide Konzerne hatten zuvor einen Kredit über 15,7 Milliarden Dollar gemeldet, ohne den Partner zu nennen. Damit finanziert ein Lieferant seinen eigenen Absatz. Stockt der KI-Boom, trifft der Ausfall gleich mehrere Konzerne.",
+     "sources": [
+      {
+       "name": "Reuters über WHBL, 29.12.",
+       "url": "https://whbl.com/2026/12/29/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports/"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Regulierung",
+     "head": "US-Behörde prüft Türgriffe bei 3,7 Millionen Teslas",
+     "text": "Die Verkehrssicherheitsbehörde NHTSA stufte ihre Untersuchung am Montag hoch, bekannt wurde das am Dienstag. Bisher ging es um 174.000 Model Y, jetzt sind auch Model S, X, 3 und der Cybertruck betroffen. Die elektronischen Griffe können ausfallen, wenn die 12-Volt-Batterie schwächelt; in 29 Beschwerden ist von eingeschlossenen Insassen die Rede. Stellt die Behörde einen Mangel fest, droht Tesla ein sehr großer Rückruf; ein Software-Update könnte die Kosten begrenzen.",
+     "sources": [
+      {
+       "name": "Investing.com, 29.12.",
+       "url": "https://de.investing.com/news/stock-market-news/nhtsa-weitet-untersuchung-zu-teslaturgriffen-auf-37-millionen-fahrzeuge-aus-3824142"
+      },
+      {
+       "name": "MarketScreener, 29.12.",
+       "url": "https://ch.marketscreener.com/boerse-nachrichten/us-aufsichtsbehoerde-weitet-untersuchung-zu-tesla-tuergriffen-auf-3-7-mio-fahrzeuge-aus-ce7959d8d881f12c"
       }
      ]
     },
     {
      "region": "Südkorea",
-     "topic": "Konjunktur",
-     "head": "KI-Boom: Südkoreas Exporte dürften um 88 Prozent steigen",
-     "text": "Ökonomen erwarten für Dezember ein Exportplus von 87,9 Prozent zum Vorjahr, zeigt eine Reuters-Umfrage vom Dienstag. Im November waren es 100,3 Prozent, der stärkste Anstieg seit mehr als 50 Jahren. Treiber sind Speicherchips für KI-Rechenzentren. Das macht das Land abhängig: Sinken die KI-Investitionen, trifft es Samsung, SK Hynix und den Staatshaushalt zugleich. Die amtlichen Zahlen kommen am Freitag.",
+     "topic": "Regulierung",
+     "head": "Südkorea verbietet Naver die Übernahme der größten Kryptobörse",
+     "text": "Die Wettbewerbsbehörde untersagte am Mittwoch den 11,3 Milliarden Dollar schweren Kauf von Dunamu durch die Finanztochter von Naver. Dunamu wickelt über Upbit rund 70 Prozent des Kryptohandels im Land ab, Naver hält etwa 59 Prozent bei Online-Zahlungen. Die Behörde fürchtet eine Übermacht bei künftigen Won-Stablecoins und hält die angebotenen Zusagen für unzureichend. Die Naver-Aktie verlor im Verlauf 1,4 Prozent.",
      "sources": [
       {
-       "name": "Reuters über Investing.com, 29.12.",
-       "url": "https://www.investing.com/news/economy-news/south-korea-december-exports-seen-rising-879-as-chip-boom-endures-reuters-poll-5105743"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Arbeitslosigkeit kostet den Staat 84,9 Milliarden Euro",
-     "text": "Die Kosten stiegen 2025 um 10,8 Prozent und damit das dritte Jahr in Folge, wie das Forschungsinstitut IAB am Montag meldete. Das entspricht 1,88 Prozent der Wirtschaftsleistung. 2026 ging es laut IAB weiter nach oben, aber langsamer. Das Geld fehlt für Investitionen und Entlastungen, und die Industrie plant 2027 weiteren Stellenabbau.",
-     "sources": [
+       "name": "Investing.com, 30.12.",
+       "url": "https://investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087"
+      },
       {
-       "name": "dpa über WirtschaftsWoche, 28.12. 15:48 Uhr",
-       "url": "https://www.wiwo.de/politik/deutschland/kosten-fuer-arbeitslosigkeit-sind-2025-auf-849-milliarden-euro-gestiegen/100280632.html"
+       "name": "CNBC, 30.12.",
+       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
       }
      ]
     }
@@ -388,17 +393,17 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 29.12.2026, 06:52 Uhr deutscher Zeit. Kurse: Schluss vom 28.12.2026.",
+  "Stand der Ausgabe: 30.12.2026, 06:52 Uhr deutscher Zeit. Kurse: Schluss vom 29.12.2026.",
   "Veröffentlichte Zahlen: Keine Quartals- oder Jahreszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
-  "Euro Stoxx 50: Die Liste von finanzen.at enthält ASML nicht, obwohl die Aktie laut dpa-AFX 2,1 Prozent gewann. Ich habe sie ergänzt; weitere Lücken in der Liste sind möglich. finanzen.at nennt im Text zudem einen niedrigeren Schlussstand von 6.284,83 Punkten, dpa-AFX 6.290,64.",
-  "ASML steht mit zwei Werten da, weil die Aktie in Amsterdam und New York gehandelt wird und dort zu verschiedenen Zeiten schließt.",
-  "Gewinner und Verlierer: Für viele Werte nennt keine seriöse Quelle einen Grund, auch nicht für den Kurssturz bei Moderna. Für MSCI World, Shanghai und Kospi fehlt eine belastbare Liste.",
-  "Kospi: stärkster Ausschlag unter den großen Indizes, die ich geprüft habe. Eine vollständige Weltliste lag nicht vor.",
-  "MSCI World: Die Veränderung ist aus den Schlussständen vom 25.12. und 28.12. berechnet.",
-  "Werte vom Dienstagmorgen, etwa Brent und Asiens Börsen, sind Zwischenstände.",
-  "Hormus: Der Iran spricht von drei Tankern, die auf Minen gelaufen seien. Die britische Behörde meldete für Montag zwei getroffene Schiffe.",
-  "Nur aus einer Quelle belegt: Kanada-Zölle, US-Handelsdefizit, Bayer, chinesisches KI-Gesetz, Lufthansa, Südkoreas Exporte und IAB-Kosten.",
-  "Vom Handelsblatt-Interview zum Spritpreisdeckel war nur der frei zugängliche Teil lesbar. Nau.ch und ADAC stehen nicht auf der Stammliste der Quellen, ihre Angaben ergänzen Handelsblatt und dpa.",
-  "Bei Quellen ohne Uhrzeit war keine eindeutige zu finden. CNBC-Zeiten sind in deutsche Zeit umgerechnet."
+  "Zu Kuba, zum US-Chipgesetz und zu den Kanada-Zöllen habe ich seit gestern nichts wirtschaftlich entscheidend Neues gefunden. Chipgesetz und Zollfrist werden am 1. Januar akut.",
+  "Euro Stoxx 50: finanzen.ch nennt im Text 6.301,25 Punkte, dpa-AFX 6.296,88. In der Aktienliste von finanzen.ch fehlen Eni, Danone und AB InBev, ich habe sie nach dpa-AFX ergänzt. Weitere Lücken sind möglich.",
+  "Stärkste Bewegung: Der BIST 100 aus Istanbul hatte den größten Ausschlag in der Indexübersicht von Investing.com. Unter den noch größeren Börsen lag der Kospi mit +1,93 Prozent vorn.",
+  "Gewinner und Verlierer: Für viele Werte nennt keine seriöse Quelle einen Grund. Für MSCI World, Shanghai und BIST 100 fehlt eine belastbare Liste.",
+  "MSCI World: Die Veränderung ist aus den Schlussständen vom 28.12. und 29.12. berechnet.",
+  "Ölpreis: Der Wert vom Mittwochmorgen ist ein Zwischenstand. Andere Berichte nennen niedrigere Brent-Preise um 87 Dollar, sie beziehen sich auf den späteren Liefermonat März. Die Lagerdaten des API sind eine Schätzung, die amtlichen Zahlen stehen aus.",
+  "Oracle: Der Bericht stützt sich auf Insider, Oracle und Broadcom haben ihn nicht bestätigt. Reuters konnte den Bericht nicht unabhängig prüfen.",
+  "Nur aus einer Quelle belegt: der Tankertreffer in Dschasan, US-Renditen, Gaspreis, Indonesien und Oracle.",
+  "Die Einschätzungen zu den Folgen für den Ölpreis, für deutsche Autobauer, Batteriepreise und die KI-Finanzierung sind meine eigene Einordnung.",
+  "AsiaOne, WTVB, WHBL und CBS News stehen nicht auf der Stammliste. Die ersten drei geben Reuters-Texte wieder. Bei Quellen ohne Uhrzeit war keine eindeutige zu finden; CNBC, CBS und die Ölmeldung von Investing.com sind in deutsche Zeit umgerechnet."
  ]
 }
