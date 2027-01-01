@@ -1,27 +1,27 @@
 {
  "kind": "tag",
- "dateLabel": "Donnerstag, 31. Dezember 2026",
- "updatedAt": "2026-12-31T05:52:53Z",
+ "dateLabel": "Freitag, 1. Januar 2027",
+ "updatedAt": "2027-01-01T05:53:40Z",
  "top": [
   {
-   "head": "Ölpreis springt um fast 4 Prozent:",
-   "text": "Trump erwägt laut New York Times neue Angriffe auf den Iran, in Riad gab es am Donnerstag Alarm. Brent stieg am frühen Morgen auf 87,43 Dollar."
+   "head": "Öl springt um 7 Prozent auf über 90 Dollar:",
+   "text": "Auslöser waren am Donnerstag Berichte über mögliche neue US-Angriffe auf den Iran. Trump sagte danach, es stehe nichts unmittelbar bevor."
   },
   {
-   "head": "Fed will die Zinsen weiter anheben:",
-   "text": "Fast alle Mitglieder halten weitere Schritte für angemessen, zeigt das am Mittwoch veröffentlichte Protokoll. Die Wall Street fiel den dritten Tag in Folge."
+   "head": "US-Zinsen so hoch wie an keinem Jahresende seit 1999:",
+   "text": "Die Rendite zehnjähriger Staatsanleihen stieg am Donnerstag auf 5,21 Prozent. Händler rechnen bis Juni mit drei weiteren Zinserhöhungen der Fed."
   },
   {
-   "head": "USA verhängen Zoll auf Kupfer:",
-   "text": "Ab dem 1. Januar gelten 15 Prozent auf raffiniertes Kupfer, ab 2028 dann 30 Prozent. Der Preis in London sprang am Donnerstagmorgen um rund 8 Prozent."
+   "head": "Trump hebt Autozölle gegen Kanada auf 35 Prozent an:",
+   "text": "Er unterzeichnete das am Donnerstag. Kanadas Premier Carney spricht von einem Vertragsbruch und prüft Gegenmaßnahmen."
   },
   {
-   "head": "Trump sperrt chinesische Autos aus:",
-   "text": "Das am Mittwoch unterzeichnete Gesetz gilt mindestens bis 2042. Mercedes entgeht dem Verbot durch eine geänderte Beteiligungsgrenze."
+   "head": "China kündigt Vergeltung für das US-Autoverbot an:",
+   "text": "Das Handelsministerium drohte am Freitag mit Gegenmaßnahmen, nannte aber keine Details."
   },
   {
-   "head": "Tanken wird zum Jahreswechsel teurer:",
-   "text": "Der Tankrabatt endet am Donnerstag, der ADAC erwartet rund 20 Cent mehr pro Liter. Der Preisdeckel greift erst einige Tage später."
+   "head": "Russisches Flüssiggas ist in der EU ab sofort verboten:",
+   "text": "Das Verbot gilt seit Freitag auch für alte Langfristverträge. Die Speicher sind nur zu rund 55 Prozent gefüllt, der Gaspreis stieg am Donnerstag."
   }
  ],
  "markets": {
@@ -30,11 +30,11 @@
     "name": "DAX",
     "value": "26.585,06",
     "change": "+0,35 %",
-    "note": "30.12., Xetra-Schluss, letzter Handelstag 2026",
+    "note": "30.12., Xetra-Schluss; am 31.12. kein Handel",
     "srcName": "dpa-AFX über finanzen.at, 30.12. 14:40 Uhr",
     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-1036856397",
     "movers": {
-     "note": "Xetra-Schluss 30.12.",
+     "note": "Xetra-Schluss 30.12., am 31.12. kein Handel",
      "srcName": "finanzen.at, 30.12.",
      "url": "https://www.finanzen.at/nachrichten/aktien/xetra-handel-boersianer-lassen-dax-zum-handelsende-steigen-1036856814",
      "up": [
@@ -77,130 +77,88 @@
    },
    {
     "name": "Euro Stoxx 50",
-    "value": "6.311,32",
-    "change": "+0,23 %",
-    "note": "30.12., Schluss",
-    "srcName": "dpa-AFX über ariva, 30.12. 18:13 Uhr",
-    "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-eurostoxx-legt-kurz-vor-12254642",
-    "movers": {
-     "note": "Schluss 30.12.",
-     "srcName": "finanzen.at, 30.12.",
-     "url": "https://www.finanzen.at/nachrichten/aktien/gute-stimmung-in-europa-euro-stoxx-50-schlussendlich-im-plus-1036856806",
-     "up": [
-      {
-       "name": "SAP",
-       "change": "+1,21 %"
-      },
-      {
-       "name": "adidas",
-       "change": "+0,82 %"
-      },
-      {
-       "name": "Siemens",
-       "change": "+0,79 %"
-      },
-      {
-       "name": "Eni",
-       "change": "+0,74 %"
-      },
-      {
-       "name": "Deutsche Bank",
-       "change": "+0,66 %"
-      }
-     ],
-     "down": [
-      {
-       "name": "Airbus",
-       "change": "−0,50 %"
-      },
-      {
-       "name": "Siemens Energy",
-       "change": "−0,27 %"
-      },
-      {
-       "name": "UniCredit",
-       "change": "−0,10 %"
-      }
-     ]
-    }
+    "value": "6.300,81",
+    "change": "−0,17 %",
+    "note": "31.12., Schluss, verkürzter Handel",
+    "srcName": "dpa-AFX über ariva, 31.12. 16:08 Uhr",
+    "url": "https://www.ariva.de/news/aktien-europa-schluss-wenig-veraendert-erfreuliches-2026-12255204"
    },
    {
     "name": "Nasdaq 100",
-    "value": "27.555,18",
-    "change": "−0,72 %",
-    "note": "30.12., Schluss",
-    "srcName": "dpa-AFX über finanzen.at, 30.12.",
-    "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-1036856901",
+    "value": "27.264,36",
+    "change": "−1,06 %",
+    "note": "31.12., Schluss",
+    "srcName": "dpa-AFX über ariva, 31.12. 22:16 Uhr",
+    "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-verluste-am-letzten-12255321",
     "movers": {
-     "note": "Schluss 30.12., mit Slickcharts abgeglichen",
-     "srcName": "finanzen.ch, 30.12.",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/schwache-performance-in-new-york-nasdaq-100-verliert-letztendlich-1036856906",
+     "note": "Schluss 31.12.",
+     "srcName": "Slickcharts, Datum unklar, Werte passen zum 31.12.",
+     "url": "https://www.slickcharts.com/nasdaq100",
      "up": [
       {
-       "name": "Datadog",
-       "change": "+3,79 %"
+       "name": "Strategy",
+       "change": "+2,69 %",
+       "why": "Der Bitcoin erholte sich anfangs kräftig."
       },
       {
-       "name": "Moderna",
-       "change": "+3,54 %"
+       "name": "Autodesk",
+       "change": "+1,05 %"
       },
       {
-       "name": "CrowdStrike",
-       "change": "+3,41 %",
-       "why": "IT-Sicherheitswerte waren nach dem Hackerangriff auf Alphabet gefragt."
+       "name": "MercadoLibre",
+       "change": "+0,94 %"
       },
       {
-       "name": "Fortinet",
-       "change": "+3,27 %"
+       "name": "SpaceX",
+       "change": "+0,89 %"
       },
       {
-       "name": "Palo Alto Networks",
-       "change": "+3,00 %",
-       "why": "IT-Sicherheitswerte waren nach dem Hackerangriff auf Alphabet gefragt."
+       "name": "Copart",
+       "change": "+0,80 %"
       }
      ],
      "down": [
       {
-       "name": "Nebius",
-       "change": "−3,19 %"
+       "name": "Anthropic",
+       "change": "−5,65 %"
       },
       {
-       "name": "Lam Research",
-       "change": "−2,97 %"
+       "name": "Medline",
+       "change": "−3,23 %"
       },
       {
-       "name": "Constellation Energy",
-       "change": "−2,81 %"
+       "name": "Rocket Lab",
+       "change": "−2,82 %"
       }
      ]
     }
    },
    {
     "name": "MSCI World",
-    "value": "4.708,53",
-    "change": "−0,60 %",
-    "note": "30.12., Schluss; Veränderung gegenüber 29.12. berechnet",
-    "srcName": "finanzen.net, 31.12. 06:48 Uhr",
-    "url": "https://www.finanzen.net/index/msci-world"
+    "value": "4.670,98",
+    "change": "−0,80 %",
+    "note": "31.12., Schluss",
+    "srcName": "Investing.com, 31.12.",
+    "url": "https://www.investing.com/indices/msci-world-historical-data"
    },
    {
     "name": "Shanghai",
-    "value": "3.583,57",
-    "change": "+0,59 %",
-    "note": "30.12., Schluss",
-    "srcName": "Investing.com, 30.12.",
+    "value": "3.610,97",
+    "change": "+0,76 %",
+    "note": "31.12., Schluss",
+    "srcName": "Investing.com, 31.12.",
     "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
    },
    {
-    "name": "Stärkste Bewegung: Kospi",
-    "value": "5.177,80",
-    "change": "−1,16 %",
-    "note": "30.12., Schluss in Seoul, letzter Handelstag 2026",
-    "srcName": "Seoul Economic Daily, 30.12. 08:06 Uhr",
-    "url": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+    "name": "Stärkste Bewegung: Nifty 50",
+    "value": "25.309,90",
+    "change": "+0,92 %",
+    "note": "31.12., Schluss in Mumbai",
+    "srcName": "ThePrint, 31.12. 13:16 Uhr",
+    "url": "https://theprint.in/economy/markets-wrap-up-last-session-of-2026-on-bullish-note-record-first-annual-decline-in-over-a-decade/3141194/"
    }
   ],
-  "comment": "Der DAX stieg am Mittwoch den achten Tag in Folge und beendet 2026 laut dpa-AFX mit einem Plus von 8,6 Prozent. In New York drückten das Fed-Protokoll, strengere KI-Aufsicht und die US-Chipbeschränkungen gegen China die Kurse, in Seoul gaben Samsung und SK Hynix nach."
+  "comment": "Der Ölsprung, steigende US-Renditen und die neuen Zölle drückten die Wall Street am Donnerstag den vierten Tag in Folge ins Minus, 2026 brachte der Nasdaq 100 trotzdem rund 8 Prozent. In Europa passierte bei dünnem Handel wenig, Shanghai und Mumbai legten zu."
  },
  "sections": [
   {
@@ -209,172 +167,204 @@
     {
      "region": "Welt",
      "topic": "Konflikt",
-     "head": "Öl dreht nach oben: Iran-Pläne und Alarm in Riad",
-     "text": "Trump erwägt laut New York Times eine neue Angriffsrunde gegen den Iran, entschieden ist nichts. In Riad lösten die Behörden am Donnerstag Alarm aus und hoben ihn nach rund zehn Minuten auf. Brent stieg bis 05:20 Uhr um 3,7 Prozent auf 87,43 Dollar. Am Mittwoch war Öl noch deutlich gefallen, weil die US-Rohöllager um 5 Millionen Barrel wuchsen statt wie erwartet zu schrumpfen. Die Huthi beanspruchten am Mittwoch Angriffe auf vier saudische Ziele, darunter zwei Häfen, Riad bestätigte das nicht. Hält die Eskalation an, wird Energie im neuen Jahr wieder teurer.",
+     "head": "Brent schließt bei 90,33 Dollar, Trump bremst die Kriegsangst etwas",
+     "text": "Brent verteuerte sich am Donnerstag um 7 Prozent, weil Trump laut New York Times neue große Angriffe auf den Iran erwägt. Später sagte er, es stehe nichts unmittelbar bevor, der Iran benehme sich aber schlecht. Irans Militär meldete brennende Tanker nach Minentreffern in der Straße von Hormus, unabhängig bestätigt ist das nicht. Über das Jahr 2026 stieg Brent um 48 Prozent, so stark wie seit 2021 nicht. Bleibt der Preis über 90 Dollar, werden Sprit, Transport und Chemie teurer und die Inflation hält sich länger.",
      "sources": [
       {
-       "name": "Reuters über Investing.com, 31.12. 05:36 Uhr",
-       "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417"
+       "name": "CNBC, 31.12. 21:07 Uhr",
+       "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       },
       {
-       "name": "Reuters über Investing.com zu den US-Lagern, 30.12. 20:54 Uhr",
-       "url": "https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009"
+       "name": "Reuters über Arab News, 1.1.",
+       "url": "https://www.arabnews.pk/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3011635"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Zinsen",
-     "head": "Fed-Protokoll: Fast alle rechnen mit weiteren Zinserhöhungen",
-     "text": "Das am Mittwochabend veröffentlichte Protokoll der Sitzung vom 8. und 9. Dezember zeigt eine geschlossene Notenbank. Alle trugen die Erhöhung auf 4,00 bis 4,25 Prozent mit, einzelne konnten sich sogar einen halben Punkt vorstellen. Die Kernrate der Inflation lag im November bei 3,4 Prozent, das Ziel ist 2 Prozent. Der S&P 500 verlor am Mittwoch 0,84 Prozent. Kredite bleiben teuer, das belastet vor allem Techkonzerne mit hohen KI-Ausgaben.",
+     "head": "US-Rendite steigt auf 5,21 Prozent, drei Fed-Schritte bis Juni erwartet",
+     "text": "Die Rendite zehnjähriger US-Anleihen sprang am Donnerstag von 5,06 auf 5,21 Prozent. So hoch lag sie an einem Jahresende zuletzt 1999. Händler erwarten Zinserhöhungen im Januar und März und halten eine dritte im Juni für immer wahrscheinlicher. Baukredite über 30 Jahre kosten in den USA inzwischen 7,25 Prozent, und der Staat zahlte im letzten Haushaltsjahr netto rund 1,05 Billionen Dollar Zinsen. Der Euro fiel auf 1,0544 Dollar und verlor 2026 gut 10 Prozent, das verteuert Energieimporte nach Europa.",
      "sources": [
       {
-       "name": "Investing.com, 30.12. 20:54 Uhr",
-       "url": "https://www.investing.com/news/economy-news/almost-all-fed-monetary-policy-committee-participants-see-more-rate-hikes-likely-5107723"
+       "name": "AP über Springfield News-Sun, 31.12.",
+       "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
       },
       {
-       "name": "dpa-AFX über finanzen.at, 30.12.",
-       "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-1036856901"
+       "name": "Fortune, 31.12. 18:36 Uhr",
+       "url": "https://fortune.com/article/10-year-treasury-yield-highest-since-1999-mortgage-national-debt-interest"
+      },
+      {
+       "name": "Reuters über Investing.com zu den Zinserwartungen, 31.12.",
+       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006"
+      },
+      {
+       "name": "dpa-AFX über ariva zum Euro, 31.12. 20:57 Uhr",
+       "url": "https://www.ariva.de/news/devisen-eurokurs-rutscht-weiter-ab-duenne-umsaetze-12255313"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Handel",
-     "head": "15 Prozent Zoll auf Kupfer, der Weltmarktpreis schießt hoch",
-     "text": "Trump unterzeichnete am Mittwoch einen Zoll von 15 Prozent auf raffiniertes Kupfer und Kupferlegierungen. Er gilt ab dem 1. Januar 2027 und steigt ein Jahr später auf 30 Prozent. In London kostete die Tonne am frühen Donnerstag 12.930 Dollar, 8 Prozent mehr, in den USA stieg der Preis um 14 Prozent. Die USA importieren etwa die Hälfte ihres Bedarfs, vor allem aus Chile. Teurer wird es für Autobauer, Elektroindustrie und Netzbetreiber, auch außerhalb der USA, solange der Weltmarktpreis so hoch bleibt.",
+     "head": "35 Prozent Zoll auf Autos aus Kanada",
+     "text": "Trump erhöhte den Satz am Donnerstag von 25 auf 35 Prozent, auch für wichtige Autoteile. Gedroht hatte er mit 50 Prozent. Bei Fahrzeugen, die unter das Abkommen USMCA fallen, zählt nur der Wertanteil, der nicht aus den USA stammt. In Kraft tritt der Zoll spätestens eine Woche nach der amtlichen Bekanntmachung. Am stärksten trifft es Toyota und Honda, die SUV aus kanadischen Werken in die USA liefern. Auch US-Hersteller zahlen mehr, weil sie Motoren und Teile aus Kanada beziehen.",
      "sources": [
       {
-       "name": "Weißes Haus, 30.12.",
-       "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+       "name": "CNBC, 31.12. 23:06 Uhr",
+       "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
       },
       {
-       "name": "Investing.com, 31.12. 04:59 Uhr",
-       "url": "https://de.investing.com/news/economy-news/usa-fuhren-15--zoll-auf-raffinadekupfer-ein--kupferpreise-schnellen-nach-oben-3825378"
+       "name": "Reuters über Investing.com, 31.12. 22:48 Uhr",
+       "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
+      }
+     ]
+    },
+    {
+     "region": "China",
+     "topic": "Handel",
+     "head": "Peking droht wegen Autoverbot und Chipgesetz mit Gegenmaßnahmen",
+     "text": "Das Handelsministerium will zu gegebener Zeit auf das US-Verbot chinesischer Autos reagieren, teilte es am Freitag mit. Es sieht darin einen schweren Verstoß gegen die Regeln der Welthandelsorganisation. Dazu kommt das US-Gesetz, das Chinas Zugang zu KI-Chips beschränkt. Es tritt je nach Quelle am 1. oder 2. Januar in Kraft, ohne Trumps Unterschrift. Beschränkt China im Gegenzug Seltene Erden, trifft das auch deutsche Autobauer und Maschinenbauer.",
+     "sources": [
+      {
+       "name": "dpa-AFX über onvista, 1.1. 05:51 Uhr",
+       "url": "https://www.onvista.de/news/2027/01-01-china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-0-10-26598754"
+      },
+      {
+       "name": "Bloomberg über BusinessMirror, 1.1.",
+       "url": "https://businessmirror.com.ph/2027/01/01/trump-to-let-china-chip-curbs-become-law-testing-trade-truce-2/"
+      }
+     ]
+    },
+    {
+     "region": "EU",
+     "topic": "Energie",
+     "head": "Importstopp für russisches Flüssiggas gilt jetzt vollständig",
+     "text": "Seit Freitag darf kein Flüssiggas aus Russland mehr in die EU, auch nicht über alte Langfristverträge. Bis November kamen noch 15 Prozent der Flüssiggasimporte von dort, 63 Prozent aus den USA. Das Wirtschaftsministerium sieht die deutsche Versorgung nicht gefährdet. Knapp ist das Gas trotzdem: Die EU-Speicher waren am Dienstag zu 54,7 Prozent gefüllt, üblich sind 73 Prozent. Am Donnerstagvormittag stieg der Preis um 3 Prozent auf 65,83 Euro je Megawattstunde, im Jahresvergleich ein Plus von rund 130 Prozent. Ein kalter Januar würde die Industrie hart treffen.",
+     "sources": [
+      {
+       "name": "dpa-AFX über onvista, 1.1. 04:30 Uhr",
+       "url": "https://onvista.de/news/2027/01-01-fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen-0-10-26598747"
+      },
+      {
+       "name": "Investing.com, 31.12. 10:54 Uhr",
+       "url": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Regulierung",
-     "head": "Chinesische Autos bleiben bis mindestens 2042 verboten",
-     "text": "Trump unterzeichnete das Gesetz am Mittwoch, das Handelsministerium kann das Verbot unbegrenzt verlängern. Für schwere Lkw und Busse gilt es bis 2032. Mercedes hat große chinesische Aktionäre und wäre fast mit betroffen gewesen, eine höhere Schwelle für Minderheitsbeteiligungen verhindert das. Praktisch waren chinesische Marken in den USA schon durch eine Regel von 2025 und Zölle über 100 Prozent ausgesperrt. Für Europa steigt der Druck, weil Chinas Hersteller ihre Überkapazitäten woanders verkaufen müssen. Peking könnte mit Beschränkungen bei Seltenen Erden antworten.",
+     "head": "Zollrabatt für Autobauer, die in den USA bauen",
+     "text": "Trump unterzeichnete am Donnerstag ein zweites Autodekret. Wer neue Kapazität für Autos oder Motoren in den USA schafft, darf vergleichbare Ware für 10 Prozent Zoll einführen. Für Autos aus der EU gelten bisher 15 Prozent. Der Bau muss bis Ende 2027 beginnen, bestehende Werke dürfen nicht schrumpfen, und der Rabatt ist rückwirkend widerrufbar. Das Weiße Haus nennt Audis geplantes Werk in Georgia für über 4 Milliarden Dollar als Beispiel. Für deutsche Standorte ist das schlecht, denn der Anreiz zieht Investitionen ab.",
      "sources": [
       {
-       "name": "Reuters über Investing.com, 31.12. 06:24 Uhr",
-       "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Zinsen",
-     "head": "Euro fällt auf den tiefsten Stand seit März 2025",
-     "text": "Die EZB setzte den Referenzkurs am Mittwoch auf 1,0597 Dollar fest, nach 1,0662 Dollar am Dienstag. Seit September hat der Euro fast 9 Prozent verloren. Grund ist die Aussicht auf weiter steigende US-Zinsen, die Anlagen in Dollar attraktiver machen. Exporteuren hilft der schwache Kurs. Für Verbraucher und Industrie ist er schlecht, weil Öl und Gas in Dollar gehandelt werden und die Einfuhr teurer wird.",
-     "sources": [
-      {
-       "name": "dpa-AFX über onvista, 30.12.",
-       "url": "https://onvista.de/news/2026/12-30-devisen-eurokurs-gefallen-ezb-referenzkurs-1-0597-us-dollar-0-10-26598433"
+       "name": "Weißes Haus, Dekret, 31.12.",
+       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
       },
       {
-       "name": "dpa-AFX über ariva, 30.12.",
-       "url": "https://www.ariva.de/news/devisen-eurokurs-erneut-gesunken-tiefster-stand-seit-maerz-12254581"
-      }
-     ]
-    },
-    {
-     "region": "DE",
-     "topic": "Energie",
-     "head": "Tankrabatt läuft aus, der Preisdeckel bringt wenig",
-     "text": "Mit dem Jahreswechsel endet die Steuersenkung von rund 17 Cent pro Liter. Der ADAC rechnet mit etwa 20 Cent Aufschlag, die Branche mit 20 bis 30 Cent. Ab dem 6. Januar berechnet das Kartellamt werktags einen Höchstpreis auf Basis der Großhandelspreise, vorerst bis Ende April. Erste Berechnungen sehen nur 10 bis 15 Euro Ersparnis im Jahr. 2026 war mit durchschnittlich 1,99 Euro für E10 und 2,07 Euro für Diesel schon das teuerste Tankjahr seit Beginn der ADAC-Aufzeichnungen. Freie Tankstellen sehen ihr Geschäftsmodell bedroht.",
-     "sources": [
-      {
-       "name": "ZDFheute, 30.12. 05:52 Uhr",
-       "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Konjunktur",
-     "head": "Spaniens Inflation fällt viel stärker als erwartet",
-     "text": "Die Teuerung sank im Dezember auf 3,4 Prozent, nach 4,1 Prozent im November. Ökonomen hatten 3,8 Prozent erwartet, meldete Reuters am Mittwoch. Spanien ist das erste große Euroland mit Dezemberzahlen. Die EZB hat den Leitzins 2026 dreimal auf 2,75 Prozent angehoben, viele Ökonomen erwarten 2027 mindestens einen weiteren Schritt. Bestätigt sich der Trend in Deutschland und Frankreich, sinkt der Druck dazu.",
-     "sources": [
-      {
-       "name": "Reuters über onvista, 30.12. 08:35 Uhr",
-       "url": "https://www.onvista.de/news/2026/12-30-inflationsrate-in-spanien-faellt-im-dezember-unerwartet-stark-0-20-26598288"
+       "name": "Weißes Haus, Faktenblatt, 31.12.",
+       "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/"
       },
       {
-       "name": "dpa-AFX über ariva, 30.12. 12:35 Uhr",
-       "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-30-12-2026-12-30-uhr-12254371"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Unternehmen",
-     "head": "ASML bekommt Auftrag über 6,5 Milliarden Euro von SK Hynix",
-     "text": "Der koreanische Speicherchip-Konzern meldete die Bestellung am Mittwoch, geliefert wird bis Ende 2028. Laut Handelsblatt ist es der größte bekannte Kauf eines einzelnen ASML-Kunden. SK Hynix baut damit Kapazität für KI-Rechenzentren auf. Dem steht ein Risiko in China gegenüber: Das neue US-Exportgesetz könnte Verkauf und Wartung von ASML-Maschinen dort einschränken, JPMorgan hält 2028 rund 10 Prozent weniger Umsatz für möglich.",
-     "sources": [
-      {
-       "name": "Handelsblatt, 30.12. 13:09 Uhr",
-       "url": "https://www.handelsblatt.com/technik/ki/halbleiter-sk-hynix-bestellt-fuer-65-milliarden-euro-chipanlagen-bei-asml/100281110.html"
-      },
-      {
-       "name": "ariva, 30.12. 11:31 Uhr",
-       "url": "https://www.ariva.de/news/milliardenauftrag-fuer-asml-warum-die-freude-nicht-ungetruebt-rsf-12254310"
-      }
-     ]
-    },
-    {
-     "region": "EU",
-     "topic": "Energie",
-     "head": "Ab Freitag ist russisches Flüssiggas in der EU ganz verboten",
-     "text": "Am 1. Januar erfasst das EU-Einfuhrverbot auch bestehende Langfristverträge. Der Zeitpunkt ist heikel: Die europäischen Speicher sind nur zu 54,8 Prozent gefüllt, üblich sind zu dieser Zeit 73 Prozent. Der Markt bleibt bisher ruhig, Gas kostete am Mittwoch 63,80 Euro je Megawattstunde und damit etwas weniger als am Vortag. Im Jahresvergleich hat sich der Preis aber mehr als verdoppelt. Ein harter Januar würde die Industrie teuer zu stehen kommen.",
-     "sources": [
-      {
-       "name": "Investing.com, 30.12. 13:31 Uhr",
-       "url": "https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274"
+       "name": "StockTitan, 31.12. 22:36 Uhr",
+       "url": "https://www.stocktitan.net/articles/trump-10-percent-car-tariff-carmakers-expand-us-factories-2026"
       }
      ]
     },
     {
      "region": "China",
-     "topic": "Konjunktur",
-     "head": "Chinas Industrie schrumpft den dritten Monat in Folge",
-     "text": "Der offizielle Einkaufsmanagerindex stieg im Dezember nur leicht von 49,4 auf 49,5 Punkte und bleibt unter der Wachstumsschwelle von 50. Das meldete das Statistikamt am Donnerstag. Die Produktion legte zu, die Neuaufträge gingen weiter zurück. China stellt also mehr her, als es im Inland verkauft, und das verschärft den Preisdruck auf den Weltmärkten. Für deutsche Exporteure bleibt der chinesische Markt schwach.",
+     "topic": "Unternehmen",
+     "head": "Evergrandes Kernfirma ist bankrott, Country Garden zahlt wieder nicht",
+     "text": "Ein Gericht in Guangzhou erklärte Hengda, die wichtigste Immobilientochter von Evergrande, am Donnerstag für bankrott. Gläubiger fordern rund 1,2 Billionen Yuan, in der Kasse lagen 380 Millionen. Auch Country Garden setzt seit Mittwoch Zinsen und Rückzahlungen auf Auslandsschulden aus, genau ein Jahr nach der letzten Umschuldung. Die Gläubiger dürften kaum etwas zurückbekommen. Solange die Immobilienkrise anhält, bleibt der chinesische Konsum schwach, und das spüren auch europäische Exporteure.",
      "sources": [
       {
-       "name": "Reuters über WTBX, 31.12.",
-       "url": "https://wtbx.com/2026/12/30/chinas-factory-sector-extends-contraction-in-december-pmi-shows/"
+       "name": "Reuters über Investing.com, 1.1. 03:15 Uhr",
+       "url": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618"
+      },
+      {
+       "name": "dpa-AFX über onvista, 1.1. 03:37 Uhr",
+       "url": "https://www.onvista.de/news/2027/01-01-chinesischer-immobilienriese-setzt-erneut-zahlungen-aus-0-10-26598744"
       }
      ]
     },
     {
      "region": "DE",
-     "topic": "Konjunktur",
-     "head": "Arbeitsmarkt startet schwach ins neue Jahr",
-     "text": "Das Barometer des Instituts IAB fiel im Dezember zum zweiten Mal in Folge auf 99,6 Punkte und liegt unter der neutralen Marke von 100. Vor allem der Ausblick für die Arbeitslosigkeit trübte sich ein. Eine Trendwende sei nicht in Sicht, sagte IAB-Forscher Enzo Weber am Mittwoch. Bleibt es dabei, fehlt auch dem privaten Konsum der Schub. Die amtlichen Dezemberzahlen kommen am 5. Januar.",
+     "topic": "Energie",
+     "head": "Tankrabatt ist weg, Preise zogen schon an Silvester an",
+     "text": "Um Mitternacht endete die Steuersenkung von knapp 17 Cent pro Liter. Schon am Donnerstagmittag kostete E10 im Schnitt 1,969 Euro und Diesel 2,167 Euro, 14 und 12 Cent mehr als kurz zuvor. Der Branchenverband hält insgesamt bis zu 30 Cent Aufschlag für möglich. Auch die 12-Uhr-Regel ist gefallen, Tankstellen dürfen jederzeit erhöhen. Der Preisdeckel greift erst ab dem 6. Januar, bis dahin bremst die Tankstellen nichts. Das belastet Pendler und Speditionen direkt.",
      "sources": [
       {
-       "name": "dpa-AFX über ariva, 30.12. 11:52 Uhr",
-       "url": "https://www.ariva.de/news/iab-barometer-wenig-hoffnung-auf-trendwende-am-arbeitsmarkt-12254330"
+       "name": "dpa-AFX über ariva, 1.1. 01:03 Uhr",
+       "url": "https://ariva.de/news/tankrabatt-vorbei-preissprung-an-den-zapfsaeulen-erwartet-12255370"
+      },
+      {
+       "name": "ZDFheute, 31.12. 16:45 Uhr",
+       "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-tanken-preis-adac-silvester-100.html"
+      }
+     ]
+    },
+    {
+     "region": "DE",
+     "topic": "Regulierung",
+     "head": "Stromsteuer sinkt für alle auf das EU-Minimum",
+     "text": "Seit Freitag zahlen auch Haushalte, Handel und Dienstleister nur noch 0,1 statt 2,05 Cent pro Kilowattstunde. Beschlossen wurde das schon am 18. Dezember, die Industrie war bereits vorher entlastet. Die Bundesregierung beziffert die Entlastung auf rund 5 Milliarden Euro. Der Haken: Die Senkung gilt nur bis Ende 2027, für danach fehlt das Geld im Haushalt. Langfristige Planungssicherheit für Betriebe entsteht so nicht.",
+     "sources": [
+      {
+       "name": "Bundesregierung, Datum unklar",
+       "url": "https://www.bundesregierung.de/breg-de/suche/stromsteuer-spritpreisdeckel-2461514"
+      },
+      {
+       "name": "Zoll, 3.12.",
+       "url": "https://www.zoll.de/SharedDocs/Fachmeldungen/Aktuelle-Einzelmeldungen/2026/steuern_stromsteuer_senkung_1.html"
+      }
+     ]
+    },
+    {
+     "region": "Welt",
+     "topic": "Konjunktur",
+     "head": "Südkoreas Exporte verdoppeln sich dank KI-Chips",
+     "text": "Die Ausfuhren stiegen im Dezember um 103 Prozent auf den Rekord von 141,3 Milliarden Dollar, meldete das Handelsministerium am Freitag. Chips machten mit 74,5 Milliarden Dollar mehr als die Hälfte aus, ein Plus von 258 Prozent. Der KI-Boom läuft in der Realwirtschaft also weiter, obwohl die Börse daran zweifelt. Die Kehrseite ist die Abhängigkeit: Kippt die Nachfrage nach Rechenzentren, trifft es Korea voll. Autos legten nur um 5 Prozent zu.",
+     "sources": [
+      {
+       "name": "Yonhap über Korea Times, 1.1. 01:31 Uhr",
+       "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+      }
+     ]
+    },
+    {
+     "region": "USA",
+     "topic": "Handel",
+     "head": "Kupferzoll gilt: USA teuer, Weltmarkt beruhigt sich",
+     "text": "Seit Freitag kosten Einfuhren von raffiniertem Kupfer in die USA 15 Prozent Zoll. Der US-Preis stieg am Donnerstag um rund 10 Prozent, die Aktie des Produzenten Freeport-McMoRan um 12,5 Prozent. In London gab der Preis seinen Anstieg von bis zu 9 Prozent dagegen fast ganz wieder ab und lag zuletzt nur noch 0,5 Prozent im Plus. Die Rechnung zahlen damit vor allem amerikanische Industriekunden, für europäische Verarbeiter ist das Risiko kleiner als am Donnerstagmorgen gedacht.",
+     "sources": [
+      {
+       "name": "AP über Springfield News-Sun, 31.12.",
+       "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
+      },
+      {
+       "name": "Reuters über Investing.com, 31.12. 18:43 Uhr",
+       "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446"
+      },
+      {
+       "name": "dpa-AFX über ariva, 31.12. 22:16 Uhr",
+       "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-verluste-am-letzten-12255321"
       }
      ]
     },
     {
      "region": "USA",
      "topic": "Unternehmen",
-     "head": "SpaceX soll Grok heimlich mit KI von Anthropic trainiert haben",
-     "text": "Das berichtete die New York Times am Mittwoch. Anthropic beschwerte sich, danach verloren Mitarbeiter von SpaceX und Tesla zeitweise den Zugang zu den Modellen. Musk nennt den Streit gelöst. SpaceX schloss 2,3 Prozent tiefer. Zwischen beiden Firmen steht viel Geld auf dem Spiel: SpaceX soll Anthropic bis 2029 Rechenleistung für bis zu 120,5 Milliarden Dollar liefern.",
+     "head": "Anthropic gab jahrelang Nutzerdaten an Dienstleister weiter",
+     "text": "Der KI-Konzern räumte am Donnerstag ein, dass Claude von Juni 2024 bis Dezember 2026 Nutzerdaten an den Betrugsprüfer Sift schickte. Betroffen waren Titel von Chats und Projekten, in einigen Fällen auch Standortdaten. Technikchef Rahul Patil nannte das unbeabsichtigt, entschuldigte sich auch für die späte Information und kündigte eine Prüfung aller Dienstleister an. Es ist der zweite Datenschutzfall, den die Firma binnen einer Woche offenlegt. In Europa drohen damit Verfahren der Datenschutzbehörden. Die Aktie verlor am Donnerstag 5,65 Prozent, ob deswegen, ist nicht belegt.",
      "sources": [
       {
-       "name": "dpa-AFX über finanzen.at, 30.12.",
-       "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-1036856901"
+       "name": "Reuters über Investing.com, 1.1.",
+       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633"
       },
       {
-       "name": "Reuters über Investing.com, 30.12. 20:54 Uhr",
-       "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637"
+       "name": "Investing.com zu den Details, 1.1.",
+       "url": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634"
       }
      ]
     }
@@ -382,21 +372,19 @@
   }
  ],
  "notes": [
-  "Stand der Ausgabe: 31.12.2026, 06:52 Uhr deutscher Zeit. Kurse: Schluss vom 30.12.2026.",
-  "Handel: In Frankfurt und Seoul war der Mittwoch der letzte Handelstag des Jahres. In New York wird am Donnerstag noch gehandelt.",
-  "Veröffentlichte Zahlen: Keine Quartals- oder Jahreszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt.",
-  "Ölpreis: Der Wert vom Donnerstagmorgen ist ein Zwischenstand und gilt für einen anderen Liefermonat als der Schlusskurs vom Mittwoch von 87,03 Dollar. Die beiden Zahlen sind nicht direkt vergleichbar.",
-  "Spritpreisdeckel: ZDFheute nennt den 6. Januar als Start und Ende April als Frist, andere Berichte nennen den 5. Januar und Ende März.",
-  "US-Chipgesetz: Reuters erwartet das Inkrafttreten am 1. Januar, Investing.com schreibt, es sei bereits Gesetz. Zu den angedrohten Autozöllen gegen Kanada zum 1. Januar habe ich keine neue Entscheidung gefunden.",
-  "Kuba: Die US-Angriffe waren am Montag. Laut Wirtschaftsministerium vom Mittwoch gibt es bisher keine Folgen für die deutsche Gasversorgung, deshalb keine eigene Meldung.",
-  "Euro Stoxx 50: finanzen.at nennt 6.308,69 Punkte und +0,19 Prozent, Investing.com 6.319,05 und +0,35 Prozent. Ich folge dpa-AFX. Die Verliererliste ist möglicherweise unvollständig.",
-  "DAX-Jahresplus: dpa-AFX nennt 8,6 Prozent, Reuters 8,5 und finanzen.at 8,34 Prozent.",
-  "Gewinner und Verlierer: Für die meisten Werte nennt keine seriöse Quelle einen Grund. Beim Nasdaq 100 ließ sich der Bericht von finanzen.ch nicht direkt öffnen, die Werte stammen aus der Suche und stimmen mit Slickcharts überein. Für MSCI World, Shanghai und Kospi fehlt eine belastbare Liste.",
-  "Stärkste Bewegung: Der Kospi hatte den größten Ausschlag unter den großen Leitindizes. Kleinere Indizes wie Kosdaq und Russell 2000 bewegten sich stärker.",
-  "MSCI World: Die Veränderung ist aus den Schlussständen vom 29.12. und 30.12. berechnet.",
-  "Nur aus einer Quelle belegt: das Autoverbot, der Spritpreis, das Gasthema, Chinas Industriedaten und das IAB-Barometer.",
-  "Die Einschätzungen zu den Folgen, etwa für Kupferverbraucher, Europas Autobauer, Exporteure und die EZB, sind meine eigene Einordnung.",
-  "Zur Einordnung der SpaceX-Meldung: Diese Zeitung wird mit einem KI-Modell von Anthropic erstellt.",
-  "WTBX, Weißes Haus und Seoul Economic Daily stehen nicht auf der Stammliste. WTBX gibt einen Reuters-Text wieder. Uhrzeiten von Investing.com sind aus US-Ostküstenzeit umgerechnet. Quellen ohne Uhrzeit zeigen nur das Datum."
+  "Stand der Ausgabe: 01.01.2027, 06:53 Uhr deutscher Zeit. Kurse: Schluss vom 31.12.2026, beim DAX vom 30.12.2026.",
+  "Handel: Am Freitag sind die Börsen weltweit geschlossen. Frankfurt handelt wieder ab Montag, 4. Januar.",
+  "DAX: In Frankfurt wurde am Donnerstag nicht gehandelt. Stand sowie Gewinner und Verlierer sind deshalb dieselben wie in der letzten Ausgabe.",
+  "Gewinner und Verlierer fehlen beim Euro Stoxx 50: Für den 31.12. habe ich keine belastbare Liste gefunden. Viele Aktien des Index wurden an dem Tag gar nicht gehandelt. Auch für MSCI World, Shanghai und Nifty 50 fehlt eine Liste.",
+  "Nasdaq 100: Slickcharts zeigt kein Datum. Die fünf größten Verlierer stimmen mit dem Schlussbericht von finanzen.net überein, der sich nur über die Suche lesen ließ. Für die meisten Werte nennt keine seriöse Quelle einen Grund.",
+  "Stärkste Bewegung: Der Nifty 50 lag mit 0,92 Prozent knapp vor S&P 500 und ASX 200 mit je 0,90 Prozent Minus. Der Index in Shenzhen soll stärker gestiegen sein, dafür gab es nur eine schwache Quelle.",
+  "Veröffentlichte Zahlen: Keine Quartals- oder Jahreszahlen großer Konzerne gefunden, deshalb fehlt der Abschnitt. Die nächsten großen Termine sind die US-Banken am 14. Januar.",
+  "Ölpreis: CNBC und AP nennen 90,33 Dollar als Schluss für Brent, Reuters 90,15 Dollar für einen anderen Liefermonat oder Zeitpunkt. Zahl der brennenden Tanker: Irans Angaben schwanken zwischen sieben und neun pro Meldung.",
+  "Chipgesetz: Bloomberg nennt den 2. Januar als Start, AP den 1. Januar. Eine amtliche Klärung habe ich nicht gefunden.",
+  "US-Rendite: Der Vergleich mit 1999 stammt von Fortune und beruht auf dem Stand vom Donnerstagmittag, AP nennt den Schlusswert.",
+  "Nur aus einer Quelle oder Quellengruppe belegt: der Zollrabatt für Autobauer, Südkoreas Exporte, der Fall Anthropic, die Entlastungssumme bei der Stromsteuer und die einzelnen Angaben zu Evergrande und Country Garden.",
+  "Die Einschätzungen zu den Folgen, etwa für Exporteure, deutsche Standorte, Gläubiger und mögliche Datenschutzverfahren, sind meine eigene Einordnung.",
+  "Zur Einordnung der Anthropic-Meldung: Diese Zeitung wird mit einem KI-Modell von Anthropic erstellt.",
+  "StockTitan, Fortune, ThePrint, Korea Times, BusinessMirror, Arab News, Slickcharts und das Weiße Haus stehen nicht auf der Stammliste. Korea Times, BusinessMirror und Arab News geben Agenturtexte wieder. Uhrzeiten von Investing.com, CNBC, Fortune und onvista sind in deutsche Zeit umgerechnet."
  ]
 }
